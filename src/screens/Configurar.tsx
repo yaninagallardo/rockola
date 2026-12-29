@@ -32,6 +32,8 @@ export function Configurar({ inicial, paquetes, onEmpezar }: Props) {
     set({ jugadores: [...c.jugadores, n] })
     setNuevo('')
   }
+  const renombrar = (i: number, nombre: string) =>
+    setC((v) => ({ ...v, jugadores: v.jugadores.map((j, k) => (k === i ? nombre : j)) }))
   const togglePaquete = (id: string) =>
     set({ paquetes: c.paquetes.includes(id) ? c.paquetes.filter((p) => p !== id) : [...c.paquetes, id] })
 
@@ -68,7 +70,18 @@ export function Configurar({ inicial, paquetes, onEmpezar }: Props) {
                 {c.jugadores.map((j, i) => (
                   <span key={i} className="jugador">
                     <span className="inicial" style={{ background: COLORES[i % COLORES.length] }}>{j[0]?.toUpperCase()}</span>
-                    {j}
+                    <input
+                      className="nombre"
+                      value={j}
+                      aria-label={`Nombre del jugador ${i + 1}`}
+                      maxLength={20}
+                      style={{ width: `${Math.max(j.length, 3) + 1}ch` }}
+                      onChange={(e) => renombrar(i, e.target.value)}
+                      onFocus={(e) => e.target.select()}
+                      // Si queda vacío, vuelve el nombre por defecto
+                      onBlur={() => renombrar(i, j.trim() || `Jugador ${i + 1}`)}
+                      onKeyDown={(e) => { if (e.key === 'Enter') e.currentTarget.blur() }}
+                    />
                     <button className="quitar" aria-label={`Quitar a ${j}`} onClick={() => set({ jugadores: c.jugadores.filter((_, k) => k !== i) })}>×</button>
                   </span>
                 ))}

@@ -61,6 +61,7 @@ button:disabled { cursor: not-allowed; opacity: .5; }
 
 .jugador { display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 6px 0 6px; border-radius: 999px; background: var(--fondo); font-weight: 600; font-size: 15px; }
 .inicial { width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; color: var(--hondo); }
+.nombre { min-width: 0; max-width: 100%; height: 100%; padding: 0; border: 0; border-bottom: 1.5px dashed #5a4c7a; border-radius: 0; background: none; color: var(--texto); font: inherit; }
 .quitar { width: 28px; height: 28px; border-radius: 50%; border: 0; background: transparent; color: var(--suave); display: flex; align-items: center; justify-content: center; }
 .agregar { display: flex; gap: 6px; }
 .agregar input { min-width: 0; flex: 1; height: 40px; border-radius: 999px; border: 1.5px dashed #5a4c7a; background: none; color: var(--texto); padding: 0 14px; font: inherit; font-size: 15px; }

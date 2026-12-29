@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import QRCode from 'qrcode'
 import type { Config, Paquete, Turno } from '../types'
-import { urlCodigoSpotify, urlYoutube } from '../data/paquetes'
+import { urlCodigoSpotify, urlSpotify, urlYoutube } from '../data/paquetes'
 import { formatoTiempo } from '../game/sorteo'
 import { Cabecera } from '../components/Cabecera'
 
@@ -71,6 +71,8 @@ export function Escuchar({ config, puntos, turno, paquete, numeroTema, onSalir, 
                   <li><span>2</span><span>Adelantá hasta <strong className="num" style={{ color: 'var(--texto)' }}>{formatoTiempo(turno.desdeSeg)}</strong> y dale play.</span></li>
                   <li><span>3</span><span>Pausá cuando ustedes decidan.</span></li>
                 </ol>
+                <a className="abrir" href={urlSpotify(c.spotifyUri)} target="_blank" rel="noreferrer">Abrir en Spotify</a>
+                <p className="suave" style={{ margin: 0, fontSize: 13 }}>Si abrís el link en esta pantalla, se ve el nombre del tema.</p>
               </>
             ) : (
               <>
@@ -83,6 +85,8 @@ export function Escuchar({ config, puntos, turno, paquete, numeroTema, onSalir, 
                     <li><span>3</span><span>Pausá cuando ustedes decidan.</span></li>
                   </ol>
                 </div>
+                <a className="abrir" href={urlYoutube(c.youtubeId!, turno.desdeSeg)} target="_blank" rel="noreferrer">Abrir en YouTube</a>
+                <p className="suave" style={{ margin: 0, fontSize: 13 }}>Si abrís el link en esta pantalla, se ve el nombre del tema.</p>
                 <p className="suave" style={{ margin: 0, fontSize: 13 }}>Sin YouTube Premium puede salir un anuncio antes del tema.</p>
               </>
             )}

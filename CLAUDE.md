@@ -29,17 +29,17 @@ src/styles.css                           estilos y variables de color
 App.tsx                                  flujo de la partida, puntos, turnos y desempate
 ```
 
-Paquetes: `rock-nacional` (141), `pop-latino` (144), `cumbia` (42), `urbano` (41). Son 368 canciones en total.
+Paquetes: `rock-nacional` (141), `pop-latino` (144), `cumbia` (42), `urbano` (41), `kpop` (50). Son 418 canciones en total.
 
 Campos de cada canción: `id, spotifyUri, titulo, artista, artistaId, anio, genero, duracionSeg, youtubeId`.
 
-`historia.json`: `{ porAnio: { "1986": [Pregunta] }, porArtista: { "soda-stereo": [Pregunta] } }`, con `Pregunta = { id, dificultad (2 intermedia, 3 difícil), pregunta, correcta, incorrectas[3] }`. Tiene 400 preguntas por año y 156 por artista.
+`historia.json`: `{ porAnio: { "1986": [Pregunta] }, porArtista: { "soda-stereo": [Pregunta] } }`, con `Pregunta = { id, dificultad (2 intermedia, 3 difícil), pregunta, correcta, incorrectas[3] }`. Tiene 400 preguntas por año y 286 por artista (5 por cada artista de KPOP).
 
 ## Reglas del juego (no cambiar sin preguntar)
 
 1. **Configurar:** de 2 a 20 jugadores; canciones por jugador, 10 por defecto (de 1 a 50); paquetes activos; reproducir con Spotify o YouTube; tiempo para la pregunta de riesgo de 15 s, 30 s, 45 s o «Sin tiempo». La duración del fragmento no se configura.
 2. **Sorteo:** primero el paquete, con peso según las canciones que le quedan, y después la canción. Las reproducidas se guardan entre partidas y no se repiten hasta que se terminan.
-3. **Escuchar:** la app NO reproduce música. Muestra el código de Spotify o un QR de YouTube (link con `&t=<segundo>`), y quien controla lo escanea con su celu. El segundo de inicio se sortea salteando los primeros 10 s y dejando 30 s al final.
+3. **Escuchar:** la app NO reproduce música. Muestra el código de Spotify o un QR de YouTube (link con `&t=<segundo>`), y quien controla lo escanea con su celu, o toca «Abrir en Spotify» / «Abrir en YouTube» si controla desde ese mismo dispositivo. El segundo de inicio se sortea salteando los primeros 10 s y dejando 30 s al final.
 4. **Marcar:** quien controla ve la respuesta, oculta por defecto con un ojo porque la pantalla puede estar en la tele, y marca ✓ o ✗ en canción, artista y año. El grupo decide qué vale, incluido el margen del año. Cada acierto vale 1 punto.
 5. **Arriesgar (opcional):** pregunta de opción múltiple. Si acierta, se lleva los puntos del turno + 3. Si falla, 0 ese turno; lo acumulado no se toca. Si se acaba el tiempo, cuenta como error.
 6. **Pregunta de riesgo:** se sortea entre «por año» y «por artista», entre las que tengan preguntas sin usar para esa canción. Las usadas se descartan como las canciones. Si no hay ninguna, se arma una de género. La pregunta nunca dice el año ni la banda: la app le pone adelante «El año en que salió este tema…» o «La banda o quien canta este tema…».

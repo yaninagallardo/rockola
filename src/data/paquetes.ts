@@ -5,6 +5,7 @@ export const PAQUETES = [
   { id: 'pop-latino', corto: 'Pop latino' },
   { id: 'cumbia', corto: 'Cumbia' },
   { id: 'urbano', corto: 'Urbano' },
+  { id: 'kpop', corto: 'KPOP' },
 ] as const
 
 const base = import.meta.env.BASE_URL
@@ -37,6 +38,11 @@ export async function cargarHistoria(): Promise<Historia> {
 /** Imagen del código de Spotify desde internet, si no está en codigos.json. */
 export function urlCodigoSpotify(uri: string) {
   return `https://scannables.scdn.co/uri/plain/svg/1d1430/white/640/${uri}`
+}
+
+/** Link para abrir la canción en la app o la web de Spotify. */
+export function urlSpotify(uri: string) {
+  return `https://open.spotify.com/track/${uri.split(':').pop()}`
 }
 
 export function urlYoutube(videoId: string, desdeSeg: number) {

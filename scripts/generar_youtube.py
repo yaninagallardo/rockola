@@ -12,7 +12,7 @@ Las que no encuentra quedan en youtube-revisar.md para completarlas a mano.
 import json, os, sys, time, urllib.parse, urllib.request, urllib.error
 
 API = 'https://www.googleapis.com/youtube/v3/search'
-PAQUETES = ['rock-nacional', 'pop-latino', 'cumbia', 'urbano']
+PAQUETES = ['rock-nacional', 'pop-latino', 'cumbia', 'urbano', 'kpop']
 DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'public', 'paquetes')
 
 def buscar(clave, cancion):

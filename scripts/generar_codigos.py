@@ -9,7 +9,7 @@ Se puede volver a correr: solo descarga lo que falta.
 import argparse, json, os, sys, time, urllib.request, urllib.error
 
 URL = 'https://scannables.scdn.co/uri/plain/svg/{fondo}/{color}/{ancho}/{uri}'
-PAQUETES = ['rock-nacional', 'pop-latino', 'cumbia', 'urbano']
+PAQUETES = ['rock-nacional', 'pop-latino', 'cumbia', 'urbano', 'kpop']
 
 def bajar(uri, fondo, color, ancho, intentos=3):
     url = URL.format(fondo=fondo, color=color, ancho=ancho, uri=uri)

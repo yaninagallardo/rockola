@@ -6407,6 +6407,1488 @@
           "Factor X"
         ]
       }
+    ],
+    "bts": [
+      {
+        "id": "bts-sigla",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se traduce su nombre original en coreano, Bangtan Sonyeondan?",
+        "correcta": "Boy scouts a prueba de balas",
+        "incorrectas": [
+          "Chicos más allá del tiempo",
+          "Jóvenes del trueno",
+          "Los siete elegidos"
+        ]
+      },
+      {
+        "id": "bts-lider",
+        "dificultad": 2,
+        "pregunta": "¿Cuál de sus integrantes es el líder?",
+        "correcta": "RM",
+        "incorrectas": [
+          "Suga",
+          "Jin",
+          "J-Hope"
+        ]
+      },
+      {
+        "id": "bts-army",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llama su club de fans?",
+        "correcta": "ARMY",
+        "incorrectas": [
+          "BLINK",
+          "ONCE",
+          "STAY"
+        ]
+      },
+      {
+        "id": "bts-debut",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llamó el single álbum con el que debutaron?",
+        "correcta": "2 Cool 4 Skool",
+        "incorrectas": [
+          "Dark & Wild",
+          "O!RUL8,2?",
+          "Skool Luv Affair"
+        ]
+      },
+      {
+        "id": "bts-billboard",
+        "dificultad": 3,
+        "pregunta": "¿Con qué disco fue la primera vez que un artista surcoreano llegó al número 1 del Billboard 200?",
+        "correcta": "Love Yourself: Tear",
+        "incorrectas": [
+          "Wings",
+          "Map of the Soul: 7",
+          "BE"
+        ]
+      }
+    ],
+    "stray-kids": [
+      {
+        "id": "stray-kids-agencia",
+        "dificultad": 2,
+        "pregunta": "¿Con qué agencia surcoreana debutaron?",
+        "correcta": "JYP Entertainment",
+        "incorrectas": [
+          "SM Entertainment",
+          "YG Entertainment",
+          "Big Hit Music"
+        ]
+      },
+      {
+        "id": "stray-kids-fans",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llama su club de fans?",
+        "correcta": "STAY",
+        "incorrectas": [
+          "CARAT",
+          "ENGENE",
+          "ATINY"
+        ]
+      },
+      {
+        "id": "stray-kids-lider",
+        "dificultad": 2,
+        "pregunta": "¿Quién es el líder, que además eligió uno por uno a los integrantes?",
+        "correcta": "Bang Chan",
+        "incorrectas": [
+          "Felix",
+          "Hyunjin",
+          "Lee Know"
+        ]
+      },
+      {
+        "id": "stray-kids-3racha",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llama el trío de productores que hay dentro del grupo?",
+        "correcta": "3RACHA",
+        "incorrectas": [
+          "VOCALRACHA",
+          "DANCERACHA",
+          "BSS"
+        ]
+      },
+      {
+        "id": "stray-kids-australia",
+        "dificultad": 3,
+        "pregunta": "Su líder y Felix, el de la voz grave, se criaron en el mismo país. ¿Cuál?",
+        "correcta": "Australia",
+        "incorrectas": [
+          "Canadá",
+          "Estados Unidos",
+          "Nueva Zelanda"
+        ]
+      }
+    ],
+    "seventeen": [
+      {
+        "id": "seventeen-integrantes",
+        "dificultad": 2,
+        "pregunta": "Aunque su nombre diga otra cosa, ¿cuántos integrantes forman el grupo?",
+        "correcta": "13",
+        "incorrectas": [
+          "17",
+          "12",
+          "9"
+        ]
+      },
+      {
+        "id": "seventeen-fans",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llama su club de fans?",
+        "correcta": "CARAT",
+        "incorrectas": [
+          "STAY",
+          "ATINY",
+          "MOA"
+        ]
+      },
+      {
+        "id": "seventeen-unidades",
+        "dificultad": 3,
+        "pregunta": "¿En qué tres unidades se divide el grupo?",
+        "correcta": "Hip hop, vocal y performance",
+        "incorrectas": [
+          "Rap, baile y actuación",
+          "Corea, China y Japón",
+          "Sol, luna y estrellas"
+        ]
+      },
+      {
+        "id": "seventeen-debut",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llamó el EP con el que debutaron?",
+        "correcta": "17 Carat",
+        "incorrectas": [
+          "Boys Be",
+          "Al1",
+          "Teen, Age"
+        ]
+      },
+      {
+        "id": "seventeen-agencia",
+        "dificultad": 3,
+        "pregunta": "¿Qué agencia formó el grupo?",
+        "correcta": "Pledis Entertainment",
+        "incorrectas": [
+          "Starship Entertainment",
+          "Cube Entertainment",
+          "KQ Entertainment"
+        ]
+      }
+    ],
+    "exo": [
+      {
+        "id": "exo-agencia",
+        "dificultad": 2,
+        "pregunta": "¿Qué agencia los formó?",
+        "correcta": "SM Entertainment",
+        "incorrectas": [
+          "YG Entertainment",
+          "JYP Entertainment",
+          "Cube Entertainment"
+        ]
+      },
+      {
+        "id": "exo-fans",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llama su club de fans?",
+        "correcta": "EXO-L",
+        "incorrectas": [
+          "ELF",
+          "SHAWOL",
+          "VIP"
+        ]
+      },
+      {
+        "id": "exo-subgrupos",
+        "dificultad": 3,
+        "pregunta": "Al debutar estaban divididos en dos subgrupos. ¿Qué idiomas principales cantaba cada uno?",
+        "correcta": "Coreano y mandarín",
+        "incorrectas": [
+          "Coreano y japonés",
+          "Coreano e inglés",
+          "Mandarín y tailandés"
+        ]
+      },
+      {
+        "id": "exo-growl",
+        "dificultad": 3,
+        "pregunta": "¿Cuál fue la canción que los consagró, incluida en su primer álbum?",
+        "correcta": "Growl",
+        "incorrectas": [
+          "Call Me Baby",
+          "Monster",
+          "Ko Ko Bop"
+        ]
+      },
+      {
+        "id": "exo-cbx",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llama la subunidad que forman Chen, Baekhyun y Xiumin?",
+        "correcta": "EXO-CBX",
+        "incorrectas": [
+          "EXO-SC",
+          "EXO-K",
+          "EXO-M"
+        ]
+      }
+    ],
+    "enhypen": [
+      {
+        "id": "enhypen-programa",
+        "dificultad": 2,
+        "pregunta": "¿De qué programa de competencia surgió el grupo?",
+        "correcta": "I-Land",
+        "incorrectas": [
+          "Sixteen",
+          "Produce 101",
+          "Girls Planet 999"
+        ]
+      },
+      {
+        "id": "enhypen-fans",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llama su club de fans?",
+        "correcta": "ENGENE",
+        "incorrectas": [
+          "MOA",
+          "STAY",
+          "DIVE"
+        ]
+      },
+      {
+        "id": "enhypen-lider",
+        "dificultad": 3,
+        "pregunta": "¿Quién es el líder del grupo?",
+        "correcta": "Jungwon",
+        "incorrectas": [
+          "Sunghoon",
+          "Jay",
+          "Ni-Ki"
+        ]
+      },
+      {
+        "id": "enhypen-niki",
+        "dificultad": 3,
+        "pregunta": "¿De qué país es Ni-Ki, el integrante más joven?",
+        "correcta": "Japón",
+        "incorrectas": [
+          "China",
+          "Tailandia",
+          "Estados Unidos"
+        ]
+      },
+      {
+        "id": "enhypen-debut",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llamó el EP con el que debutaron?",
+        "correcta": "Border: Day One",
+        "incorrectas": [
+          "Dimension: Dilemma",
+          "Manifesto: Day 1",
+          "Dark Blood"
+        ]
+      }
+    ],
+    "txt": [
+      {
+        "id": "txt-sigla",
+        "dificultad": 2,
+        "pregunta": "Su nombre suele abreviarse con tres letras. ¿Qué dice completo?",
+        "correcta": "Tomorrow X Together",
+        "incorrectas": [
+          "Teen X Treme",
+          "Time X Travel",
+          "Today X Tonight"
+        ]
+      },
+      {
+        "id": "txt-fans",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llama su club de fans?",
+        "correcta": "MOA",
+        "incorrectas": [
+          "ENGENE",
+          "ARMY",
+          "CARAT"
+        ]
+      },
+      {
+        "id": "txt-crown",
+        "dificultad": 3,
+        "pregunta": "¿Cuál fue la canción principal de su debut?",
+        "correcta": "Crown",
+        "incorrectas": [
+          "Blue Hour",
+          "Run Away",
+          "Good Boy Gone Bad"
+        ]
+      },
+      {
+        "id": "txt-lider",
+        "dificultad": 3,
+        "pregunta": "¿Quién es el líder del grupo?",
+        "correcta": "Soobin",
+        "incorrectas": [
+          "Yeonjun",
+          "Beomgyu",
+          "Taehyun"
+        ]
+      },
+      {
+        "id": "txt-lolla",
+        "dificultad": 3,
+        "pregunta": "¿En qué festival de Estados Unidos fueron la primera boy band coreana en tocar como cabeza de cartel?",
+        "correcta": "Lollapalooza",
+        "incorrectas": [
+          "Coachella",
+          "Glastonbury",
+          "Tomorrowland"
+        ]
+      }
+    ],
+    "bigbang": [
+      {
+        "id": "bigbang-agencia",
+        "dificultad": 2,
+        "pregunta": "¿Qué agencia formó el grupo?",
+        "correcta": "YG Entertainment",
+        "incorrectas": [
+          "SM Entertainment",
+          "JYP Entertainment",
+          "FNC Entertainment"
+        ]
+      },
+      {
+        "id": "bigbang-lider",
+        "dificultad": 2,
+        "pregunta": "¿Quién es su líder, también conocido como rapero, productor e ícono de la moda?",
+        "correcta": "G-Dragon",
+        "incorrectas": [
+          "Taeyang",
+          "T.O.P",
+          "Daesung"
+        ]
+      },
+      {
+        "id": "bigbang-apodo",
+        "dificultad": 3,
+        "pregunta": "¿Con qué apodo se los conoce?",
+        "correcta": "Los reyes del K-pop",
+        "incorrectas": [
+          "Los príncipes del K-pop",
+          "Los dioses del escenario",
+          "El grupo de la nación"
+        ]
+      },
+      {
+        "id": "bigbang-lies",
+        "dificultad": 3,
+        "pregunta": "¿Cuál de sus primeros éxitos encabezó los charts coreanos seis semanas seguidas?",
+        "correcta": "Lies",
+        "incorrectas": [
+          "Haru Haru",
+          "Last Farewell",
+          "Sunset Glow"
+        ]
+      },
+      {
+        "id": "bigbang-mtv",
+        "dificultad": 3,
+        "pregunta": "¿Qué premio internacional ganaron en los MTV Europe Music Awards?",
+        "correcta": "Best Worldwide Act",
+        "incorrectas": [
+          "Best New Act",
+          "Best Video",
+          "Best Song"
+        ]
+      }
+    ],
+    "shinee": [
+      {
+        "id": "shinee-fans",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llama su club de fans?",
+        "correcta": "Shawol",
+        "incorrectas": [
+          "ELF",
+          "Cassiopeia",
+          "Sone"
+        ]
+      },
+      {
+        "id": "shinee-apodo",
+        "dificultad": 3,
+        "pregunta": "¿Con qué apodo se los conoce?",
+        "correcta": "Los príncipes del K-pop",
+        "incorrectas": [
+          "Los reyes del K-pop",
+          "Los nenes de la nación",
+          "Los ídolos de oro"
+        ]
+      },
+      {
+        "id": "shinee-debut",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llamó la canción con la que debutaron?",
+        "correcta": "Replay",
+        "incorrectas": [
+          "Juliette",
+          "Lucifer",
+          "Sherlock"
+        ]
+      },
+      {
+        "id": "shinee-taemin",
+        "dificultad": 2,
+        "pregunta": "¿Cuál es el integrante más joven, famoso también por su carrera solista como bailarín?",
+        "correcta": "Taemin",
+        "incorrectas": [
+          "Onew",
+          "Key",
+          "Minho"
+        ]
+      },
+      {
+        "id": "shinee-lider",
+        "dificultad": 2,
+        "pregunta": "¿Quién es el líder del grupo?",
+        "correcta": "Onew",
+        "incorrectas": [
+          "Key",
+          "Minho",
+          "Taemin"
+        ]
+      }
+    ],
+    "ateez": [
+      {
+        "id": "ateez-fans",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llama su club de fans?",
+        "correcta": "ATINY",
+        "incorrectas": [
+          "STAY",
+          "ENGENE",
+          "MOA"
+        ]
+      },
+      {
+        "id": "ateez-agencia",
+        "dificultad": 3,
+        "pregunta": "¿Qué agencia formó el grupo?",
+        "correcta": "KQ Entertainment",
+        "incorrectas": [
+          "Pledis Entertainment",
+          "RBW",
+          "WM Entertainment"
+        ]
+      },
+      {
+        "id": "ateez-lider",
+        "dificultad": 3,
+        "pregunta": "¿Quién es el líder del grupo?",
+        "correcta": "Hongjoong",
+        "incorrectas": [
+          "Seonghwa",
+          "San",
+          "Mingi"
+        ]
+      },
+      {
+        "id": "ateez-debut",
+        "dificultad": 3,
+        "pregunta": "¿Qué palabra en inglés, que significa «tesoro», daba nombre a la serie de discos con la que debutaron?",
+        "correcta": "Treasure",
+        "incorrectas": [
+          "Fever",
+          "Golden",
+          "Fortune"
+        ]
+      },
+      {
+        "id": "ateez-integrantes",
+        "dificultad": 2,
+        "pregunta": "¿Cuántos integrantes tiene el grupo?",
+        "correcta": "8",
+        "incorrectas": [
+          "7",
+          "5",
+          "10"
+        ]
+      }
+    ],
+    "blackpink": [
+      {
+        "id": "blackpink-fans",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llama su club de fans?",
+        "correcta": "BLINK",
+        "incorrectas": [
+          "ONCE",
+          "ARMY",
+          "DIVE"
+        ]
+      },
+      {
+        "id": "blackpink-agencia",
+        "dificultad": 2,
+        "pregunta": "¿Qué agencia formó el grupo?",
+        "correcta": "YG Entertainment",
+        "incorrectas": [
+          "SM Entertainment",
+          "JYP Entertainment",
+          "Cube Entertainment"
+        ]
+      },
+      {
+        "id": "blackpink-debut",
+        "dificultad": 3,
+        "pregunta": "¿Cuál de estas canciones formaba parte de su single álbum debut?",
+        "correcta": "Whistle",
+        "incorrectas": [
+          "Playing with Fire",
+          "As If It’s Your Last",
+          "Stay"
+        ]
+      },
+      {
+        "id": "blackpink-lisa",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es su integrante Lisa?",
+        "correcta": "Tailandia",
+        "incorrectas": [
+          "Vietnam",
+          "Filipinas",
+          "Japón"
+        ]
+      },
+      {
+        "id": "blackpink-album",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llamó su primer álbum de estudio?",
+        "correcta": "The Album",
+        "incorrectas": [
+          "Born Pink",
+          "Square Up",
+          "Kill This Love"
+        ]
+      }
+    ],
+    "twice": [
+      {
+        "id": "twice-programa",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llamaba el programa de supervivencia del que surgieron?",
+        "correcta": "Sixteen",
+        "incorrectas": [
+          "I-Land",
+          "Produce 48",
+          "Queendom"
+        ]
+      },
+      {
+        "id": "twice-fans",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llama su club de fans?",
+        "correcta": "ONCE",
+        "incorrectas": [
+          "BLINK",
+          "MIDZY",
+          "SONE"
+        ]
+      },
+      {
+        "id": "twice-lider",
+        "dificultad": 2,
+        "pregunta": "¿Quién es la líder del grupo?",
+        "correcta": "Jihyo",
+        "incorrectas": [
+          "Nayeon",
+          "Sana",
+          "Momo"
+        ]
+      },
+      {
+        "id": "twice-tzuyu",
+        "dificultad": 3,
+        "pregunta": "¿De qué lugar es Tzuyu, la integrante más joven?",
+        "correcta": "Taiwán",
+        "incorrectas": [
+          "Hong Kong",
+          "Japón",
+          "Tailandia"
+        ]
+      },
+      {
+        "id": "twice-japonesas",
+        "dificultad": 3,
+        "pregunta": "Tres de sus integrantes son japonesas. ¿Cuáles?",
+        "correcta": "Momo, Sana y Mina",
+        "incorrectas": [
+          "Nayeon, Sana y Dahyun",
+          "Momo, Jihyo y Tzuyu",
+          "Mina, Chaeyoung y Jeongyeon"
+        ]
+      }
+    ],
+    "newjeans": [
+      {
+        "id": "newjeans-sello",
+        "dificultad": 3,
+        "pregunta": "¿A qué sello de Hybe pertenece el grupo?",
+        "correcta": "ADOR",
+        "incorrectas": [
+          "Belift Lab",
+          "Source Music",
+          "Pledis"
+        ]
+      },
+      {
+        "id": "newjeans-fans",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llama su club de fans?",
+        "correcta": "Bunnies",
+        "incorrectas": [
+          "Bears",
+          "Kittens",
+          "Puppies"
+        ]
+      },
+      {
+        "id": "newjeans-debut",
+        "dificultad": 3,
+        "pregunta": "¿Cuál fue su primer single?",
+        "correcta": "Attention",
+        "incorrectas": [
+          "Hype Boy",
+          "Cookie",
+          "Hurt"
+        ]
+      },
+      {
+        "id": "newjeans-productora",
+        "dificultad": 3,
+        "pregunta": "¿Quién fue la productora creativa detrás de su estilo, protagonista de una gran pelea con Hybe?",
+        "correcta": "Min Hee-jin",
+        "incorrectas": [
+          "Bang Si-hyuk",
+          "Lee Soo-man",
+          "Park Jin-young"
+        ]
+      },
+      {
+        "id": "newjeans-estilo",
+        "dificultad": 2,
+        "pregunta": "Su música y su imagen se asocian con la nostalgia. ¿De qué décadas?",
+        "correcta": "Los 90 y los 2000",
+        "incorrectas": [
+          "Los 60 y los 70",
+          "Los 70 y los 80",
+          "Los 50 y los 60"
+        ]
+      }
+    ],
+    "aespa": [
+      {
+        "id": "aespa-agencia",
+        "dificultad": 2,
+        "pregunta": "¿Qué agencia formó el grupo?",
+        "correcta": "SM Entertainment",
+        "incorrectas": [
+          "YG Entertainment",
+          "Starship Entertainment",
+          "JYP Entertainment"
+        ]
+      },
+      {
+        "id": "aespa-fans",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llama su club de fans?",
+        "correcta": "MY",
+        "incorrectas": [
+          "DIVE",
+          "FEARNOT",
+          "NEVERLAND"
+        ]
+      },
+      {
+        "id": "aespa-debut",
+        "dificultad": 3,
+        "pregunta": "¿Cuál fue la canción con la que debutaron?",
+        "correcta": "Black Mamba",
+        "incorrectas": [
+          "Savage",
+          "Girls",
+          "Spicy"
+        ]
+      },
+      {
+        "id": "aespa-concepto",
+        "dificultad": 2,
+        "pregunta": "El grupo se hizo conocido por un concepto en el que cada integrante tiene…",
+        "correcta": "Un avatar virtual",
+        "incorrectas": [
+          "Una mascota robot",
+          "Un color secreto",
+          "Una hermana gemela"
+        ]
+      },
+      {
+        "id": "aespa-lider",
+        "dificultad": 2,
+        "pregunta": "¿Quién es la líder del grupo?",
+        "correcta": "Karina",
+        "incorrectas": [
+          "Winter",
+          "Giselle",
+          "Ningning"
+        ]
+      }
+    ],
+    "ive": [
+      {
+        "id": "ive-agencia",
+        "dificultad": 3,
+        "pregunta": "¿Qué agencia formó el grupo?",
+        "correcta": "Starship Entertainment",
+        "incorrectas": [
+          "Cube Entertainment",
+          "Source Music",
+          "WM Entertainment"
+        ]
+      },
+      {
+        "id": "ive-fans",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llama su club de fans?",
+        "correcta": "DIVE",
+        "incorrectas": [
+          "MY",
+          "MIDZY",
+          "FEARNOT"
+        ]
+      },
+      {
+        "id": "ive-debut",
+        "dificultad": 2,
+        "pregunta": "¿Cuál fue la canción con la que debutaron?",
+        "correcta": "Eleven",
+        "incorrectas": [
+          "Kitsch",
+          "I Am",
+          "Baddie"
+        ]
+      },
+      {
+        "id": "ive-lider",
+        "dificultad": 3,
+        "pregunta": "¿Quién es la líder del grupo?",
+        "correcta": "An Yu-jin",
+        "incorrectas": [
+          "Jang Won-young",
+          "Gaeul",
+          "Liz"
+        ]
+      },
+      {
+        "id": "ive-izone",
+        "dificultad": 3,
+        "pregunta": "Dos de sus integrantes venían de otro grupo surgido de un concurso de televisión. ¿Cuál?",
+        "correcta": "IZ*ONE",
+        "incorrectas": [
+          "I.O.I",
+          "Kep1er",
+          "fromis_9"
+        ]
+      }
+    ],
+    "le-sserafim": [
+      {
+        "id": "le-sserafim-anagrama",
+        "dificultad": 3,
+        "pregunta": "Su nombre es un anagrama de una frase en inglés. ¿Cuál?",
+        "correcta": "I’m fearless",
+        "incorrectas": [
+          "Free as fire",
+          "Miss freedom",
+          "Life is a feast"
+        ]
+      },
+      {
+        "id": "le-sserafim-fans",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llama su club de fans?",
+        "correcta": "FEARNOT",
+        "incorrectas": [
+          "DIVE",
+          "NEVERLAND",
+          "MIDZY"
+        ]
+      },
+      {
+        "id": "le-sserafim-sello",
+        "dificultad": 3,
+        "pregunta": "¿A qué sello de Hybe pertenece el grupo?",
+        "correcta": "Source Music",
+        "incorrectas": [
+          "ADOR",
+          "Belift Lab",
+          "KOZ"
+        ]
+      },
+      {
+        "id": "le-sserafim-lider",
+        "dificultad": 3,
+        "pregunta": "¿Quién es la líder del grupo?",
+        "correcta": "Kim Chaewon",
+        "incorrectas": [
+          "Sakura",
+          "Huh Yunjin",
+          "Kazuha"
+        ]
+      },
+      {
+        "id": "le-sserafim-kazuha",
+        "dificultad": 2,
+        "pregunta": "Antes de debutar, ¿a qué disciplina se dedicaba Kazuha?",
+        "correcta": "Ballet",
+        "incorrectas": [
+          "Patinaje artístico",
+          "Gimnasia rítmica",
+          "Natación sincronizada"
+        ]
+      }
+    ],
+    "g-i-dle": [
+      {
+        "id": "g-i-dle-agencia",
+        "dificultad": 3,
+        "pregunta": "¿Qué agencia formó el grupo?",
+        "correcta": "Cube Entertainment",
+        "incorrectas": [
+          "Starship Entertainment",
+          "RBW",
+          "FNC Entertainment"
+        ]
+      },
+      {
+        "id": "g-i-dle-fans",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llama su club de fans?",
+        "correcta": "Neverland",
+        "incorrectas": [
+          "Wonderland",
+          "Fearnot",
+          "Forever"
+        ]
+      },
+      {
+        "id": "g-i-dle-debut",
+        "dificultad": 3,
+        "pregunta": "¿Cuál fue la canción con la que debutaron?",
+        "correcta": "Latata",
+        "incorrectas": [
+          "Hann",
+          "Oh My God",
+          "Tomboy"
+        ]
+      },
+      {
+        "id": "g-i-dle-soyeon",
+        "dificultad": 2,
+        "pregunta": "¿Qué integrante es la líder y compone la mayoría de sus temas?",
+        "correcta": "Soyeon",
+        "incorrectas": [
+          "Miyeon",
+          "Minnie",
+          "Shuhua"
+        ]
+      },
+      {
+        "id": "g-i-dle-tomboy",
+        "dificultad": 2,
+        "pregunta": "¿Con qué canción de su primer álbum de estudio pegaron el gran salto?",
+        "correcta": "Tomboy",
+        "incorrectas": [
+          "Nxde",
+          "Latata",
+          "Lion"
+        ]
+      }
+    ],
+    "itzy": [
+      {
+        "id": "itzy-agencia",
+        "dificultad": 2,
+        "pregunta": "¿Qué agencia formó el grupo?",
+        "correcta": "JYP Entertainment",
+        "incorrectas": [
+          "SM Entertainment",
+          "YG Entertainment",
+          "Cube Entertainment"
+        ]
+      },
+      {
+        "id": "itzy-fans",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llama su club de fans?",
+        "correcta": "MIDZY",
+        "incorrectas": [
+          "ONCE",
+          "DIVE",
+          "MY"
+        ]
+      },
+      {
+        "id": "itzy-debut",
+        "dificultad": 2,
+        "pregunta": "¿Cuál fue la canción con la que debutaron?",
+        "correcta": "Dalla Dalla",
+        "incorrectas": [
+          "Icy",
+          "Not Shy",
+          "Sneakers"
+        ]
+      },
+      {
+        "id": "itzy-lider",
+        "dificultad": 3,
+        "pregunta": "¿Quién es la líder del grupo?",
+        "correcta": "Yeji",
+        "incorrectas": [
+          "Ryujin",
+          "Lia",
+          "Yuna"
+        ]
+      },
+      {
+        "id": "itzy-concepto",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se conoce el concepto con el que se presentan?",
+        "correcta": "Teen crush",
+        "incorrectas": [
+          "Girl next door",
+          "Dark fantasy",
+          "Retro glam"
+        ]
+      }
+    ],
+    "girls-generation": [
+      {
+        "id": "girls-generation-siglas",
+        "dificultad": 2,
+        "pregunta": "¿Con qué sigla, tomada de su nombre en coreano, también se las conoce?",
+        "correcta": "SNSD",
+        "incorrectas": [
+          "SHGD",
+          "GNSD",
+          "SGGN"
+        ]
+      },
+      {
+        "id": "girls-generation-fans",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llama su club de fans?",
+        "correcta": "SONE",
+        "incorrectas": [
+          "ELF",
+          "Shawol",
+          "VIP"
+        ]
+      },
+      {
+        "id": "girls-generation-debut",
+        "dificultad": 3,
+        "pregunta": "¿Cuál fue la canción con la que debutaron?",
+        "correcta": "Into the New World",
+        "incorrectas": [
+          "Kissing You",
+          "Genie",
+          "Oh!"
+        ]
+      },
+      {
+        "id": "girls-generation-lider",
+        "dificultad": 2,
+        "pregunta": "¿Quién es la líder del grupo?",
+        "correcta": "Taeyeon",
+        "incorrectas": [
+          "Yoona",
+          "Tiffany",
+          "Seohyun"
+        ]
+      },
+      {
+        "id": "girls-generation-apodo",
+        "dificultad": 3,
+        "pregunta": "¿Con qué apodo se las conoce en su país?",
+        "correcta": "El grupo femenino de la nación",
+        "incorrectas": [
+          "Las reinas de la ola",
+          "Las princesas de Seúl",
+          "Las hijas del K-pop"
+        ]
+      }
+    ],
+    "jung-kook": [
+      {
+        "id": "jung-kook-grupo",
+        "dificultad": 2,
+        "pregunta": "¿De qué grupo es integrante?",
+        "correcta": "BTS",
+        "incorrectas": [
+          "EXO",
+          "SEVENTEEN",
+          "ENHYPEN"
+        ]
+      },
+      {
+        "id": "jung-kook-mundial",
+        "dificultad": 2,
+        "pregunta": "¿Qué canción oficial de un Mundial cantó en la ceremonia de apertura en Qatar?",
+        "correcta": "Dreamers",
+        "incorrectas": [
+          "Hayya Hayya",
+          "Waka Waka",
+          "Arhbo"
+        ]
+      },
+      {
+        "id": "jung-kook-puth",
+        "dificultad": 3,
+        "pregunta": "¿Con qué cantante estadounidense grabó «Left and Right»?",
+        "correcta": "Charlie Puth",
+        "incorrectas": [
+          "Shawn Mendes",
+          "Ed Sheeran",
+          "Justin Bieber"
+        ]
+      },
+      {
+        "id": "jung-kook-harlow",
+        "dificultad": 3,
+        "pregunta": "¿Qué rapero lo acompaña en el single «3D»?",
+        "correcta": "Jack Harlow",
+        "incorrectas": [
+          "Post Malone",
+          "Lil Nas X",
+          "Latto"
+        ]
+      },
+      {
+        "id": "jung-kook-apodo",
+        "dificultad": 3,
+        "pregunta": "Por ser el menor de su grupo, ¿con qué apodo se lo conoce?",
+        "correcta": "El maknae de oro",
+        "incorrectas": [
+          "El bebé de plata",
+          "El príncipe silencioso",
+          "El as de Busan"
+        ]
+      }
+    ],
+    "jimin": [
+      {
+        "id": "jimin-grupo",
+        "dificultad": 2,
+        "pregunta": "¿De qué grupo es integrante?",
+        "correcta": "BTS",
+        "incorrectas": [
+          "SHINee",
+          "ATEEZ",
+          "BIGBANG"
+        ]
+      },
+      {
+        "id": "jimin-disco",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llamó su primer álbum solista?",
+        "correcta": "Face",
+        "incorrectas": [
+          "Golden",
+          "Layover",
+          "Indigo"
+        ]
+      },
+      {
+        "id": "jimin-crazy",
+        "dificultad": 3,
+        "pregunta": "¿Con qué canción fue el primer solista coreano en debutar en el número 1 del Billboard Hot 100?",
+        "correcta": "Like Crazy",
+        "incorrectas": [
+          "Set Me Free Pt.2",
+          "Filter",
+          "Promise"
+        ]
+      },
+      {
+        "id": "jimin-ciudad",
+        "dificultad": 3,
+        "pregunta": "¿En qué ciudad de Corea del Sur nació?",
+        "correcta": "Busan",
+        "incorrectas": [
+          "Seúl",
+          "Daegu",
+          "Gwangju"
+        ]
+      },
+      {
+        "id": "jimin-muse",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llamó su segundo álbum solista?",
+        "correcta": "Muse",
+        "incorrectas": [
+          "Face",
+          "Right Place, Wrong Person",
+          "Happy"
+        ]
+      }
+    ],
+    "lisa": [
+      {
+        "id": "lisa-pais",
+        "dificultad": 2,
+        "pregunta": "¿En qué país nació?",
+        "correcta": "Tailandia",
+        "incorrectas": [
+          "Corea del Sur",
+          "Filipinas",
+          "Vietnam"
+        ]
+      },
+      {
+        "id": "lisa-grupo",
+        "dificultad": 2,
+        "pregunta": "¿De qué grupo es integrante?",
+        "correcta": "BLACKPINK",
+        "incorrectas": [
+          "TWICE",
+          "aespa",
+          "ITZY"
+        ]
+      },
+      {
+        "id": "lisa-serie",
+        "dificultad": 2,
+        "pregunta": "¿En qué serie de HBO hizo su debut como actriz?",
+        "correcta": "The White Lotus",
+        "incorrectas": [
+          "The Idol",
+          "Euphoria",
+          "Succession"
+        ]
+      },
+      {
+        "id": "lisa-disco",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llama su primer álbum de estudio como solista?",
+        "correcta": "Alter Ego",
+        "incorrectas": [
+          "Ruby",
+          "Rosie",
+          "Amortage"
+        ]
+      },
+      {
+        "id": "lisa-empresa",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llama la empresa que fundó para manejar su carrera?",
+        "correcta": "Lloud",
+        "incorrectas": [
+          "Odd Atelier",
+          "Blissoo",
+          "The Black Label"
+        ]
+      }
+    ],
+    "rose": [
+      {
+        "id": "rose-pais",
+        "dificultad": 3,
+        "pregunta": "¿En qué país nació quien canta la parte principal?",
+        "correcta": "Nueva Zelanda",
+        "incorrectas": [
+          "Australia",
+          "Corea del Sur",
+          "Canadá"
+        ]
+      },
+      {
+        "id": "rose-grupo",
+        "dificultad": 2,
+        "pregunta": "¿De qué grupo es integrante la cantante principal?",
+        "correcta": "BLACKPINK",
+        "incorrectas": [
+          "TWICE",
+          "IVE",
+          "Girls’ Generation"
+        ]
+      },
+      {
+        "id": "rose-disco",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llama el primer álbum de estudio de la cantante principal?",
+        "correcta": "Rosie",
+        "incorrectas": [
+          "Ruby",
+          "Alter Ego",
+          "R"
+        ]
+      },
+      {
+        "id": "rose-apt",
+        "dificultad": 2,
+        "pregunta": "La canción está inspirada en un juego coreano que se usa para…",
+        "correcta": "Tomar en reuniones",
+        "incorrectas": [
+          "Elegir equipos de fútbol",
+          "Repartir las tareas de la casa",
+          "Aprender a contar"
+        ]
+      },
+      {
+        "id": "rose-solo",
+        "dificultad": 3,
+        "pregunta": "¿Con qué canción llegó la cantante principal al número 1 del Billboard Global 200 como solista por primera vez?",
+        "correcta": "On the Ground",
+        "incorrectas": [
+          "Gone",
+          "Number One Girl",
+          "Toxic Till the End"
+        ]
+      }
+    ],
+    "jennie": [
+      {
+        "id": "jennie-grupo",
+        "dificultad": 2,
+        "pregunta": "¿De qué grupo es integrante?",
+        "correcta": "BLACKPINK",
+        "incorrectas": [
+          "LE SSERAFIM",
+          "i-dle",
+          "aespa"
+        ]
+      },
+      {
+        "id": "jennie-pais",
+        "dificultad": 3,
+        "pregunta": "Nació en Corea, pero de chica se mudó a estudiar a otro país. ¿A cuál?",
+        "correcta": "Nueva Zelanda",
+        "incorrectas": [
+          "Canadá",
+          "Estados Unidos",
+          "Inglaterra"
+        ]
+      },
+      {
+        "id": "jennie-solo",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llamó su primer single como solista?",
+        "correcta": "Solo",
+        "incorrectas": [
+          "Mantra",
+          "You & Me",
+          "On the Ground"
+        ]
+      },
+      {
+        "id": "jennie-disco",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llama su primer álbum de estudio?",
+        "correcta": "Ruby",
+        "incorrectas": [
+          "Rosie",
+          "Alter Ego",
+          "Amortage"
+        ]
+      },
+      {
+        "id": "jennie-tame",
+        "dificultad": 3,
+        "pregunta": "¿Con qué proyecto australiano colaboró en «Dracula»?",
+        "correcta": "Tame Impala",
+        "incorrectas": [
+          "The Kid LAROI",
+          "Empire of the Sun",
+          "Flume"
+        ]
+      }
+    ],
+    "psy": [
+      {
+        "id": "psy-youtube",
+        "dificultad": 2,
+        "pregunta": "¿Qué récord histórico marcó en YouTube su video más famoso?",
+        "correcta": "Primero en llegar a mil millones de vistas",
+        "incorrectas": [
+          "Primero en tener subtítulos",
+          "El video más largo en ser viral",
+          "Primero transmitido en 4K"
+        ]
+      },
+      {
+        "id": "psy-baile",
+        "dificultad": 2,
+        "pregunta": "¿Qué animal imita el paso de baile que lo hizo famoso?",
+        "correcta": "Un caballo",
+        "incorrectas": [
+          "Un canguro",
+          "Un pingüino",
+          "Un mono"
+        ]
+      },
+      {
+        "id": "psy-barrio",
+        "dificultad": 2,
+        "pregunta": "¿En qué ciudad queda el barrio rico del que habla su mayor hit?",
+        "correcta": "Seúl",
+        "incorrectas": [
+          "Busan",
+          "Incheon",
+          "Tokio"
+        ]
+      },
+      {
+        "id": "psy-gentleman",
+        "dificultad": 3,
+        "pregunta": "¿Cuál fue el single que sacó después de su gran éxito mundial?",
+        "correcta": "Gentleman",
+        "incorrectas": [
+          "Daddy",
+          "New Face",
+          "That That"
+        ]
+      },
+      {
+        "id": "psy-pnation",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llama la agencia que fundó?",
+        "correcta": "P Nation",
+        "incorrectas": [
+          "The Black Label",
+          "AOMG",
+          "H1ghr Music"
+        ]
+      }
+    ],
+    "huntrx": [
+      {
+        "id": "huntrx-pelicula",
+        "dificultad": 2,
+        "pregunta": "¿En qué película animada aparece este grupo?",
+        "correcta": "KPop Demon Hunters",
+        "incorrectas": [
+          "Turning Red",
+          "Over the Moon",
+          "Sing 2"
+        ]
+      },
+      {
+        "id": "huntrx-plataforma",
+        "dificultad": 2,
+        "pregunta": "¿En qué plataforma se estrenó la película del grupo?",
+        "correcta": "Netflix",
+        "incorrectas": [
+          "Disney+",
+          "Prime Video",
+          "Max"
+        ]
+      },
+      {
+        "id": "huntrx-integrantes",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llaman las tres integrantes del grupo?",
+        "correcta": "Rumi, Mira y Zoey",
+        "incorrectas": [
+          "Rumi, Mina y Sora",
+          "Yuna, Mira y Chloe",
+          "Ruby, Mia y Zoe"
+        ]
+      },
+      {
+        "id": "huntrx-ejae",
+        "dificultad": 3,
+        "pregunta": "¿Quién le pone la voz cantada a Rumi, la líder?",
+        "correcta": "EJAE",
+        "incorrectas": [
+          "Audrey Nuna",
+          "Rei Ami",
+          "Arden Cho"
+        ]
+      },
+      {
+        "id": "huntrx-oscar",
+        "dificultad": 3,
+        "pregunta": "¿Qué premio Oscar ganó uno de sus temas?",
+        "correcta": "Mejor canción original",
+        "incorrectas": [
+          "Mejor banda sonora",
+          "Mejor sonido",
+          "Mejor montaje"
+        ]
+      }
+    ],
+    "saja-boys": [
+      {
+        "id": "saja-boys-secreto",
+        "dificultad": 2,
+        "pregunta": "En la película donde aparecen, ¿qué son en realidad sus integrantes?",
+        "correcta": "Demonios",
+        "incorrectas": [
+          "Vampiros",
+          "Fantasmas",
+          "Robots"
+        ]
+      },
+      {
+        "id": "saja-boys-lider",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llama el líder de la banda?",
+        "correcta": "Jinu",
+        "incorrectas": [
+          "Abby",
+          "Mystery",
+          "Baby"
+        ]
+      },
+      {
+        "id": "saja-boys-rivales",
+        "dificultad": 2,
+        "pregunta": "¿Contra qué grupo compiten en la película?",
+        "correcta": "Huntrix",
+        "incorrectas": [
+          "Twice",
+          "Mirage",
+          "Sunlight Sisters"
+        ]
+      },
+      {
+        "id": "saja-boys-jefe",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llama el rey demonio para el que trabajan?",
+        "correcta": "Gwi-Ma",
+        "incorrectas": [
+          "Celine",
+          "Bobby",
+          "Derpy"
+        ]
+      },
+      {
+        "id": "saja-boys-tema",
+        "dificultad": 3,
+        "pregunta": "¿Qué otra canción de la banda suena en el enfrentamiento final?",
+        "correcta": "Your Idol",
+        "incorrectas": [
+          "Takedown",
+          "Free",
+          "How It’s Done"
+        ]
+      }
     ]
   }
 }

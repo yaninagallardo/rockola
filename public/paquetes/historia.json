@@ -1,0 +1,6412 @@
+{
+  "porAnio": {
+    "1973": [
+      {
+        "id": "1973-campora",
+        "dificultad": 2,
+        "pregunta": "¿Quién asumió la presidencia el 25 de mayo?",
+        "correcta": "Héctor Cámpora",
+        "incorrectas": [
+          "Raúl Lastiri",
+          "Juan Domingo Perón",
+          "Alejandro Lanusse"
+        ]
+      },
+      {
+        "id": "1973-formula-peron",
+        "dificultad": 2,
+        "pregunta": "¿Qué fórmula ganó las elecciones de septiembre?",
+        "correcta": "Juan Domingo Perón e Isabel Perón",
+        "incorrectas": [
+          "Juan Domingo Perón y Héctor Cámpora",
+          "Juan Domingo Perón y Ricardo Balbín",
+          "Juan Domingo Perón y Raúl Lastiri"
+        ]
+      },
+      {
+        "id": "1973-ezeiza",
+        "dificultad": 2,
+        "pregunta": "¿A qué aeropuerto llegó Perón en su regreso definitivo de junio?",
+        "correcta": "Ezeiza",
+        "incorrectas": [
+          "Aeroparque",
+          "El Palomar",
+          "Morón"
+        ]
+      },
+      {
+        "id": "1973-huracan",
+        "dificultad": 3,
+        "pregunta": "¿Qué equipo dirigido por Menotti ganó el Metropolitano?",
+        "correcta": "Huracán",
+        "incorrectas": [
+          "River Plate",
+          "San Lorenzo",
+          "Rosario Central"
+        ]
+      }
+    ],
+    "1978": [
+      {
+        "id": "1978-beagle",
+        "dificultad": 2,
+        "pregunta": "¿Con qué país estuvo Argentina al borde de una guerra en diciembre?",
+        "correcta": "Chile",
+        "incorrectas": [
+          "Brasil",
+          "Uruguay",
+          "Paraguay"
+        ]
+      },
+      {
+        "id": "1978-final",
+        "dificultad": 2,
+        "pregunta": "¿A qué selección le ganó Argentina la final del Mundial?",
+        "correcta": "Países Bajos",
+        "incorrectas": [
+          "Brasil",
+          "Italia",
+          "Alemania Federal"
+        ]
+      },
+      {
+        "id": "1978-estadio-final",
+        "dificultad": 2,
+        "pregunta": "¿En qué estadio se jugó la final del Mundial?",
+        "correcta": "Monumental de River",
+        "incorrectas": [
+          "La Bombonera",
+          "Estadio Chateau Carreras",
+          "El Cilindro de Avellaneda"
+        ]
+      },
+      {
+        "id": "1978-kempes",
+        "dificultad": 2,
+        "pregunta": "¿Quién fue el goleador del Mundial?",
+        "correcta": "Mario Kempes",
+        "incorrectas": [
+          "Leopoldo Luque",
+          "Daniel Bertoni",
+          "René Houseman"
+        ]
+      },
+      {
+        "id": "1978-martinez-hoz",
+        "dificultad": 3,
+        "pregunta": "¿Quién era el ministro de Economía?",
+        "correcta": "José Alfredo Martínez de Hoz",
+        "incorrectas": [
+          "Lorenzo Sigaut",
+          "Roberto Alemann",
+          "Celestino Rodrigo"
+        ]
+      }
+    ],
+    "1981": [
+      {
+        "id": "1981-viola",
+        "dificultad": 3,
+        "pregunta": "¿Quién asumió como presidente de facto en marzo?",
+        "correcta": "Roberto Viola",
+        "incorrectas": [
+          "Leopoldo Galtieri",
+          "Reynaldo Bignone",
+          "Jorge Rafael Videla"
+        ]
+      },
+      {
+        "id": "1981-sigaut",
+        "dificultad": 3,
+        "pregunta": "¿Qué ministro dijo «el que apuesta al dólar pierde»?",
+        "correcta": "Lorenzo Sigaut",
+        "incorrectas": [
+          "José Alfredo Martínez de Hoz",
+          "Roberto Alemann",
+          "Domingo Cavallo"
+        ]
+      },
+      {
+        "id": "1981-galtieri",
+        "dificultad": 2,
+        "pregunta": "¿Quién reemplazó a Viola como presidente de facto en diciembre?",
+        "correcta": "Leopoldo Galtieri",
+        "incorrectas": [
+          "Reynaldo Bignone",
+          "Jorge Rafael Videla",
+          "Carlos Lacoste"
+        ]
+      },
+      {
+        "id": "1981-boca-maradona",
+        "dificultad": 2,
+        "pregunta": "¿Con qué club salió campeón Maradona en el Metropolitano?",
+        "correcta": "Boca Juniors",
+        "incorrectas": [
+          "Argentinos Juniors",
+          "River Plate",
+          "Huracán"
+        ]
+      },
+      {
+        "id": "1981-multipartidaria",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llamó el acuerdo de partidos que se formó en julio para pedir elecciones?",
+        "correcta": "La Multipartidaria",
+        "incorrectas": [
+          "La Hora del Pueblo",
+          "El Frejuli",
+          "La Concertación"
+        ]
+      },
+      {
+        "id": "1981-teatro-abierto",
+        "dificultad": 3,
+        "pregunta": "¿Qué ciclo de teatro contra la censura se estrenó ese año?",
+        "correcta": "Teatro Abierto",
+        "incorrectas": [
+          "Teatro x la Identidad",
+          "Teatro de la Libertad",
+          "Teatro del Pueblo Joven"
+        ]
+      }
+    ],
+    "1982": [
+      {
+        "id": "1982-belgrano",
+        "dificultad": 2,
+        "pregunta": "¿Qué buque argentino hundió un submarino británico en mayo?",
+        "correcta": "ARA General Belgrano",
+        "incorrectas": [
+          "ARA Santísima Trinidad",
+          "ARA Veinticinco de Mayo",
+          "ARA Almirante Irízar"
+        ]
+      },
+      {
+        "id": "1982-festival-obras",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llamó el recital de rock que se hizo en Obras en plena guerra?",
+        "correcta": "Festival de la Solidaridad Latinoamericana",
+        "incorrectas": [
+          "Festival de la Paz",
+          "Festival Rock por la Patria",
+          "Festival Argentino de Música Joven"
+        ]
+      },
+      {
+        "id": "1982-2-abril",
+        "dificultad": 2,
+        "pregunta": "¿Qué día desembarcaron las tropas argentinas en Malvinas?",
+        "correcta": "2 de abril",
+        "incorrectas": [
+          "14 de junio",
+          "1 de mayo",
+          "25 de mayo"
+        ]
+      },
+      {
+        "id": "1982-rendicion",
+        "dificultad": 2,
+        "pregunta": "¿Qué día se rindieron las tropas argentinas en Malvinas?",
+        "correcta": "14 de junio",
+        "incorrectas": [
+          "2 de abril",
+          "20 de junio",
+          "9 de julio"
+        ]
+      },
+      {
+        "id": "1982-bignone",
+        "dificultad": 3,
+        "pregunta": "¿Quién reemplazó a Galtieri como presidente de facto?",
+        "correcta": "Reynaldo Bignone",
+        "incorrectas": [
+          "Roberto Viola",
+          "Cristino Nicolaides",
+          "Alfredo Saint Jean"
+        ]
+      },
+      {
+        "id": "1982-papa",
+        "dificultad": 2,
+        "pregunta": "¿Quién visitó el país en junio, en plena guerra?",
+        "correcta": "El papa Juan Pablo II",
+        "incorrectas": [
+          "La reina Isabel II",
+          "El presidente Ronald Reagan",
+          "El rey Juan Carlos I"
+        ]
+      },
+      {
+        "id": "1982-maradona-brasil",
+        "dificultad": 3,
+        "pregunta": "¿Contra qué selección fue expulsado Maradona en el Mundial de España?",
+        "correcta": "Brasil",
+        "incorrectas": [
+          "Italia",
+          "Bélgica",
+          "Hungría"
+        ]
+      }
+    ],
+    "1983": [
+      {
+        "id": "1983-elecciones",
+        "dificultad": 2,
+        "pregunta": "¿Qué día fueron las elecciones que devolvieron la democracia?",
+        "correcta": "30 de octubre",
+        "incorrectas": [
+          "10 de diciembre",
+          "24 de marzo",
+          "25 de mayo"
+        ]
+      },
+      {
+        "id": "1983-luder",
+        "dificultad": 2,
+        "pregunta": "¿A quién le ganó Raúl Alfonsín las elecciones presidenciales?",
+        "correcta": "Ítalo Luder",
+        "incorrectas": [
+          "Antonio Cafiero",
+          "Carlos Menem",
+          "Herminio Iglesias"
+        ]
+      },
+      {
+        "id": "1983-asuncion",
+        "dificultad": 2,
+        "pregunta": "¿Qué día asumió Alfonsín la presidencia?",
+        "correcta": "10 de diciembre",
+        "incorrectas": [
+          "30 de octubre",
+          "25 de mayo",
+          "1 de diciembre"
+        ]
+      },
+      {
+        "id": "1983-cajon",
+        "dificultad": 2,
+        "pregunta": "¿Qué candidato peronista quemó un cajón en el cierre de campaña?",
+        "correcta": "Herminio Iglesias",
+        "incorrectas": [
+          "Ítalo Luder",
+          "Antonio Cafiero",
+          "Lorenzo Miguel"
+        ]
+      },
+      {
+        "id": "1983-preambulo",
+        "dificultad": 2,
+        "pregunta": "¿Qué texto recitaba Alfonsín al cierre de sus actos?",
+        "correcta": "El Preámbulo de la Constitución",
+        "incorrectas": [
+          "El Himno Nacional",
+          "La Marcha de la UCR",
+          "El Martín Fierro"
+        ]
+      },
+      {
+        "id": "1983-sabato",
+        "dificultad": 2,
+        "pregunta": "¿Quién presidió la CONADEP, creada en diciembre?",
+        "correcta": "Ernesto Sabato",
+        "incorrectas": [
+          "Jorge Luis Borges",
+          "Adolfo Pérez Esquivel",
+          "María Elena Walsh"
+        ]
+      },
+      {
+        "id": "1983-racing",
+        "dificultad": 2,
+        "pregunta": "¿Qué equipo grande descendió a la B ese año?",
+        "correcta": "Racing Club",
+        "incorrectas": [
+          "River Plate",
+          "San Lorenzo",
+          "Independiente"
+        ]
+      }
+    ],
+    "1984": [
+      {
+        "id": "1984-nunca-mas",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llamó el informe que la CONADEP le entregó a Alfonsín en septiembre?",
+        "correcta": "Nunca Más",
+        "incorrectas": [
+          "Informe Rattenbach",
+          "Documento Final",
+          "Informe Sabato-Alfonsín"
+        ]
+      },
+      {
+        "id": "1984-consulta-beagle",
+        "dificultad": 3,
+        "pregunta": "¿Sobre qué se votó en la consulta popular de noviembre?",
+        "correcta": "El tratado de paz con Chile por el Beagle",
+        "incorrectas": [
+          "La reforma de la Constitución",
+          "La ley de divorcio",
+          "La privatización de ENTel"
+        ]
+      },
+      {
+        "id": "1984-independiente",
+        "dificultad": 2,
+        "pregunta": "¿A qué equipo le ganó Independiente la Copa Intercontinental en Tokio?",
+        "correcta": "Liverpool",
+        "incorrectas": [
+          "Juventus",
+          "Hamburgo",
+          "Nottingham Forest"
+        ]
+      },
+      {
+        "id": "1984-grinspun",
+        "dificultad": 3,
+        "pregunta": "¿Quién fue el primer ministro de Economía de Alfonsín?",
+        "correcta": "Bernardo Grinspun",
+        "incorrectas": [
+          "Juan Vital Sourrouille",
+          "Juan Carlos Pugliese",
+          "Jesús Rodríguez"
+        ]
+      },
+      {
+        "id": "1984-pan",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llamaba el plan de cajas de comida del gobierno?",
+        "correcta": "Plan Alimentario Nacional",
+        "incorrectas": [
+          "Plan Jefes y Jefas",
+          "Plan Más Vida",
+          "Plan Trabajar"
+        ]
+      },
+      {
+        "id": "1984-vaticano",
+        "dificultad": 3,
+        "pregunta": "¿Dónde se firmó en noviembre el Tratado de Paz y Amistad con Chile?",
+        "correcta": "En el Vaticano",
+        "incorrectas": [
+          "En Montevideo",
+          "En Santiago de Chile",
+          "En Buenos Aires"
+        ]
+      },
+      {
+        "id": "1984-cortazar",
+        "dificultad": 2,
+        "pregunta": "¿Qué escritor argentino murió en París en febrero?",
+        "correcta": "Julio Cortázar",
+        "incorrectas": [
+          "Jorge Luis Borges",
+          "Manuel Puig",
+          "Ernesto Sabato"
+        ]
+      }
+    ],
+    "1985": [
+      {
+        "id": "1985-austral",
+        "dificultad": 2,
+        "pregunta": "¿Qué moneda reemplazó al peso argentino en junio?",
+        "correcta": "Austral",
+        "incorrectas": [
+          "Peso convertible",
+          "Peso ley",
+          "Patacón"
+        ]
+      },
+      {
+        "id": "1985-strassera",
+        "dificultad": 3,
+        "pregunta": "¿Quién fue el fiscal del Juicio a las Juntas?",
+        "correcta": "Julio César Strassera",
+        "incorrectas": [
+          "León Arslanián",
+          "Ricardo Gil Lavedra",
+          "Andrés D'Alessio"
+        ]
+      },
+      {
+        "id": "1985-perpetua",
+        "dificultad": 3,
+        "pregunta": "¿Quiénes recibieron prisión perpetua en el Juicio a las Juntas?",
+        "correcta": "Videla y Massera",
+        "incorrectas": [
+          "Galtieri y Anaya",
+          "Viola y Lambruschini",
+          "Agosti y Graffigna"
+        ]
+      },
+      {
+        "id": "1985-argentinos",
+        "dificultad": 2,
+        "pregunta": "¿Qué club ganó la Copa Libertadores?",
+        "correcta": "Argentinos Juniors",
+        "incorrectas": [
+          "Independiente",
+          "River Plate",
+          "Estudiantes"
+        ]
+      },
+      {
+        "id": "1985-rock-pop",
+        "dificultad": 3,
+        "pregunta": "¿En qué estadio se hizo el festival Rock & Pop de noviembre?",
+        "correcta": "Vélez Sarsfield",
+        "incorrectas": [
+          "River Plate",
+          "Ferro Carril Oeste",
+          "Obras Sanitarias"
+        ]
+      },
+      {
+        "id": "1985-sourrouille",
+        "dificultad": 2,
+        "pregunta": "¿Qué ministro de Economía lanzó el Plan Austral?",
+        "correcta": "Juan Vital Sourrouille",
+        "incorrectas": [
+          "Bernardo Grinspun",
+          "Domingo Cavallo",
+          "Juan Carlos Pugliese"
+        ]
+      }
+    ],
+    "1986": [
+      {
+        "id": "1986-azteca",
+        "dificultad": 2,
+        "pregunta": "¿En qué estadio jugó Argentina la final del Mundial?",
+        "correcta": "Estadio Azteca",
+        "incorrectas": [
+          "Estadio Jalisco",
+          "Estadio Olímpico Universitario",
+          "Estadio Cuauhtémoc"
+        ]
+      },
+      {
+        "id": "1986-punto-final",
+        "dificultad": 3,
+        "pregunta": "¿Qué ley que ponía plazo a los juicios a militares se sancionó en diciembre?",
+        "correcta": "Ley de Punto Final",
+        "incorrectas": [
+          "Ley de Obediencia Debida",
+          "Ley de Pacificación Nacional",
+          "Ley de Defensa de la Democracia"
+        ]
+      },
+      {
+        "id": "1986-oscar",
+        "dificultad": 2,
+        "pregunta": "¿Qué película argentina ganó el Oscar en marzo?",
+        "correcta": "La historia oficial",
+        "incorrectas": [
+          "Camila",
+          "Esperando la carroza",
+          "Tangos, el exilio de Gardel"
+        ]
+      },
+      {
+        "id": "1986-river-tokio",
+        "dificultad": 2,
+        "pregunta": "¿A qué equipo le ganó River la Copa Intercontinental en Tokio?",
+        "correcta": "Steaua Bucarest",
+        "incorrectas": [
+          "Juventus",
+          "Dinamo de Kiev",
+          "Liverpool"
+        ]
+      },
+      {
+        "id": "1986-shilton",
+        "dificultad": 3,
+        "pregunta": "¿Qué arquero inglés recibió el gol con la mano de Maradona?",
+        "correcta": "Peter Shilton",
+        "incorrectas": [
+          "Gordon Banks",
+          "Ray Clemence",
+          "Chris Woods"
+        ]
+      },
+      {
+        "id": "1986-burruchaga",
+        "dificultad": 2,
+        "pregunta": "¿Quién hizo el gol del triunfo en la final del Mundial?",
+        "correcta": "Jorge Burruchaga",
+        "incorrectas": [
+          "Diego Maradona",
+          "Jorge Valdano",
+          "José Luis Brown"
+        ]
+      },
+      {
+        "id": "1986-viedma",
+        "dificultad": 3,
+        "pregunta": "¿A qué ciudad quiso Alfonsín trasladar la capital?",
+        "correcta": "Viedma",
+        "incorrectas": [
+          "Neuquén",
+          "Bahía Blanca",
+          "Santa Rosa"
+        ]
+      },
+      {
+        "id": "1986-borges",
+        "dificultad": 2,
+        "pregunta": "¿En qué ciudad murió Jorge Luis Borges?",
+        "correcta": "Ginebra",
+        "incorrectas": [
+          "París",
+          "Madrid",
+          "Buenos Aires"
+        ]
+      },
+      {
+        "id": "1986-sourrouille-min",
+        "dificultad": 3,
+        "pregunta": "¿Quién era el ministro de Economía?",
+        "correcta": "Juan Vital Sourrouille",
+        "incorrectas": [
+          "Bernardo Grinspun",
+          "Juan Carlos Pugliese",
+          "José Luis Machinea"
+        ]
+      }
+    ],
+    "1987": [
+      {
+        "id": "1987-semana-santa",
+        "dificultad": 3,
+        "pregunta": "¿Qué militar encabezó el levantamiento carapintada de Semana Santa?",
+        "correcta": "Aldo Rico",
+        "incorrectas": [
+          "Mohamed Alí Seineldín",
+          "Leopoldo Galtieri",
+          "Cristino Nicolaides"
+        ]
+      },
+      {
+        "id": "1987-divorcio",
+        "dificultad": 2,
+        "pregunta": "¿Qué se legalizó con una ley sancionada en junio?",
+        "correcta": "El divorcio vincular",
+        "incorrectas": [
+          "El matrimonio igualitario",
+          "El voto femenino",
+          "El cupo femenino en las listas"
+        ]
+      },
+      {
+        "id": "1987-obediencia",
+        "dificultad": 3,
+        "pregunta": "¿Qué ley de junio liberó de culpa a los militares de rango menor?",
+        "correcta": "Ley de Obediencia Debida",
+        "incorrectas": [
+          "Ley de Punto Final",
+          "Ley de Amnistía",
+          "Ley de Pacificación Nacional"
+        ]
+      },
+      {
+        "id": "1987-papa",
+        "dificultad": 2,
+        "pregunta": "¿Quién visitó el país por segunda vez en abril?",
+        "correcta": "El papa Juan Pablo II",
+        "incorrectas": [
+          "El rey Juan Carlos I",
+          "François Mitterrand",
+          "Ronald Reagan"
+        ]
+      },
+      {
+        "id": "1987-cafiero",
+        "dificultad": 2,
+        "pregunta": "¿Quién ganó la gobernación bonaerense en septiembre?",
+        "correcta": "Antonio Cafiero",
+        "incorrectas": [
+          "Juan Manuel Casella",
+          "Eduardo Duhalde",
+          "Carlos Ruckauf"
+        ]
+      },
+      {
+        "id": "1987-felices-pascuas",
+        "dificultad": 2,
+        "pregunta": "¿Qué frase dijo Alfonsín tras el levantamiento de Semana Santa?",
+        "correcta": "«Felices Pascuas, la casa está en orden»",
+        "incorrectas": [
+          "«Con la democracia se come, se cura y se educa»",
+          "«La democracia no se negocia»",
+          "«Argentinos, a las cosas»"
+        ]
+      },
+      {
+        "id": "1987-copa-america",
+        "dificultad": 3,
+        "pregunta": "¿Qué selección ganó la Copa América jugada en Argentina?",
+        "correcta": "Uruguay",
+        "incorrectas": [
+          "Chile",
+          "Argentina",
+          "Colombia"
+        ]
+      },
+      {
+        "id": "1987-luca",
+        "dificultad": 2,
+        "pregunta": "¿Qué cantante de Sumo murió en diciembre?",
+        "correcta": "Luca Prodan",
+        "incorrectas": [
+          "Germán Daffunchio",
+          "Ricardo Mollo",
+          "Diego Arnedo"
+        ]
+      }
+    ],
+    "1988": [
+      {
+        "id": "1988-villa-martelli",
+        "dificultad": 3,
+        "pregunta": "¿Quién encabezó el levantamiento militar de Villa Martelli en diciembre?",
+        "correcta": "Mohamed Alí Seineldín",
+        "incorrectas": [
+          "Aldo Rico",
+          "Leopoldo Galtieri",
+          "Cristino Nicolaides"
+        ]
+      },
+      {
+        "id": "1988-interna-pj",
+        "dificultad": 2,
+        "pregunta": "¿A quién le ganó Carlos Menem la interna peronista en julio?",
+        "correcta": "Antonio Cafiero",
+        "incorrectas": [
+          "Ítalo Luder",
+          "Eduardo Duhalde",
+          "Herminio Iglesias"
+        ]
+      },
+      {
+        "id": "1988-monte-caseros",
+        "dificultad": 3,
+        "pregunta": "¿En qué ciudad correntina se sublevó Aldo Rico en enero?",
+        "correcta": "Monte Caseros",
+        "incorrectas": [
+          "Curuzú Cuatiá",
+          "Goya",
+          "Paso de los Libres"
+        ]
+      },
+      {
+        "id": "1988-primavera",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llamó el plan económico de agosto?",
+        "correcta": "Plan Primavera",
+        "incorrectas": [
+          "Plan Austral",
+          "Plan Bonex",
+          "Plan Bunge & Born"
+        ]
+      },
+      {
+        "id": "1988-sabatini-seul",
+        "dificultad": 2,
+        "pregunta": "¿Qué medalla ganó Gabriela Sabatini en Seúl?",
+        "correcta": "Plata",
+        "incorrectas": [
+          "Oro",
+          "Bronce",
+          "Ninguna, perdió en primera ronda"
+        ]
+      },
+      {
+        "id": "1988-amnistia",
+        "dificultad": 3,
+        "pregunta": "¿Qué gira de Amnistía Internacional tocó en River en octubre?",
+        "correcta": "Human Rights Now!",
+        "incorrectas": [
+          "Live Aid",
+          "Conspiracy of Hope",
+          "Rock in Rio"
+        ]
+      },
+      {
+        "id": "1988-racing-supercopa",
+        "dificultad": 3,
+        "pregunta": "¿Qué torneo internacional ganó Racing?",
+        "correcta": "Supercopa Sudamericana",
+        "incorrectas": [
+          "Copa Libertadores",
+          "Recopa Sudamericana",
+          "Copa Conmebol"
+        ]
+      },
+      {
+        "id": "1988-miguel-abuelo",
+        "dificultad": 2,
+        "pregunta": "¿Qué líder de Los Abuelos de la Nada murió en marzo?",
+        "correcta": "Miguel Abuelo",
+        "incorrectas": [
+          "Cachorro López",
+          "Gustavo Bazterrica",
+          "Daniel Melingo"
+        ]
+      },
+      {
+        "id": "1988-sabatini-masters",
+        "dificultad": 3,
+        "pregunta": "¿Qué torneo de fin de temporada ganó Gabriela Sabatini en noviembre?",
+        "correcta": "El Masters femenino",
+        "incorrectas": [
+          "Roland Garros",
+          "El US Open",
+          "Wimbledon"
+        ]
+      }
+    ],
+    "1989": [
+      {
+        "id": "1989-asuncion-menem",
+        "dificultad": 2,
+        "pregunta": "¿Qué día asumió Menem, adelantando la entrega del mando?",
+        "correcta": "8 de julio",
+        "incorrectas": [
+          "10 de diciembre",
+          "25 de mayo",
+          "9 de julio"
+        ]
+      },
+      {
+        "id": "1989-tablada",
+        "dificultad": 3,
+        "pregunta": "¿Qué cuartel atacó el Movimiento Todos por la Patria en enero?",
+        "correcta": "La Tablada",
+        "incorrectas": [
+          "Campo de Mayo",
+          "Villa Martelli",
+          "Monte Caseros"
+        ]
+      },
+      {
+        "id": "1989-angeloz",
+        "dificultad": 2,
+        "pregunta": "¿A quién le ganó Menem las elecciones presidenciales de mayo?",
+        "correcta": "Eduardo Angeloz",
+        "incorrectas": [
+          "Álvaro Alsogaray",
+          "Antonio Cafiero",
+          "César Jaroslavsky"
+        ]
+      },
+      {
+        "id": "1989-roig",
+        "dificultad": 3,
+        "pregunta": "¿Qué ministro de Economía murió a los pocos días de asumir?",
+        "correcta": "Miguel Roig",
+        "incorrectas": [
+          "Néstor Rapanelli",
+          "Erman González",
+          "Juan Carlos Pugliese"
+        ]
+      },
+      {
+        "id": "1989-reforma-estado",
+        "dificultad": 3,
+        "pregunta": "¿Qué ley de agosto habilitó las privatizaciones?",
+        "correcta": "Ley de Reforma del Estado",
+        "incorrectas": [
+          "Ley de Convertibilidad",
+          "Ley de Entidades Financieras",
+          "Ley de Inversiones Extranjeras"
+        ]
+      },
+      {
+        "id": "1989-pugliese",
+        "dificultad": 3,
+        "pregunta": "¿Qué ministro dijo «les hablé con el corazón y me contestaron con el bolsillo»?",
+        "correcta": "Juan Carlos Pugliese",
+        "incorrectas": [
+          "Juan Vital Sourrouille",
+          "Miguel Roig",
+          "Erman González"
+        ]
+      },
+      {
+        "id": "1989-hiper",
+        "dificultad": 3,
+        "pregunta": "¿Cuánto llegó a ser la inflación de un solo mes, en julio?",
+        "correcta": "Cerca del 200%",
+        "incorrectas": [
+          "Cerca del 50%",
+          "Cerca del 100%",
+          "Cerca del 500%"
+        ]
+      }
+    ],
+    "1990": [
+      {
+        "id": "1990-goycochea",
+        "dificultad": 2,
+        "pregunta": "¿Qué arquero reemplazó a Pumpido en el Mundial y atajó penales?",
+        "correcta": "Sergio Goycochea",
+        "incorrectas": [
+          "Luis Islas",
+          "Ángel Comizzo",
+          "Fabián Cancelarich"
+        ]
+      },
+      {
+        "id": "1990-indultos",
+        "dificultad": 3,
+        "pregunta": "¿Qué firmó Menem en diciembre que liberó a los ex comandantes de las Juntas?",
+        "correcta": "Los indultos",
+        "incorrectas": [
+          "La Ley de Obediencia Debida",
+          "La Ley de Punto Final",
+          "Una amnistía votada por el Congreso"
+        ]
+      },
+      {
+        "id": "1990-bonex",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llamó el canje obligatorio de plazos fijos por bonos en enero?",
+        "correcta": "Plan Bonex",
+        "incorrectas": [
+          "Corralito",
+          "Plan Primavera",
+          "Megacanje"
+        ]
+      },
+      {
+        "id": "1990-aerolineas",
+        "dificultad": 2,
+        "pregunta": "¿A qué empresa se vendió Aerolíneas Argentinas?",
+        "correcta": "Iberia",
+        "incorrectas": [
+          "Lufthansa",
+          "Varig",
+          "American Airlines"
+        ]
+      },
+      {
+        "id": "1990-seineldin",
+        "dificultad": 3,
+        "pregunta": "¿Quién encabezó la última sublevación carapintada, en diciembre?",
+        "correcta": "Mohamed Alí Seineldín",
+        "incorrectas": [
+          "Aldo Rico",
+          "Ernesto Barreiro",
+          "Luis Polo"
+        ]
+      },
+      {
+        "id": "1990-brehme",
+        "dificultad": 3,
+        "pregunta": "¿Quién hizo el gol de Alemania en la final del Mundial?",
+        "correcta": "Andreas Brehme",
+        "incorrectas": [
+          "Lothar Matthäus",
+          "Rudi Völler",
+          "Jürgen Klinsmann"
+        ]
+      },
+      {
+        "id": "1990-caniggia",
+        "dificultad": 2,
+        "pregunta": "¿Quién hizo el gol que eliminó a Brasil en el Mundial de Italia?",
+        "correcta": "Claudio Caniggia",
+        "incorrectas": [
+          "Diego Maradona",
+          "Jorge Burruchaga",
+          "Pedro Troglio"
+        ]
+      },
+      {
+        "id": "1990-sabatini-us",
+        "dificultad": 2,
+        "pregunta": "¿Qué torneo de Grand Slam ganó Gabriela Sabatini?",
+        "correcta": "US Open",
+        "incorrectas": [
+          "Roland Garros",
+          "Wimbledon",
+          "Abierto de Australia"
+        ]
+      },
+      {
+        "id": "1990-corte",
+        "dificultad": 3,
+        "pregunta": "¿A cuántos miembros amplió Menem la Corte Suprema?",
+        "correcta": "9",
+        "incorrectas": [
+          "7",
+          "11",
+          "6"
+        ]
+      },
+      {
+        "id": "1990-erman",
+        "dificultad": 3,
+        "pregunta": "¿Quién era el ministro de Economía en la mayor parte del año?",
+        "correcta": "Erman González",
+        "incorrectas": [
+          "Domingo Cavallo",
+          "Néstor Rapanelli",
+          "Juan Vital Sourrouille"
+        ]
+      }
+    ],
+    "1991": [
+      {
+        "id": "1991-cavallo",
+        "dificultad": 2,
+        "pregunta": "¿Qué ministro de Economía impulsó la Convertibilidad?",
+        "correcta": "Domingo Cavallo",
+        "incorrectas": [
+          "Erman González",
+          "Roque Fernández",
+          "José Luis Machinea"
+        ]
+      },
+      {
+        "id": "1991-australes",
+        "dificultad": 3,
+        "pregunta": "Con la Convertibilidad, ¿cuántos australes pasaron a valer un dólar?",
+        "correcta": "10.000",
+        "incorrectas": [
+          "1.000",
+          "100.000",
+          "1.000.000"
+        ]
+      },
+      {
+        "id": "1991-cocaina",
+        "dificultad": 2,
+        "pregunta": "¿Qué le encontraron a Maradona en el control antidoping en Italia?",
+        "correcta": "Cocaína",
+        "incorrectas": [
+          "Efedrina",
+          "Anabólicos",
+          "Marihuana"
+        ]
+      },
+      {
+        "id": "1991-chile",
+        "dificultad": 2,
+        "pregunta": "¿En qué país ganó Argentina la Copa América?",
+        "correcta": "Chile",
+        "incorrectas": [
+          "Ecuador",
+          "Uruguay",
+          "Brasil"
+        ]
+      },
+      {
+        "id": "1991-batistuta",
+        "dificultad": 2,
+        "pregunta": "¿Quién fue el goleador de esa Copa América?",
+        "correcta": "Gabriel Batistuta",
+        "incorrectas": [
+          "Claudio Caniggia",
+          "Diego Simeone",
+          "Darío Franco"
+        ]
+      },
+      {
+        "id": "1991-cupo",
+        "dificultad": 2,
+        "pregunta": "¿Qué ley de noviembre obligó a que las listas tengan al menos 30% de mujeres?",
+        "correcta": "Ley de Cupo Femenino",
+        "incorrectas": [
+          "Ley de Paridad de Género",
+          "Ley de Identidad de Género",
+          "Ley Micaela"
+        ]
+      },
+      {
+        "id": "1991-duhalde",
+        "dificultad": 2,
+        "pregunta": "¿Quién ganó la gobernación bonaerense en septiembre?",
+        "correcta": "Eduardo Duhalde",
+        "incorrectas": [
+          "Antonio Cafiero",
+          "Juan Manuel Casella",
+          "Carlos Ruckauf"
+        ]
+      }
+    ],
+    "1992": [
+      {
+        "id": "1992-embajada",
+        "dificultad": 2,
+        "pregunta": "¿Qué edificio de Buenos Aires sufrió un atentado en marzo?",
+        "correcta": "La Embajada de Israel",
+        "incorrectas": [
+          "La sede de la AMIA",
+          "La Embajada de Estados Unidos",
+          "El Edificio Libertador"
+        ]
+      },
+      {
+        "id": "1992-peso",
+        "dificultad": 2,
+        "pregunta": "¿Qué moneda empezó a circular el 1 de enero?",
+        "correcta": "Peso convertible",
+        "incorrectas": [
+          "Austral",
+          "Patacón",
+          "Peso ley"
+        ]
+      },
+      {
+        "id": "1992-gas",
+        "dificultad": 3,
+        "pregunta": "¿Qué empresa estatal de gas se privatizó a fin de año?",
+        "correcta": "Gas del Estado",
+        "incorrectas": [
+          "YPF",
+          "Agua y Energía Eléctrica",
+          "ENTel"
+        ]
+      },
+      {
+        "id": "1992-rey-fahd",
+        "dificultad": 3,
+        "pregunta": "¿Qué torneo ganó la selección en Arabia Saudita en octubre?",
+        "correcta": "Copa Rey Fahd",
+        "incorrectas": [
+          "Copa Kirin",
+          "Copa Artemio Franchi",
+          "Copa Nehru"
+        ]
+      },
+      {
+        "id": "1992-newells",
+        "dificultad": 2,
+        "pregunta": "¿Qué club argentino perdió por penales la final de la Libertadores contra San Pablo?",
+        "correcta": "Newell's Old Boys",
+        "incorrectas": [
+          "River Plate",
+          "Vélez Sarsfield",
+          "Boca Juniors"
+        ]
+      },
+      {
+        "id": "1992-guns",
+        "dificultad": 2,
+        "pregunta": "¿Qué banda tocó en River en diciembre con la gira Use Your Illusion?",
+        "correcta": "Guns N' Roses",
+        "incorrectas": [
+          "Metallica",
+          "Bon Jovi",
+          "Aerosmith"
+        ]
+      },
+      {
+        "id": "1992-piazzolla",
+        "dificultad": 2,
+        "pregunta": "¿Qué músico de tango murió en julio?",
+        "correcta": "Astor Piazzolla",
+        "incorrectas": [
+          "Aníbal Troilo",
+          "Osvaldo Pugliese",
+          "Horacio Salgán"
+        ]
+      },
+      {
+        "id": "1992-cavallo",
+        "dificultad": 2,
+        "pregunta": "¿Quién era el ministro de Economía?",
+        "correcta": "Domingo Cavallo",
+        "incorrectas": [
+          "Erman González",
+          "Roque Fernández",
+          "Carlos Corach"
+        ]
+      }
+    ],
+    "1993": [
+      {
+        "id": "1993-olivos",
+        "dificultad": 2,
+        "pregunta": "¿Qué acuerdo firmaron Menem y Alfonsín en noviembre?",
+        "correcta": "Pacto de Olivos",
+        "incorrectas": [
+          "Pacto de Anillaco",
+          "Pacto de la Casa Rosada",
+          "Pacto de San Isidro"
+        ]
+      },
+      {
+        "id": "1993-colombia",
+        "dificultad": 2,
+        "pregunta": "¿Qué selección le ganó 5 a 0 a Argentina en el Monumental?",
+        "correcta": "Colombia",
+        "incorrectas": [
+          "Uruguay",
+          "Paraguay",
+          "Perú"
+        ]
+      },
+      {
+        "id": "1993-michael",
+        "dificultad": 2,
+        "pregunta": "¿Qué estrella del pop tocó en River en octubre?",
+        "correcta": "Michael Jackson",
+        "incorrectas": [
+          "Prince",
+          "Whitney Houston",
+          "Tina Turner"
+        ]
+      },
+      {
+        "id": "1993-mexico",
+        "dificultad": 2,
+        "pregunta": "¿A qué selección le ganó Argentina la final de la Copa América?",
+        "correcta": "México",
+        "incorrectas": [
+          "Ecuador",
+          "Colombia",
+          "Brasil"
+        ]
+      },
+      {
+        "id": "1993-australia",
+        "dificultad": 2,
+        "pregunta": "¿Contra qué selección jugó Argentina el repechaje para ir al Mundial?",
+        "correcta": "Australia",
+        "incorrectas": [
+          "Nueva Zelanda",
+          "Escocia",
+          "Japón"
+        ]
+      },
+      {
+        "id": "1993-ypf",
+        "dificultad": 2,
+        "pregunta": "¿Qué petrolera estatal se privatizó ese año?",
+        "correcta": "YPF",
+        "incorrectas": [
+          "Gas del Estado",
+          "ENARSA",
+          "Petroquímica Bahía Blanca"
+        ]
+      },
+      {
+        "id": "1993-cavallo",
+        "dificultad": 2,
+        "pregunta": "¿Quién era el ministro de Economía?",
+        "correcta": "Domingo Cavallo",
+        "incorrectas": [
+          "Roque Fernández",
+          "Erman González",
+          "José Luis Machinea"
+        ]
+      }
+    ],
+    "1994": [
+      {
+        "id": "1994-amia",
+        "dificultad": 2,
+        "pregunta": "¿Qué institución sufrió un atentado en julio?",
+        "correcta": "La AMIA",
+        "incorrectas": [
+          "La Embajada de Israel",
+          "La DAIA",
+          "El Hospital de Clínicas"
+        ]
+      },
+      {
+        "id": "1994-constituyente",
+        "dificultad": 3,
+        "pregunta": "¿En qué ciudad sesionó la Convención que reformó la Constitución?",
+        "correcta": "Santa Fe",
+        "incorrectas": [
+          "Córdoba",
+          "Rosario",
+          "La Plata"
+        ]
+      },
+      {
+        "id": "1994-rumania",
+        "dificultad": 2,
+        "pregunta": "¿Qué selección eliminó a Argentina en el Mundial de Estados Unidos?",
+        "correcta": "Rumania",
+        "incorrectas": [
+          "Bulgaria",
+          "Suecia",
+          "Nigeria"
+        ]
+      },
+      {
+        "id": "1994-servicio-militar",
+        "dificultad": 2,
+        "pregunta": "¿Qué se eliminó en agosto tras el caso Carrasco?",
+        "correcta": "El servicio militar obligatorio",
+        "incorrectas": [
+          "La Ley de Obediencia Debida",
+          "La pena de muerte",
+          "El voto obligatorio"
+        ]
+      },
+      {
+        "id": "1994-velez",
+        "dificultad": 2,
+        "pregunta": "¿A qué equipo le ganó Vélez la Copa Intercontinental en Tokio?",
+        "correcta": "Milan",
+        "incorrectas": [
+          "Juventus",
+          "Ajax",
+          "Barcelona"
+        ]
+      },
+      {
+        "id": "1994-mandato",
+        "dificultad": 2,
+        "pregunta": "¿A cuántos años redujo la reforma constitucional el mandato presidencial?",
+        "correcta": "4",
+        "incorrectas": [
+          "5",
+          "3",
+          "2"
+        ]
+      },
+      {
+        "id": "1994-jefe-gabinete",
+        "dificultad": 3,
+        "pregunta": "¿Qué cargo nuevo del Poder Ejecutivo creó la reforma constitucional?",
+        "correcta": "Jefe de Gabinete de Ministros",
+        "incorrectas": [
+          "Primer Ministro",
+          "Ministro Coordinador",
+          "Secretario General de la Presidencia"
+        ]
+      }
+    ],
+    "1995": [
+      {
+        "id": "1995-rio-tercero",
+        "dificultad": 3,
+        "pregunta": "¿En qué ciudad cordobesa explotó la fábrica militar en noviembre?",
+        "correcta": "Río Tercero",
+        "incorrectas": [
+          "Villa María",
+          "Río Cuarto",
+          "San Francisco"
+        ]
+      },
+      {
+        "id": "1995-bordon",
+        "dificultad": 3,
+        "pregunta": "¿Quién salió segundo en las elecciones presidenciales?",
+        "correcta": "José Octavio Bordón",
+        "incorrectas": [
+          "Horacio Massaccesi",
+          "Fernando de la Rúa",
+          "Aldo Rico"
+        ]
+      },
+      {
+        "id": "1995-monzon",
+        "dificultad": 2,
+        "pregunta": "¿Qué campeón de boxeo murió en un accidente en enero?",
+        "correcta": "Carlos Monzón",
+        "incorrectas": [
+          "Víctor Galíndez",
+          "Pascual Pérez",
+          "Oscar Bonavena"
+        ]
+      },
+      {
+        "id": "1995-stones",
+        "dificultad": 2,
+        "pregunta": "¿Qué banda tocó por primera vez en el país, en River, en febrero?",
+        "correcta": "The Rolling Stones",
+        "incorrectas": [
+          "U2",
+          "AC/DC",
+          "Kiss"
+        ]
+      },
+      {
+        "id": "1995-tequila",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llamó la crisis financiera que llegó desde México?",
+        "correcta": "Efecto Tequila",
+        "incorrectas": [
+          "Efecto Caipirinha",
+          "Efecto Vodka",
+          "Efecto Dragón"
+        ]
+      },
+      {
+        "id": "1995-mayo",
+        "dificultad": 3,
+        "pregunta": "¿En qué mes fueron las elecciones en que Menem fue reelecto?",
+        "correcta": "Mayo",
+        "incorrectas": [
+          "Octubre",
+          "Septiembre",
+          "Julio"
+        ]
+      },
+      {
+        "id": "1995-desempleo",
+        "dificultad": 3,
+        "pregunta": "¿A cuánto llegó el desempleo en mayo?",
+        "correcta": "Cerca del 18%",
+        "incorrectas": [
+          "Cerca del 8%",
+          "Cerca del 12%",
+          "Cerca del 25%"
+        ]
+      },
+      {
+        "id": "1995-bauza",
+        "dificultad": 3,
+        "pregunta": "¿Quién fue el primer jefe de Gabinete de la historia?",
+        "correcta": "Eduardo Bauzá",
+        "incorrectas": [
+          "Jorge Rodríguez",
+          "Carlos Corach",
+          "Alberto Kohan"
+        ]
+      }
+    ],
+    "1996": [
+      {
+        "id": "1996-jefe-gobierno",
+        "dificultad": 2,
+        "pregunta": "¿Quién fue el primer jefe de Gobierno porteño elegido por voto?",
+        "correcta": "Fernando de la Rúa",
+        "incorrectas": [
+          "Aníbal Ibarra",
+          "Norberto La Porta",
+          "Jorge Domínguez"
+        ]
+      },
+      {
+        "id": "1996-roque",
+        "dificultad": 3,
+        "pregunta": "¿Quién reemplazó a Cavallo en el Ministerio de Economía en julio?",
+        "correcta": "Roque Fernández",
+        "incorrectas": [
+          "José Luis Machinea",
+          "Pedro Pou",
+          "Carlos Corach"
+        ]
+      },
+      {
+        "id": "1996-river-libertadores",
+        "dificultad": 2,
+        "pregunta": "¿A qué equipo le ganó River la final de la Libertadores?",
+        "correcta": "América de Cali",
+        "incorrectas": [
+          "Universidad de Chile",
+          "Cruzeiro",
+          "Peñarol"
+        ]
+      },
+      {
+        "id": "1996-nigeria",
+        "dificultad": 2,
+        "pregunta": "¿Contra qué selección perdió Argentina la final olímpica de fútbol?",
+        "correcta": "Nigeria",
+        "incorrectas": [
+          "Brasil",
+          "Camerún",
+          "México"
+        ]
+      },
+      {
+        "id": "1996-madonna",
+        "dificultad": 2,
+        "pregunta": "¿Qué cantante grabó en el balcón de la Casa Rosada para la película «Evita»?",
+        "correcta": "Madonna",
+        "incorrectas": [
+          "Gloria Estefan",
+          "Celine Dion",
+          "Jennifer Lopez"
+        ]
+      },
+      {
+        "id": "1996-cutral-co",
+        "dificultad": 3,
+        "pregunta": "¿En qué ciudad neuquina nacieron los piquetes en junio?",
+        "correcta": "Cutral Có",
+        "incorrectas": [
+          "Zapala",
+          "Centenario",
+          "Cipolletti"
+        ]
+      },
+      {
+        "id": "1996-gilda",
+        "dificultad": 2,
+        "pregunta": "¿Qué cantante de cumbia murió en un accidente en septiembre?",
+        "correcta": "Gilda",
+        "incorrectas": [
+          "Lía Crucet",
+          "Ráfaga Rocío",
+          "Karina"
+        ]
+      }
+    ],
+    "1997": [
+      {
+        "id": "1997-cabezas",
+        "dificultad": 2,
+        "pregunta": "¿A qué empresario había fotografiado José Luis Cabezas, asesinado en enero?",
+        "correcta": "Alfredo Yabrán",
+        "incorrectas": [
+          "Franco Macri",
+          "Gregorio Pérez Companc",
+          "Eduardo Eurnekian"
+        ]
+      },
+      {
+        "id": "1997-alianza",
+        "dificultad": 2,
+        "pregunta": "¿Qué partidos formaron la Alianza en agosto?",
+        "correcta": "UCR y Frepaso",
+        "incorrectas": [
+          "UCR y PJ",
+          "Frepaso y Acción por la República",
+          "UCR y UCeDé"
+        ]
+      },
+      {
+        "id": "1997-maradona-ultimo",
+        "dificultad": 2,
+        "pregunta": "¿Contra qué equipo jugó Maradona su último partido oficial?",
+        "correcta": "River Plate",
+        "incorrectas": [
+          "Racing Club",
+          "Newell's Old Boys",
+          "Argentinos Juniors"
+        ]
+      },
+      {
+        "id": "1997-carpa-blanca",
+        "dificultad": 2,
+        "pregunta": "¿Qué protesta docente se instaló en abril frente al Congreso?",
+        "correcta": "La Carpa Blanca",
+        "incorrectas": [
+          "La Marcha Federal",
+          "El Docentazo",
+          "La Olla Popular"
+        ]
+      },
+      {
+        "id": "1997-meijide",
+        "dificultad": 2,
+        "pregunta": "¿Quién le ganó a Chiche Duhalde en la provincia de Buenos Aires en octubre?",
+        "correcta": "Graciela Fernández Meijide",
+        "incorrectas": [
+          "Elisa Carrió",
+          "Carlos Ruckauf",
+          "Fernando de la Rúa"
+        ]
+      },
+      {
+        "id": "1997-malasia",
+        "dificultad": 3,
+        "pregunta": "¿En qué país ganó Argentina el Mundial Sub-20 con Pékerman?",
+        "correcta": "Malasia",
+        "incorrectas": [
+          "Qatar",
+          "Nigeria",
+          "Emiratos Árabes"
+        ]
+      },
+      {
+        "id": "1997-jefe-gabinete",
+        "dificultad": 3,
+        "pregunta": "¿Quién era el jefe de Gabinete de Menem?",
+        "correcta": "Jorge Rodríguez",
+        "incorrectas": [
+          "Eduardo Bauzá",
+          "Carlos Corach",
+          "Alberto Kohan"
+        ]
+      }
+    ],
+    "1998": [
+      {
+        "id": "1998-yabran",
+        "dificultad": 3,
+        "pregunta": "¿En qué provincia murió Alfredo Yabrán?",
+        "correcta": "Entre Ríos",
+        "incorrectas": [
+          "Buenos Aires",
+          "Corrientes",
+          "Santa Fe"
+        ]
+      },
+      {
+        "id": "1998-mundial",
+        "dificultad": 2,
+        "pregunta": "¿Qué selección eliminó a Argentina en el Mundial de Francia?",
+        "correcta": "Países Bajos",
+        "incorrectas": [
+          "Inglaterra",
+          "Croacia",
+          "Brasil"
+        ]
+      },
+      {
+        "id": "1998-u2",
+        "dificultad": 2,
+        "pregunta": "¿Qué banda irlandesa tocó por primera vez en el país en febrero?",
+        "correcta": "U2",
+        "incorrectas": [
+          "The Cranberries",
+          "The Corrs",
+          "Sinéad O'Connor"
+        ]
+      },
+      {
+        "id": "1998-ortega",
+        "dificultad": 2,
+        "pregunta": "¿Qué jugador argentino fue expulsado contra Países Bajos en el Mundial?",
+        "correcta": "Ariel Ortega",
+        "incorrectas": [
+          "Diego Simeone",
+          "Juan Sebastián Verón",
+          "Gabriel Batistuta"
+        ]
+      },
+      {
+        "id": "1998-reino-unido",
+        "dificultad": 2,
+        "pregunta": "¿A qué país hizo Menem la primera visita oficial desde la guerra de Malvinas?",
+        "correcta": "Reino Unido",
+        "incorrectas": [
+          "Estados Unidos",
+          "Chile",
+          "Francia"
+        ]
+      },
+      {
+        "id": "1998-codigo",
+        "dificultad": 3,
+        "pregunta": "¿Qué reemplazó a los edictos policiales en la Ciudad de Buenos Aires?",
+        "correcta": "El Código de Convivencia Urbana",
+        "incorrectas": [
+          "El Código Penal",
+          "La Ley de Seguridad Ciudadana",
+          "El Código de Faltas Nacional"
+        ]
+      },
+      {
+        "id": "1998-bianchi",
+        "dificultad": 2,
+        "pregunta": "¿Qué DT llegó a Boca y salió campeón invicto del Apertura?",
+        "correcta": "Carlos Bianchi",
+        "incorrectas": [
+          "Héctor Veira",
+          "Alfio Basile",
+          "Ramón Díaz"
+        ]
+      },
+      {
+        "id": "1998-videla-bebes",
+        "dificultad": 3,
+        "pregunta": "¿Por qué causa fue detenido Videla en junio?",
+        "correcta": "Robo de bebés",
+        "incorrectas": [
+          "Contrabando de armas",
+          "La causa AMIA",
+          "Enriquecimiento ilícito"
+        ]
+      },
+      {
+        "id": "1998-roque",
+        "dificultad": 3,
+        "pregunta": "¿Quién era el ministro de Economía?",
+        "correcta": "Roque Fernández",
+        "incorrectas": [
+          "Domingo Cavallo",
+          "José Luis Machinea",
+          "Carlos Corach"
+        ]
+      },
+      {
+        "id": "1998-pizza",
+        "dificultad": 3,
+        "pregunta": "¿Qué película de Caetano y Stagnaro abrió el nuevo cine argentino?",
+        "correcta": "Pizza, birra, faso",
+        "incorrectas": [
+          "Nueve reinas",
+          "Mundo grúa",
+          "La ciénaga"
+        ]
+      }
+    ],
+    "1999": [
+      {
+        "id": "1999-segundo",
+        "dificultad": 2,
+        "pregunta": "¿Quién salió segundo en las elecciones presidenciales de octubre?",
+        "correcta": "Eduardo Duhalde",
+        "incorrectas": [
+          "Domingo Cavallo",
+          "Carlos Ruckauf",
+          "Carlos Menem"
+        ]
+      },
+      {
+        "id": "1999-lapa",
+        "dificultad": 2,
+        "pregunta": "¿Qué aerolínea tuvo un accidente en Aeroparque en agosto?",
+        "correcta": "LAPA",
+        "incorrectas": [
+          "Austral",
+          "Southern Winds",
+          "Aerolíneas Argentinas"
+        ]
+      },
+      {
+        "id": "1999-chacho",
+        "dificultad": 2,
+        "pregunta": "¿Quién fue el compañero de fórmula de De la Rúa?",
+        "correcta": "Carlos «Chacho» Álvarez",
+        "incorrectas": [
+          "Rodolfo Terragno",
+          "Federico Storani",
+          "Raúl Alfonsín"
+        ]
+      },
+      {
+        "id": "1999-ruckauf",
+        "dificultad": 2,
+        "pregunta": "¿Quién le ganó a Graciela Fernández Meijide la gobernación bonaerense?",
+        "correcta": "Carlos Ruckauf",
+        "incorrectas": [
+          "Eduardo Duhalde",
+          "Felipe Solá",
+          "Antonio Cafiero"
+        ]
+      },
+      {
+        "id": "1999-brasil",
+        "dificultad": 2,
+        "pregunta": "¿Qué país vecino devaluó en enero y golpeó a la industria argentina?",
+        "correcta": "Brasil",
+        "incorrectas": [
+          "Chile",
+          "Uruguay",
+          "Paraguay"
+        ]
+      },
+      {
+        "id": "1999-palermo",
+        "dificultad": 2,
+        "pregunta": "¿Qué delantero erró tres penales en un partido de Copa América contra Colombia?",
+        "correcta": "Martín Palermo",
+        "incorrectas": [
+          "Gabriel Batistuta",
+          "Hernán Crespo",
+          "Claudio López"
+        ]
+      },
+      {
+        "id": "1999-machinea",
+        "dificultad": 3,
+        "pregunta": "¿Quién asumió en diciembre como ministro de Economía?",
+        "correcta": "José Luis Machinea",
+        "incorrectas": [
+          "Ricardo López Murphy",
+          "Domingo Cavallo",
+          "Roque Fernández"
+        ]
+      },
+      {
+        "id": "1999-bioy",
+        "dificultad": 3,
+        "pregunta": "¿Qué escritor, gran amigo de Borges, murió en marzo?",
+        "correcta": "Adolfo Bioy Casares",
+        "incorrectas": [
+          "Ernesto Sabato",
+          "Manuel Mujica Láinez",
+          "Julio Cortázar"
+        ]
+      },
+      {
+        "id": "1999-bielsa",
+        "dificultad": 2,
+        "pregunta": "¿Quién era el DT de la selección?",
+        "correcta": "Marcelo Bielsa",
+        "incorrectas": [
+          "Daniel Passarella",
+          "José Pékerman",
+          "Alfio Basile"
+        ]
+      }
+    ],
+    "2000": [
+      {
+        "id": "2000-chacho",
+        "dificultad": 2,
+        "pregunta": "¿Quién renunció a la vicepresidencia en octubre?",
+        "correcta": "Carlos «Chacho» Álvarez",
+        "incorrectas": [
+          "Graciela Fernández Meijide",
+          "Rodolfo Terragno",
+          "Federico Storani"
+        ]
+      },
+      {
+        "id": "2000-boca-tokio",
+        "dificultad": 2,
+        "pregunta": "¿A qué equipo le ganó Boca la Copa Intercontinental en Tokio?",
+        "correcta": "Real Madrid",
+        "incorrectas": [
+          "Milan",
+          "Bayern Múnich",
+          "Juventus"
+        ]
+      },
+      {
+        "id": "2000-nueve-reinas",
+        "dificultad": 2,
+        "pregunta": "¿Qué película de Fabián Bielinsky se estrenó?",
+        "correcta": "Nueve reinas",
+        "incorrectas": [
+          "El hijo de la novia",
+          "El aura",
+          "Plata quemada"
+        ]
+      },
+      {
+        "id": "2000-leonas",
+        "dificultad": 2,
+        "pregunta": "¿Qué medalla ganaron Las Leonas en Sídney?",
+        "correcta": "Plata",
+        "incorrectas": [
+          "Oro",
+          "Bronce",
+          "Ninguna"
+        ]
+      },
+      {
+        "id": "2000-palmeiras",
+        "dificultad": 2,
+        "pregunta": "¿A qué equipo le ganó Boca la final de la Libertadores?",
+        "correcta": "Palmeiras",
+        "incorrectas": [
+          "Cruz Azul",
+          "Santos",
+          "Corinthians"
+        ]
+      },
+      {
+        "id": "2000-reforma-laboral",
+        "dificultad": 2,
+        "pregunta": "¿Qué ley estaba detrás del escándalo de coimas en el Senado?",
+        "correcta": "La reforma laboral",
+        "incorrectas": [
+          "La reforma previsional",
+          "La ley de convertibilidad",
+          "La ley de emergencia económica"
+        ]
+      },
+      {
+        "id": "2000-blindaje",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llamó el paquete de ayuda financiera anunciado en diciembre?",
+        "correcta": "El blindaje",
+        "incorrectas": [
+          "El megacanje",
+          "El corralito",
+          "El Plan Brady"
+        ]
+      },
+      {
+        "id": "2000-ibarra",
+        "dificultad": 2,
+        "pregunta": "¿Quién ganó la jefatura de Gobierno porteño en mayo?",
+        "correcta": "Aníbal Ibarra",
+        "incorrectas": [
+          "Domingo Cavallo",
+          "Jorge Telerman",
+          "Gustavo Béliz"
+        ]
+      },
+      {
+        "id": "2000-rodrigo",
+        "dificultad": 2,
+        "pregunta": "¿Qué cantante cordobés de cuarteto murió en un accidente en junio?",
+        "correcta": "Rodrigo",
+        "incorrectas": [
+          "La Mona Jiménez",
+          "Gary",
+          "Jean Carlos"
+        ]
+      },
+      {
+        "id": "2000-terragno",
+        "dificultad": 3,
+        "pregunta": "¿Quién fue el primer jefe de Gabinete de De la Rúa?",
+        "correcta": "Rodolfo Terragno",
+        "incorrectas": [
+          "Chrystian Colombo",
+          "Federico Storani",
+          "Nicolás Gallo"
+        ]
+      }
+    ],
+    "2001": [
+      {
+        "id": "2001-corralito",
+        "dificultad": 2,
+        "pregunta": "¿Qué ministro de Economía anunció el corralito?",
+        "correcta": "Domingo Cavallo",
+        "incorrectas": [
+          "Ricardo López Murphy",
+          "José Luis Machinea",
+          "Roberto Lavagna"
+        ]
+      },
+      {
+        "id": "2001-rodriguez-saa",
+        "dificultad": 3,
+        "pregunta": "¿Quién asumió como presidente el 23 de diciembre y duró una semana?",
+        "correcta": "Adolfo Rodríguez Saá",
+        "incorrectas": [
+          "Ramón Puerta",
+          "Eduardo Camaño",
+          "Eduardo Duhalde"
+        ]
+      },
+      {
+        "id": "2001-lopez-murphy",
+        "dificultad": 2,
+        "pregunta": "¿Qué ministro de Economía renunció a las dos semanas, en marzo?",
+        "correcta": "Ricardo López Murphy",
+        "incorrectas": [
+          "José Luis Machinea",
+          "Domingo Cavallo",
+          "Jorge Remes Lenicov"
+        ]
+      },
+      {
+        "id": "2001-gran-hermano",
+        "dificultad": 2,
+        "pregunta": "¿Qué reality se estrenó por primera vez en el país?",
+        "correcta": "Gran Hermano",
+        "incorrectas": [
+          "Operación Triunfo",
+          "Bailando por un sueño",
+          "Cantando por un sueño"
+        ]
+      },
+      {
+        "id": "2001-cruz-azul",
+        "dificultad": 2,
+        "pregunta": "¿A qué equipo mexicano le ganó Boca la final de la Libertadores?",
+        "correcta": "Cruz Azul",
+        "incorrectas": [
+          "América",
+          "Pumas",
+          "Chivas"
+        ]
+      },
+      {
+        "id": "2001-saviola",
+        "dificultad": 2,
+        "pregunta": "¿Quién fue la figura del Mundial Sub-20 que ganó Argentina en casa?",
+        "correcta": "Javier Saviola",
+        "incorrectas": [
+          "Andrés D'Alessandro",
+          "Esteban Cambiasso",
+          "Juan Román Riquelme"
+        ]
+      },
+      {
+        "id": "2001-helicoptero",
+        "dificultad": 2,
+        "pregunta": "¿En qué se fue De la Rúa de la Casa Rosada el 20 de diciembre?",
+        "correcta": "En helicóptero",
+        "incorrectas": [
+          "En auto oficial",
+          "Caminando",
+          "En ambulancia"
+        ]
+      },
+      {
+        "id": "2001-voto-bronca",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llamó al voto en blanco y anulado masivo de octubre?",
+        "correcta": "Voto bronca",
+        "incorrectas": [
+          "Voto castigo",
+          "Voto útil",
+          "Voto cadena"
+        ]
+      }
+    ],
+    "2002": [
+      {
+        "id": "2002-convertibilidad",
+        "dificultad": 2,
+        "pregunta": "¿Qué terminó en enero, poniendo fin al «uno a uno»?",
+        "correcta": "La Convertibilidad",
+        "incorrectas": [
+          "El corralito",
+          "El Plan Austral",
+          "El blindaje"
+        ]
+      },
+      {
+        "id": "2002-duhalde",
+        "dificultad": 2,
+        "pregunta": "¿Quién asumió la presidencia el 1 de enero, elegido por la Asamblea Legislativa?",
+        "correcta": "Eduardo Duhalde",
+        "incorrectas": [
+          "Adolfo Rodríguez Saá",
+          "Ramón Puerta",
+          "Eduardo Camaño"
+        ]
+      },
+      {
+        "id": "2002-lavagna",
+        "dificultad": 2,
+        "pregunta": "¿Quién asumió en el Ministerio de Economía en abril?",
+        "correcta": "Roberto Lavagna",
+        "incorrectas": [
+          "Jorge Remes Lenicov",
+          "Domingo Cavallo",
+          "Ricardo López Murphy"
+        ]
+      },
+      {
+        "id": "2002-jefes",
+        "dificultad": 2,
+        "pregunta": "¿Qué plan social masivo se lanzó ese año?",
+        "correcta": "Plan Jefes y Jefas de Hogar",
+        "incorrectas": [
+          "Plan Trabajar",
+          "Asignación Universal por Hijo",
+          "Plan Potenciar Trabajo"
+        ]
+      },
+      {
+        "id": "2002-mundial",
+        "dificultad": 2,
+        "pregunta": "¿En qué instancia quedó afuera Argentina del Mundial de Corea y Japón?",
+        "correcta": "En la fase de grupos",
+        "incorrectas": [
+          "En octavos de final",
+          "En cuartos de final",
+          "En semifinales"
+        ]
+      },
+      {
+        "id": "2002-basquet",
+        "dificultad": 2,
+        "pregunta": "¿Contra qué selección perdió Argentina la final del Mundial de básquet?",
+        "correcta": "Yugoslavia",
+        "incorrectas": [
+          "Estados Unidos",
+          "España",
+          "Lituania"
+        ]
+      },
+      {
+        "id": "2002-leonas",
+        "dificultad": 3,
+        "pregunta": "¿En qué ciudad ganaron Las Leonas su primer Mundial?",
+        "correcta": "Perth",
+        "incorrectas": [
+          "Rosario",
+          "Utrecht",
+          "Madrid"
+        ]
+      },
+      {
+        "id": "2002-dolar",
+        "dificultad": 3,
+        "pregunta": "¿A cuánto llegó el dólar a mitad de año?",
+        "correcta": "Casi 4 pesos",
+        "incorrectas": [
+          "Casi 2 pesos",
+          "Casi 10 pesos",
+          "Casi 1,50 pesos"
+        ]
+      },
+      {
+        "id": "2002-tita",
+        "dificultad": 3,
+        "pregunta": "¿Qué actriz y cantante de tango, «la Morocha Argentina», murió en diciembre?",
+        "correcta": "Tita Merello",
+        "incorrectas": [
+          "Libertad Lamarque",
+          "Nelly Omar",
+          "Niní Marshall"
+        ]
+      }
+    ],
+    "2003": [
+      {
+        "id": "2003-ballotage",
+        "dificultad": 2,
+        "pregunta": "¿Quién se bajó del ballotage contra Néstor Kirchner?",
+        "correcta": "Carlos Menem",
+        "incorrectas": [
+          "Ricardo López Murphy",
+          "Elisa Carrió",
+          "Adolfo Rodríguez Saá"
+        ]
+      },
+      {
+        "id": "2003-nulidad",
+        "dificultad": 3,
+        "pregunta": "¿Qué leyes anuló el Congreso en agosto?",
+        "correcta": "Punto Final y Obediencia Debida",
+        "incorrectas": [
+          "Convertibilidad y Reforma del Estado",
+          "Reforma Laboral y Emergencia Económica",
+          "Indultos y Amnistía"
+        ]
+      },
+      {
+        "id": "2003-santa-fe",
+        "dificultad": 3,
+        "pregunta": "¿Qué río desbordó e inundó la ciudad de Santa Fe en abril?",
+        "correcta": "Salado",
+        "incorrectas": [
+          "Paraná",
+          "Carcarañá",
+          "Colastiné"
+        ]
+      },
+      {
+        "id": "2003-boca-milan",
+        "dificultad": 2,
+        "pregunta": "¿A qué equipo le ganó Boca por penales la Copa Intercontinental en diciembre?",
+        "correcta": "Milan",
+        "incorrectas": [
+          "Real Madrid",
+          "Porto",
+          "Bayern Múnich"
+        ]
+      },
+      {
+        "id": "2003-nazareno",
+        "dificultad": 3,
+        "pregunta": "¿Qué presidente de la Corte Suprema renunció ante el pedido de juicio político?",
+        "correcta": "Julio Nazareno",
+        "incorrectas": [
+          "Carlos Fayt",
+          "Enrique Petracchi",
+          "Augusto Belluscio"
+        ]
+      },
+      {
+        "id": "2003-asuncion",
+        "dificultad": 2,
+        "pregunta": "¿Qué día asumió Néstor Kirchner?",
+        "correcta": "25 de mayo",
+        "incorrectas": [
+          "10 de diciembre",
+          "1 de enero",
+          "20 de junio"
+        ]
+      },
+      {
+        "id": "2003-22",
+        "dificultad": 3,
+        "pregunta": "¿Con qué porcentaje aproximado de votos llegó Kirchner a la presidencia?",
+        "correcta": "22%",
+        "incorrectas": [
+          "35%",
+          "45%",
+          "54%"
+        ]
+      },
+      {
+        "id": "2003-spurs",
+        "dificultad": 2,
+        "pregunta": "¿Con qué equipo salió campeón de la NBA Manu Ginóbili?",
+        "correcta": "San Antonio Spurs",
+        "incorrectas": [
+          "Los Angeles Lakers",
+          "Dallas Mavericks",
+          "Detroit Pistons"
+        ]
+      },
+      {
+        "id": "2003-santos",
+        "dificultad": 2,
+        "pregunta": "¿A qué equipo le ganó Boca la final de la Libertadores?",
+        "correcta": "Santos",
+        "incorrectas": [
+          "Palmeiras",
+          "Gremio",
+          "Cruz Azul"
+        ]
+      },
+      {
+        "id": "2003-ibarra-macri",
+        "dificultad": 2,
+        "pregunta": "¿A quién le ganó Aníbal Ibarra el ballotage porteño?",
+        "correcta": "Mauricio Macri",
+        "incorrectas": [
+          "Elisa Carrió",
+          "Luis Zamora",
+          "Patricia Bullrich"
+        ]
+      },
+      {
+        "id": "2003-lavagna",
+        "dificultad": 2,
+        "pregunta": "¿Qué ministro de Economía de Duhalde siguió con Kirchner?",
+        "correcta": "Roberto Lavagna",
+        "incorrectas": [
+          "Jorge Remes Lenicov",
+          "Felisa Miceli",
+          "Martín Redrado"
+        ]
+      },
+      {
+        "id": "2003-sola",
+        "dificultad": 2,
+        "pregunta": "¿Quién ganó la gobernación bonaerense?",
+        "correcta": "Felipe Solá",
+        "incorrectas": [
+          "Carlos Ruckauf",
+          "Daniel Scioli",
+          "Luis Patti"
+        ]
+      },
+      {
+        "id": "2003-scioli",
+        "dificultad": 2,
+        "pregunta": "¿Quién fue el vicepresidente de Néstor Kirchner?",
+        "correcta": "Daniel Scioli",
+        "incorrectas": [
+          "Julio Cobos",
+          "Amado Boudou",
+          "Carlos Ruckauf"
+        ]
+      },
+      {
+        "id": "2003-zaffaroni",
+        "dificultad": 3,
+        "pregunta": "¿Qué jurista se sumó a la Corte Suprema?",
+        "correcta": "Eugenio Zaffaroni",
+        "incorrectas": [
+          "Ricardo Lorenzetti",
+          "Carmen Argibay",
+          "Elena Highton"
+        ]
+      },
+      {
+        "id": "2003-ot",
+        "dificultad": 2,
+        "pregunta": "¿Qué reality de cantantes se estrenó en Telefe?",
+        "correcta": "Operación Triunfo",
+        "incorrectas": [
+          "Cantando por un sueño",
+          "La Voz Argentina",
+          "Talento Argentino"
+        ]
+      },
+      {
+        "id": "2003-bianchi-japon",
+        "dificultad": 2,
+        "pregunta": "¿Quién era el DT de Boca campeón de la Intercontinental en Japón?",
+        "correcta": "Carlos Bianchi",
+        "incorrectas": [
+          "Miguel Ángel Russo",
+          "Alfio Basile",
+          "Óscar Tabárez"
+        ]
+      }
+    ],
+    "2004": [
+      {
+        "id": "2004-atenas",
+        "dificultad": 2,
+        "pregunta": "¿En qué ciudad ganó Argentina el oro olímpico en básquet?",
+        "correcta": "Atenas",
+        "incorrectas": [
+          "Pekín",
+          "Sídney",
+          "Barcelona"
+        ]
+      },
+      {
+        "id": "2004-tevez",
+        "dificultad": 2,
+        "pregunta": "¿Quién fue el goleador de Argentina en el oro olímpico de fútbol?",
+        "correcta": "Carlos Tevez",
+        "incorrectas": [
+          "Mauro Rosales",
+          "Andrés D'Alessandro",
+          "Javier Mascherano"
+        ]
+      },
+      {
+        "id": "2004-esma",
+        "dificultad": 3,
+        "pregunta": "¿Qué predio se anunció el 24 de marzo como espacio para la memoria?",
+        "correcta": "La ESMA",
+        "incorrectas": [
+          "Campo de Mayo",
+          "El Club Atlético",
+          "Automotores Orletti"
+        ]
+      },
+      {
+        "id": "2004-copa-america",
+        "dificultad": 2,
+        "pregunta": "¿Qué selección le ganó a Argentina por penales la final de la Copa América?",
+        "correcta": "Brasil",
+        "incorrectas": [
+          "Uruguay",
+          "Colombia",
+          "Perú"
+        ]
+      },
+      {
+        "id": "2004-gaudio",
+        "dificultad": 2,
+        "pregunta": "¿A quién le ganó Gastón Gaudio la final de Roland Garros?",
+        "correcta": "Guillermo Coria",
+        "incorrectas": [
+          "David Nalbandian",
+          "Roger Federer",
+          "Juan Carlos Ferrero"
+        ]
+      },
+      {
+        "id": "2004-messi-debut",
+        "dificultad": 3,
+        "pregunta": "¿Contra qué equipo debutó Messi en partido oficial con el Barcelona?",
+        "correcta": "Espanyol",
+        "incorrectas": [
+          "Real Madrid",
+          "Valencia",
+          "Sevilla"
+        ]
+      },
+      {
+        "id": "2004-cuadro",
+        "dificultad": 2,
+        "pregunta": "¿Qué cuadro mandó a bajar Kirchner en el Colegio Militar?",
+        "correcta": "El de Videla y Bignone",
+        "incorrectas": [
+          "El de Perón",
+          "El de Galtieri y Viola",
+          "El de Onganía"
+        ]
+      },
+      {
+        "id": "2004-bielsa",
+        "dificultad": 2,
+        "pregunta": "¿Quién era el DT del oro olímpico en fútbol?",
+        "correcta": "Marcelo Bielsa",
+        "incorrectas": [
+          "José Pékerman",
+          "Alfio Basile",
+          "Sergio Batista"
+        ]
+      },
+      {
+        "id": "2004-italia",
+        "dificultad": 2,
+        "pregunta": "¿A qué selección le ganó Argentina la final olímpica de básquet?",
+        "correcta": "Italia",
+        "incorrectas": [
+          "Estados Unidos",
+          "Lituania",
+          "España"
+        ]
+      },
+      {
+        "id": "2004-paraguay",
+        "dificultad": 2,
+        "pregunta": "¿A qué selección le ganó Argentina la final olímpica de fútbol?",
+        "correcta": "Paraguay",
+        "incorrectas": [
+          "Italia",
+          "Brasil",
+          "Nigeria"
+        ]
+      },
+      {
+        "id": "2004-highton",
+        "dificultad": 3,
+        "pregunta": "¿Quién fue la primera mujer en la Corte Suprema en democracia?",
+        "correcta": "Elena Highton de Nolasco",
+        "incorrectas": [
+          "Carmen Argibay",
+          "Margarita Argúas",
+          "Aída Kemelmajer"
+        ]
+      },
+      {
+        "id": "2004-enarsa",
+        "dificultad": 3,
+        "pregunta": "¿Qué empresa estatal de energía se creó?",
+        "correcta": "ENARSA",
+        "incorrectas": [
+          "YPF",
+          "Gas del Estado",
+          "CAMMESA"
+        ]
+      },
+      {
+        "id": "2004-gallina",
+        "dificultad": 2,
+        "pregunta": "¿Qué jugador de Boca hizo «la gallina» en la semifinal contra River?",
+        "correcta": "Carlos Tevez",
+        "incorrectas": [
+          "Guillermo Barros Schelotto",
+          "Martín Palermo",
+          "Rolando Schiavi"
+        ]
+      },
+      {
+        "id": "2004-once-caldas",
+        "dificultad": 2,
+        "pregunta": "¿Contra qué equipo colombiano perdió Boca la final de la Libertadores?",
+        "correcta": "Once Caldas",
+        "incorrectas": [
+          "Atlético Nacional",
+          "América de Cali",
+          "Millonarios"
+        ]
+      },
+      {
+        "id": "2004-floricienta",
+        "dificultad": 2,
+        "pregunta": "¿Qué tira de Cris Morena con Florencia Bertotti se estrenó?",
+        "correcta": "Floricienta",
+        "incorrectas": [
+          "Chiquititas",
+          "Rebelde Way",
+          "Casi Ángeles"
+        ]
+      },
+      {
+        "id": "2004-lavagna",
+        "dificultad": 2,
+        "pregunta": "¿Quién era el ministro de Economía?",
+        "correcta": "Roberto Lavagna",
+        "incorrectas": [
+          "Felisa Miceli",
+          "Martín Redrado",
+          "Alfonso Prat-Gay"
+        ]
+      },
+      {
+        "id": "2004-mvp",
+        "dificultad": 3,
+        "pregunta": "¿Quién fue elegido el mejor jugador del torneo olímpico de básquet?",
+        "correcta": "Manu Ginóbili",
+        "incorrectas": [
+          "Luis Scola",
+          "Andrés Nocioni",
+          "Carlos Delfino"
+        ]
+      },
+      {
+        "id": "2004-leonas-bronce",
+        "dificultad": 2,
+        "pregunta": "¿Qué medalla ganaron Las Leonas en Atenas?",
+        "correcta": "Bronce",
+        "incorrectas": [
+          "Oro",
+          "Plata",
+          "Ninguna"
+        ]
+      },
+      {
+        "id": "2004-menem-chile",
+        "dificultad": 3,
+        "pregunta": "¿De qué país volvió Menem en diciembre, después de más de un año viviendo allí?",
+        "correcta": "Chile",
+        "incorrectas": [
+          "Uruguay",
+          "Estados Unidos",
+          "España"
+        ]
+      }
+    ],
+    "2005": [
+      {
+        "id": "2005-cumbre",
+        "dificultad": 2,
+        "pregunta": "¿Qué ciudad fue sede de la Cumbre de las Américas donde se rechazó el ALCA?",
+        "correcta": "Mar del Plata",
+        "incorrectas": [
+          "Córdoba",
+          "Rosario",
+          "Salta"
+        ]
+      },
+      {
+        "id": "2005-simon",
+        "dificultad": 3,
+        "pregunta": "¿Qué declaró la Corte Suprema en junio con el fallo Simón?",
+        "correcta": "La inconstitucionalidad de Punto Final y Obediencia Debida",
+        "incorrectas": [
+          "La nulidad de los indultos de Menem",
+          "La inconstitucionalidad del corralito",
+          "La validez de la Ley de Convertibilidad"
+        ]
+      },
+      {
+        "id": "2005-miceli",
+        "dificultad": 3,
+        "pregunta": "¿Quién reemplazó a Roberto Lavagna en el Ministerio de Economía?",
+        "correcta": "Felisa Miceli",
+        "incorrectas": [
+          "Martín Lousteau",
+          "Amado Boudou",
+          "Miguel Peirano"
+        ]
+      },
+      {
+        "id": "2005-canje",
+        "dificultad": 3,
+        "pregunta": "¿Qué porcentaje de los acreedores aceptó el canje de deuda?",
+        "correcta": "Cerca del 76%",
+        "incorrectas": [
+          "Cerca del 50%",
+          "Cerca del 93%",
+          "Cerca del 99%"
+        ]
+      },
+      {
+        "id": "2005-chiche",
+        "dificultad": 2,
+        "pregunta": "¿A quién le ganó Cristina Kirchner la banca de senadora bonaerense?",
+        "correcta": "Chiche Duhalde",
+        "incorrectas": [
+          "Elisa Carrió",
+          "Ricardo López Murphy",
+          "Felipe Solá"
+        ]
+      },
+      {
+        "id": "2005-sub20",
+        "dificultad": 2,
+        "pregunta": "¿En qué país ganó Argentina el Mundial Sub-20 con Messi?",
+        "correcta": "Países Bajos",
+        "incorrectas": [
+          "Argentina",
+          "Canadá",
+          "Emiratos Árabes"
+        ]
+      },
+      {
+        "id": "2005-confederaciones",
+        "dificultad": 2,
+        "pregunta": "¿Contra qué selección perdió Argentina la final de la Copa Confederaciones?",
+        "correcta": "Brasil",
+        "incorrectas": [
+          "Alemania",
+          "México",
+          "Francia"
+        ]
+      },
+      {
+        "id": "2005-pistons",
+        "dificultad": 3,
+        "pregunta": "¿Contra qué equipo ganó Ginóbili su segunda final de la NBA?",
+        "correcta": "Detroit Pistons",
+        "incorrectas": [
+          "Miami Heat",
+          "Cleveland Cavaliers",
+          "New Jersey Nets"
+        ]
+      },
+      {
+        "id": "2005-noche-10",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llamaba el programa de TV que condujo Maradona?",
+        "correcta": "La Noche del 10",
+        "incorrectas": [
+          "El Show del Diez",
+          "Diego en Casa",
+          "Fiesta del 10"
+        ]
+      },
+      {
+        "id": "2005-shell",
+        "dificultad": 3,
+        "pregunta": "¿A qué petrolera llamó Kirchner a boicotear?",
+        "correcta": "Shell",
+        "incorrectas": [
+          "Esso",
+          "Repsol-YPF",
+          "Petrobras"
+        ]
+      },
+      {
+        "id": "2005-pappo",
+        "dificultad": 2,
+        "pregunta": "¿Qué guitarrista de blues y rock murió en un accidente en febrero?",
+        "correcta": "Pappo",
+        "incorrectas": [
+          "Billy Bond",
+          "Claudio Gabis",
+          "Javier Martínez"
+        ]
+      },
+      {
+        "id": "2005-fmi-anuncio",
+        "dificultad": 2,
+        "pregunta": "¿Qué anunció Kirchner en diciembre?",
+        "correcta": "El pago total de la deuda con el FMI",
+        "incorrectas": [
+          "La estatización de YPF",
+          "El fin de la Convertibilidad",
+          "Un canje de deuda con el Club de París"
+        ]
+      },
+      {
+        "id": "2005-macri-diputado",
+        "dificultad": 3,
+        "pregunta": "¿Qué cargo ganó Mauricio Macri en las elecciones de octubre?",
+        "correcta": "Diputado nacional",
+        "incorrectas": [
+          "Jefe de Gobierno porteño",
+          "Senador nacional",
+          "Legislador porteño"
+        ]
+      },
+      {
+        "id": "2005-messi-premios",
+        "dificultad": 3,
+        "pregunta": "¿Qué premios ganó Messi en el Mundial Sub-20?",
+        "correcta": "Balón de Oro y Botín de Oro",
+        "incorrectas": [
+          "Solo el Botín de Oro",
+          "Solo el Balón de Oro",
+          "El premio al mejor joven"
+        ]
+      }
+    ],
+    "2006": [
+      {
+        "id": "2006-fmi",
+        "dificultad": 2,
+        "pregunta": "¿A qué organismo le pagó Argentina toda su deuda en enero?",
+        "correcta": "Fondo Monetario Internacional",
+        "incorrectas": [
+          "Banco Mundial",
+          "Club de París",
+          "Banco Interamericano de Desarrollo"
+        ]
+      },
+      {
+        "id": "2006-mundial",
+        "dificultad": 2,
+        "pregunta": "¿Qué selección eliminó a Argentina por penales en el Mundial?",
+        "correcta": "Alemania",
+        "incorrectas": [
+          "Italia",
+          "Portugal",
+          "Francia"
+        ]
+      },
+      {
+        "id": "2006-botnia",
+        "dificultad": 2,
+        "pregunta": "¿Contra qué papelera protestaban los vecinos de Gualeguaychú?",
+        "correcta": "Botnia",
+        "incorrectas": [
+          "Arcor",
+          "Repsol",
+          "Papel Prensa"
+        ]
+      },
+      {
+        "id": "2006-serbia",
+        "dificultad": 2,
+        "pregunta": "¿Por cuánto le ganó Argentina a Serbia y Montenegro en el Mundial?",
+        "correcta": "6 a 0",
+        "incorrectas": [
+          "4 a 0",
+          "3 a 1",
+          "5 a 2"
+        ]
+      },
+      {
+        "id": "2006-pekerman",
+        "dificultad": 2,
+        "pregunta": "¿Quién era el DT en el Mundial de Alemania?",
+        "correcta": "José Pékerman",
+        "incorrectas": [
+          "Marcelo Bielsa",
+          "Alfio Basile",
+          "Diego Maradona"
+        ]
+      },
+      {
+        "id": "2006-educacion",
+        "dificultad": 3,
+        "pregunta": "¿Qué ley de diciembre reemplazó a la Ley Federal de Educación?",
+        "correcta": "Ley de Educación Nacional",
+        "incorrectas": [
+          "Ley de Educación Superior",
+          "Ley de Financiamiento Educativo",
+          "Ley de Educación Técnica"
+        ]
+      },
+      {
+        "id": "2006-moscu",
+        "dificultad": 3,
+        "pregunta": "¿En qué ciudad perdió Argentina la final de la Copa Davis?",
+        "correcta": "Moscú",
+        "incorrectas": [
+          "Madrid",
+          "Sevilla",
+          "Praga"
+        ]
+      },
+      {
+        "id": "2006-bailando",
+        "dificultad": 2,
+        "pregunta": "¿Qué certamen de baile de Tinelli se estrenó?",
+        "correcta": "Bailando por un sueño",
+        "incorrectas": [
+          "Cantando por un sueño",
+          "Patinando por un sueño",
+          "Showmatch Baila"
+        ]
+      },
+      {
+        "id": "2006-estudiantes",
+        "dificultad": 2,
+        "pregunta": "¿Qué equipo le ganó a Boca el desempate del Apertura?",
+        "correcta": "Estudiantes de La Plata",
+        "incorrectas": [
+          "River Plate",
+          "San Lorenzo",
+          "Vélez Sarsfield"
+        ]
+      },
+      {
+        "id": "2006-carne",
+        "dificultad": 3,
+        "pregunta": "¿Qué exportación suspendió el gobierno en marzo para bajar los precios?",
+        "correcta": "La carne vacuna",
+        "incorrectas": [
+          "El trigo",
+          "La soja",
+          "La leche"
+        ]
+      },
+      {
+        "id": "2006-miceli",
+        "dificultad": 3,
+        "pregunta": "¿Quién era la ministra de Economía?",
+        "correcta": "Felisa Miceli",
+        "incorrectas": [
+          "Cristina Kirchner",
+          "Débora Giorgi",
+          "Nilda Garré"
+        ]
+      },
+      {
+        "id": "2006-24-marzo",
+        "dificultad": 2,
+        "pregunta": "¿Qué fecha se convirtió por ley en feriado nacional inamovible?",
+        "correcta": "24 de marzo",
+        "incorrectas": [
+          "2 de abril",
+          "17 de agosto",
+          "20 de noviembre"
+        ]
+      },
+      {
+        "id": "2006-aysa",
+        "dificultad": 3,
+        "pregunta": "¿Qué empresa estatal reemplazó a Aguas Argentinas?",
+        "correcta": "AySA",
+        "incorrectas": [
+          "ENARSA",
+          "ABSA",
+          "Aguas Cordobesas"
+        ]
+      },
+      {
+        "id": "2006-crespo",
+        "dificultad": 2,
+        "pregunta": "¿Quién fue el goleador de Argentina en el Mundial de Alemania?",
+        "correcta": "Hernán Crespo",
+        "incorrectas": [
+          "Lionel Messi",
+          "Maxi Rodríguez",
+          "Carlos Tevez"
+        ]
+      }
+    ],
+    "2007": [
+      {
+        "id": "2007-valija",
+        "dificultad": 3,
+        "pregunta": "¿Quién llegó a Aeroparque con una valija con casi 800 mil dólares?",
+        "correcta": "Guido Antonini Wilson",
+        "incorrectas": [
+          "Ricardo Jaime",
+          "Lázaro Báez",
+          "Ricardo Echegaray"
+        ]
+      },
+      {
+        "id": "2007-carrio",
+        "dificultad": 2,
+        "pregunta": "¿Quién salió segunda en las elecciones presidenciales de octubre?",
+        "correcta": "Elisa Carrió",
+        "incorrectas": [
+          "Roberto Lavagna",
+          "Alberto Rodríguez Saá",
+          "Ricardo López Murphy"
+        ]
+      },
+      {
+        "id": "2007-pumas",
+        "dificultad": 2,
+        "pregunta": "¿En qué puesto terminaron Los Pumas en el Mundial de rugby de Francia?",
+        "correcta": "Tercero",
+        "incorrectas": [
+          "Cuarto",
+          "Segundo",
+          "Quinto"
+        ]
+      },
+      {
+        "id": "2007-gremio",
+        "dificultad": 2,
+        "pregunta": "¿A qué equipo le ganó Boca la final de la Libertadores?",
+        "correcta": "Gremio",
+        "incorrectas": [
+          "Santos",
+          "Cruzeiro",
+          "Palmeiras"
+        ]
+      },
+      {
+        "id": "2007-milan",
+        "dificultad": 2,
+        "pregunta": "¿Contra qué equipo perdió Boca la final del Mundial de Clubes en diciembre?",
+        "correcta": "Milan",
+        "incorrectas": [
+          "Barcelona",
+          "Manchester United",
+          "Inter"
+        ]
+      },
+      {
+        "id": "2007-copa-america",
+        "dificultad": 2,
+        "pregunta": "¿Por cuánto perdió Argentina la final de la Copa América contra Brasil?",
+        "correcta": "3 a 0",
+        "incorrectas": [
+          "1 a 0",
+          "2 a 1",
+          "4 a 1"
+        ]
+      },
+      {
+        "id": "2007-filmus",
+        "dificultad": 2,
+        "pregunta": "¿A quién le ganó Macri el ballotage porteño?",
+        "correcta": "Daniel Filmus",
+        "incorrectas": [
+          "Jorge Telerman",
+          "Aníbal Ibarra",
+          "Elisa Carrió"
+        ]
+      },
+      {
+        "id": "2007-scioli",
+        "dificultad": 2,
+        "pregunta": "¿Quién ganó la gobernación bonaerense?",
+        "correcta": "Daniel Scioli",
+        "incorrectas": [
+          "Felipe Solá",
+          "Francisco de Narváez",
+          "Margarita Stolbizer"
+        ]
+      },
+      {
+        "id": "2007-indec",
+        "dificultad": 2,
+        "pregunta": "¿Qué organismo fue intervenido en enero y empezó a medir mal la inflación?",
+        "correcta": "El INDEC",
+        "incorrectas": [
+          "El Banco Central",
+          "La AFIP",
+          "La ANSES"
+        ]
+      },
+      {
+        "id": "2007-cobos-vp",
+        "dificultad": 2,
+        "pregunta": "¿Quién fue electo vicepresidente junto a Cristina Kirchner?",
+        "correcta": "Julio Cobos",
+        "incorrectas": [
+          "Daniel Scioli",
+          "Amado Boudou",
+          "Aníbal Fernández"
+        ]
+      },
+      {
+        "id": "2007-cavaliers",
+        "dificultad": 3,
+        "pregunta": "¿Contra qué equipo ganó Ginóbili su tercera final de la NBA?",
+        "correcta": "Cleveland Cavaliers",
+        "incorrectas": [
+          "Detroit Pistons",
+          "Miami Heat",
+          "Boston Celtics"
+        ]
+      },
+      {
+        "id": "2007-casi-angeles",
+        "dificultad": 2,
+        "pregunta": "¿Qué serie juvenil de Cris Morena se estrenó?",
+        "correcta": "Casi Ángeles",
+        "incorrectas": [
+          "Floricienta",
+          "Rebelde Way",
+          "Patito Feo"
+        ]
+      },
+      {
+        "id": "2007-fontanarrosa",
+        "dificultad": 2,
+        "pregunta": "¿Qué humorista rosarino, creador de Inodoro Pereyra, murió en julio?",
+        "correcta": "Roberto Fontanarrosa",
+        "incorrectas": [
+          "Quino",
+          "Caloi",
+          "Hermenegildo Sábat"
+        ]
+      },
+      {
+        "id": "2007-basile",
+        "dificultad": 2,
+        "pregunta": "¿Quién era el DT de la selección?",
+        "correcta": "Alfio Basile",
+        "incorrectas": [
+          "José Pékerman",
+          "Diego Maradona",
+          "Marcelo Bielsa"
+        ]
+      },
+      {
+        "id": "2007-gobernadora",
+        "dificultad": 3,
+        "pregunta": "¿En qué provincia fue electa por primera vez una mujer como gobernadora?",
+        "correcta": "Tierra del Fuego",
+        "incorrectas": [
+          "Catamarca",
+          "Santa Cruz",
+          "Mendoza"
+        ]
+      }
+    ],
+    "2008": [
+      {
+        "id": "2008-cobos",
+        "dificultad": 2,
+        "pregunta": "¿Quién desempató en el Senado la votación de la Resolución 125?",
+        "correcta": "Julio Cobos",
+        "incorrectas": [
+          "Daniel Scioli",
+          "Alberto Fernández",
+          "José Pampuro"
+        ]
+      },
+      {
+        "id": "2008-afjp",
+        "dificultad": 2,
+        "pregunta": "¿Qué sistema jubilatorio se eliminó en noviembre?",
+        "correcta": "Las AFJP",
+        "incorrectas": [
+          "El ANSES",
+          "El PAMI",
+          "Las cajas provinciales"
+        ]
+      },
+      {
+        "id": "2008-di-maria",
+        "dificultad": 2,
+        "pregunta": "¿Quién hizo el gol de la final olímpica de fútbol en Pekín?",
+        "correcta": "Ángel Di María",
+        "incorrectas": [
+          "Lionel Messi",
+          "Sergio Agüero",
+          "Juan Román Riquelme"
+        ]
+      },
+      {
+        "id": "2008-mar-del-plata",
+        "dificultad": 2,
+        "pregunta": "¿En qué ciudad argentina se jugó la final de la Copa Davis contra España?",
+        "correcta": "Mar del Plata",
+        "incorrectas": [
+          "Buenos Aires",
+          "Córdoba",
+          "Rosario"
+        ]
+      },
+      {
+        "id": "2008-maradona-dt",
+        "dificultad": 2,
+        "pregunta": "¿Quién asumió como DT de la selección a fin de año?",
+        "correcta": "Diego Maradona",
+        "incorrectas": [
+          "Alfio Basile",
+          "Sergio Batista",
+          "Carlos Bianchi"
+        ]
+      },
+      {
+        "id": "2008-aerolineas",
+        "dificultad": 2,
+        "pregunta": "¿Qué empresa volvió a manos del Estado ese año?",
+        "correcta": "Aerolíneas Argentinas",
+        "incorrectas": [
+          "YPF",
+          "Correo Argentino",
+          "AySA"
+        ]
+      },
+      {
+        "id": "2008-lousteau",
+        "dificultad": 3,
+        "pregunta": "¿Qué ministro de Economía renunció en abril, en pleno conflicto con el campo?",
+        "correcta": "Martín Lousteau",
+        "incorrectas": [
+          "Felisa Miceli",
+          "Carlos Fernández",
+          "Amado Boudou"
+        ]
+      },
+      {
+        "id": "2008-basquet",
+        "dificultad": 2,
+        "pregunta": "¿Qué medalla ganó la selección de básquet en Pekín?",
+        "correcta": "Bronce",
+        "incorrectas": [
+          "Oro",
+          "Plata",
+          "Ninguna"
+        ]
+      },
+      {
+        "id": "2008-alberto-renuncia",
+        "dificultad": 2,
+        "pregunta": "¿Qué jefe de Gabinete renunció en julio tras el conflicto con el campo?",
+        "correcta": "Alberto Fernández",
+        "incorrectas": [
+          "Sergio Massa",
+          "Aníbal Fernández",
+          "Jorge Capitanich"
+        ]
+      }
+    ],
+    "2009": [
+      {
+        "id": "2009-ley-medios",
+        "dificultad": 2,
+        "pregunta": "¿Qué ley de octubre reemplazó a la de radiodifusión de la dictadura?",
+        "correcta": "Ley de Servicios de Comunicación Audiovisual",
+        "incorrectas": [
+          "Ley Argentina Digital",
+          "Ley de Telecomunicaciones",
+          "Ley de Defensa del Consumidor"
+        ]
+      },
+      {
+        "id": "2009-futbol-todos",
+        "dificultad": 2,
+        "pregunta": "¿Qué programa llevó el fútbol de primera a la TV abierta en agosto?",
+        "correcta": "Fútbol para Todos",
+        "incorrectas": [
+          "Fútbol de Primera",
+          "Pasión de Sábado",
+          "TyC Max"
+        ]
+      },
+      {
+        "id": "2009-cruzeiro",
+        "dificultad": 2,
+        "pregunta": "¿A qué equipo le ganó Estudiantes la final de la Libertadores?",
+        "correcta": "Cruzeiro",
+        "incorrectas": [
+          "Gremio",
+          "Santos",
+          "Nacional"
+        ]
+      },
+      {
+        "id": "2009-delpo",
+        "dificultad": 2,
+        "pregunta": "¿A quién le ganó Del Potro la final del US Open?",
+        "correcta": "Roger Federer",
+        "incorrectas": [
+          "Rafael Nadal",
+          "Novak Djokovic",
+          "Andy Murray"
+        ]
+      },
+      {
+        "id": "2009-balon-oro",
+        "dificultad": 2,
+        "pregunta": "¿Qué premio ganó Messi por primera vez en diciembre?",
+        "correcta": "El Balón de Oro",
+        "incorrectas": [
+          "La Bota de Oro",
+          "El Premio Puskás",
+          "El Golden Boy"
+        ]
+      },
+      {
+        "id": "2009-auh",
+        "dificultad": 2,
+        "pregunta": "¿Qué asignación por hijo se creó por decreto en octubre?",
+        "correcta": "Asignación Universal por Hijo",
+        "incorrectas": [
+          "Plan Jefes y Jefas",
+          "Ingreso Familiar de Emergencia",
+          "Plan Progresar"
+        ]
+      },
+      {
+        "id": "2009-narvaez",
+        "dificultad": 2,
+        "pregunta": "¿Quién le ganó a Néstor Kirchner en la provincia de Buenos Aires en junio?",
+        "correcta": "Francisco de Narváez",
+        "incorrectas": [
+          "Margarita Stolbizer",
+          "Felipe Solá",
+          "Mauricio Macri"
+        ]
+      },
+      {
+        "id": "2009-bolivia",
+        "dificultad": 2,
+        "pregunta": "¿Qué selección le hizo 6 goles a Argentina en La Paz?",
+        "correcta": "Bolivia",
+        "incorrectas": [
+          "Ecuador",
+          "Perú",
+          "Paraguay"
+        ]
+      },
+      {
+        "id": "2009-mercedes",
+        "dificultad": 2,
+        "pregunta": "¿Qué cantante folclórica murió en octubre?",
+        "correcta": "Mercedes Sosa",
+        "incorrectas": [
+          "Soledad Pastorutti",
+          "Teresa Parodi",
+          "Suma Paz"
+        ]
+      },
+      {
+        "id": "2009-jefe-gabinete",
+        "dificultad": 3,
+        "pregunta": "¿Quién era el jefe de Gabinete a fin de año?",
+        "correcta": "Aníbal Fernández",
+        "incorrectas": [
+          "Alberto Fernández",
+          "Sergio Massa",
+          "Jorge Capitanich"
+        ]
+      },
+      {
+        "id": "2009-gripe-a",
+        "dificultad": 2,
+        "pregunta": "¿Qué epidemia hizo adelantar las vacaciones de invierno?",
+        "correcta": "La gripe A",
+        "incorrectas": [
+          "El dengue",
+          "El sarampión",
+          "La gripe aviar"
+        ]
+      }
+    ],
+    "2010": [
+      {
+        "id": "2010-censo",
+        "dificultad": 3,
+        "pregunta": "¿Qué se hacía en todo el país el día que murió Néstor Kirchner?",
+        "correcta": "El censo nacional",
+        "incorrectas": [
+          "Elecciones legislativas",
+          "Un paro general",
+          "El feriado del Bicentenario"
+        ]
+      },
+      {
+        "id": "2010-igualitario",
+        "dificultad": 2,
+        "pregunta": "¿Qué ley se aprobó en julio, la primera de su tipo en América Latina?",
+        "correcta": "Matrimonio igualitario",
+        "incorrectas": [
+          "Identidad de género",
+          "Divorcio vincular",
+          "Cupo laboral trans"
+        ]
+      },
+      {
+        "id": "2010-alemania",
+        "dificultad": 2,
+        "pregunta": "¿Por cuánto perdió Argentina contra Alemania en el Mundial de Sudáfrica?",
+        "correcta": "4 a 0",
+        "incorrectas": [
+          "3 a 0",
+          "2 a 0",
+          "4 a 1"
+        ]
+      },
+      {
+        "id": "2010-oscar",
+        "dificultad": 2,
+        "pregunta": "¿Qué película argentina ganó el Oscar en marzo?",
+        "correcta": "El secreto de sus ojos",
+        "incorrectas": [
+          "Relatos salvajes",
+          "La historia oficial",
+          "El hijo de la novia"
+        ]
+      },
+      {
+        "id": "2010-bicentenario",
+        "dificultad": 2,
+        "pregunta": "¿Qué se festejó el 25 de mayo con un desfile de Fuerza Bruta?",
+        "correcta": "El Bicentenario",
+        "incorrectas": [
+          "Los 25 años de democracia",
+          "El Mundial",
+          "El Día de la Soberanía"
+        ]
+      },
+      {
+        "id": "2010-rosario",
+        "dificultad": 2,
+        "pregunta": "¿En qué ciudad ganaron Las Leonas el Mundial?",
+        "correcta": "Rosario",
+        "incorrectas": [
+          "Perth",
+          "Mendoza",
+          "Buenos Aires"
+        ]
+      },
+      {
+        "id": "2010-maravilla",
+        "dificultad": 3,
+        "pregunta": "¿A quién le ganó Sergio «Maravilla» Martínez el título mundial mediano?",
+        "correcta": "Kelly Pavlik",
+        "incorrectas": [
+          "Paul Williams",
+          "Julio César Chávez Jr.",
+          "Martin Murray"
+        ]
+      },
+      {
+        "id": "2010-redrado",
+        "dificultad": 3,
+        "pregunta": "¿Qué presidente del Banco Central se negó a entregar las reservas en enero?",
+        "correcta": "Martín Redrado",
+        "incorrectas": [
+          "Mercedes Marcó del Pont",
+          "Alfonso Prat-Gay",
+          "Alejandro Vanoli"
+        ]
+      },
+      {
+        "id": "2010-sandro",
+        "dificultad": 2,
+        "pregunta": "¿Qué ídolo de la canción, «el Gitano», murió en enero?",
+        "correcta": "Sandro",
+        "incorrectas": [
+          "Leonardo Favio",
+          "Palito Ortega",
+          "Rodrigo"
+        ]
+      },
+      {
+        "id": "2010-cerati-caracas",
+        "dificultad": 3,
+        "pregunta": "¿En qué ciudad sufrió Gustavo Cerati el ACV en mayo, después de un recital?",
+        "correcta": "Caracas",
+        "incorrectas": [
+          "Bogotá",
+          "Lima",
+          "Santiago de Chile"
+        ]
+      },
+      {
+        "id": "2010-boudou",
+        "dificultad": 3,
+        "pregunta": "¿Quién era el ministro de Economía?",
+        "correcta": "Amado Boudou",
+        "incorrectas": [
+          "Axel Kicillof",
+          "Martín Lousteau",
+          "Hernán Lorenzino"
+        ]
+      },
+      {
+        "id": "2010-glaciares",
+        "dificultad": 2,
+        "pregunta": "¿Qué ley de septiembre protege los hielos de la cordillera?",
+        "correcta": "Ley de Glaciares",
+        "incorrectas": [
+          "Ley de Bosques",
+          "Ley de Parques Nacionales",
+          "Ley de Minería"
+        ]
+      }
+    ],
+    "2011": [
+      {
+        "id": "2011-river",
+        "dificultad": 2,
+        "pregunta": "¿Contra qué equipo jugó River el partido en que se fue a la B?",
+        "correcta": "Belgrano",
+        "incorrectas": [
+          "Quilmes",
+          "Rosario Central",
+          "Olimpo"
+        ]
+      },
+      {
+        "id": "2011-paso",
+        "dificultad": 2,
+        "pregunta": "¿Qué se votó por primera vez en agosto?",
+        "correcta": "Las PASO",
+        "incorrectas": [
+          "El voto a los 16",
+          "La boleta única",
+          "El voto electrónico"
+        ]
+      },
+      {
+        "id": "2011-54",
+        "dificultad": 2,
+        "pregunta": "¿Con qué porcentaje aproximado fue reelecta Cristina Kirchner?",
+        "correcta": "54%",
+        "incorrectas": [
+          "45%",
+          "38%",
+          "62%"
+        ]
+      },
+      {
+        "id": "2011-uruguay",
+        "dificultad": 2,
+        "pregunta": "¿Qué selección eliminó a Argentina de la Copa América jugada en el país?",
+        "correcta": "Uruguay",
+        "incorrectas": [
+          "Brasil",
+          "Chile",
+          "Paraguay"
+        ]
+      },
+      {
+        "id": "2011-cepo",
+        "dificultad": 2,
+        "pregunta": "¿Qué restricción empezó a fin de octubre?",
+        "correcta": "El cepo al dólar",
+        "incorrectas": [
+          "El corralito",
+          "El congelamiento de tarifas",
+          "La prohibición de importar autos"
+        ]
+      },
+      {
+        "id": "2011-tecnopolis",
+        "dificultad": 2,
+        "pregunta": "¿Qué megamuestra de ciencia y tecnología abrió en Villa Martelli?",
+        "correcta": "Tecnópolis",
+        "incorrectas": [
+          "Temaikèn",
+          "Ciudad Cultural Konex",
+          "Parque de la Costa"
+        ]
+      },
+      {
+        "id": "2011-boudou-vp",
+        "dificultad": 2,
+        "pregunta": "¿Quién fue el compañero de fórmula de Cristina Kirchner?",
+        "correcta": "Amado Boudou",
+        "incorrectas": [
+          "Julio Cobos",
+          "Daniel Scioli",
+          "Aníbal Fernández"
+        ]
+      },
+      {
+        "id": "2011-macri-filmus",
+        "dificultad": 2,
+        "pregunta": "¿A quién le volvió a ganar Macri el ballotage porteño?",
+        "correcta": "Daniel Filmus",
+        "incorrectas": [
+          "Fernando Solanas",
+          "Elisa Carrió",
+          "Aníbal Ibarra"
+        ]
+      },
+      {
+        "id": "2011-sevilla",
+        "dificultad": 3,
+        "pregunta": "¿En qué ciudad perdió Argentina la final de la Copa Davis contra España?",
+        "correcta": "Sevilla",
+        "incorrectas": [
+          "Madrid",
+          "Valencia",
+          "Barcelona"
+        ]
+      },
+      {
+        "id": "2011-sabato",
+        "dificultad": 2,
+        "pregunta": "¿Qué escritor, autor de «El túnel», murió en abril?",
+        "correcta": "Ernesto Sabato",
+        "incorrectas": [
+          "Adolfo Bioy Casares",
+          "Juan Gelman",
+          "Tomás Eloy Martínez"
+        ]
+      },
+      {
+        "id": "2011-batista",
+        "dificultad": 3,
+        "pregunta": "¿Quién era el DT de la selección en la Copa América?",
+        "correcta": "Sergio Batista",
+        "incorrectas": [
+          "Alejandro Sabella",
+          "Diego Maradona",
+          "Alfio Basile"
+        ]
+      }
+    ],
+    "2012": [
+      {
+        "id": "2012-ypf",
+        "dificultad": 2,
+        "pregunta": "¿A qué empresa se le expropió la mayoría de las acciones de YPF?",
+        "correcta": "Repsol",
+        "incorrectas": [
+          "Petrobras",
+          "Shell",
+          "Esso"
+        ]
+      },
+      {
+        "id": "2012-voto-16",
+        "dificultad": 2,
+        "pregunta": "¿Desde qué edad se habilitó el voto optativo con la ley de ese año?",
+        "correcta": "16 años",
+        "incorrectas": [
+          "17 años",
+          "15 años",
+          "14 años"
+        ]
+      },
+      {
+        "id": "2012-identidad",
+        "dificultad": 2,
+        "pregunta": "¿Qué ley de mayo permitió cambiar el nombre y el sexo en el DNI sin juicio?",
+        "correcta": "Ley de Identidad de Género",
+        "incorrectas": [
+          "Ley de Matrimonio Igualitario",
+          "Ley de Muerte Digna",
+          "Ley de Educación Sexual Integral"
+        ]
+      },
+      {
+        "id": "2012-fragata",
+        "dificultad": 3,
+        "pregunta": "¿En qué país quedó retenida la Fragata Libertad?",
+        "correcta": "Ghana",
+        "incorrectas": [
+          "Nigeria",
+          "Sudáfrica",
+          "Senegal"
+        ]
+      },
+      {
+        "id": "2012-crismanich",
+        "dificultad": 3,
+        "pregunta": "¿En qué deporte ganó Sebastián Crismanich el oro en Londres?",
+        "correcta": "Taekwondo",
+        "incorrectas": [
+          "Judo",
+          "Boxeo",
+          "Remo"
+        ]
+      },
+      {
+        "id": "2012-leonas",
+        "dificultad": 2,
+        "pregunta": "¿Qué medalla ganaron Las Leonas en Londres?",
+        "correcta": "Plata",
+        "incorrectas": [
+          "Oro",
+          "Bronce",
+          "Ninguna"
+        ]
+      },
+      {
+        "id": "2012-muerte-digna",
+        "dificultad": 3,
+        "pregunta": "¿Qué ley de mayo permitió rechazar tratamientos que solo prolongan la vida?",
+        "correcta": "Ley de Muerte Digna",
+        "incorrectas": [
+          "Ley de Identidad de Género",
+          "Ley de Salud Mental",
+          "Ley de Fertilización Asistida"
+        ]
+      },
+      {
+        "id": "2012-8n",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llamó el gran cacerolazo de noviembre?",
+        "correcta": "8N",
+        "incorrectas": [
+          "18A",
+          "17F",
+          "13D"
+        ]
+      },
+      {
+        "id": "2012-spinetta",
+        "dificultad": 2,
+        "pregunta": "¿Qué músico, «el Flaco», murió en febrero?",
+        "correcta": "Luis Alberto Spinetta",
+        "incorrectas": [
+          "Gustavo Cerati",
+          "Pappo",
+          "Litto Nebbia"
+        ]
+      },
+      {
+        "id": "2012-favio",
+        "dificultad": 2,
+        "pregunta": "¿Qué cantante y cineasta, director de «Nazareno Cruz y el lobo», murió en noviembre?",
+        "correcta": "Leonardo Favio",
+        "incorrectas": [
+          "Sandro",
+          "Palito Ortega",
+          "Leonardo Sbaraglia"
+        ]
+      },
+      {
+        "id": "2012-lorenzino",
+        "dificultad": 3,
+        "pregunta": "¿Quién era el ministro de Economía?",
+        "correcta": "Hernán Lorenzino",
+        "incorrectas": [
+          "Amado Boudou",
+          "Axel Kicillof",
+          "Martín Lousteau"
+        ]
+      },
+      {
+        "id": "2012-almeyda",
+        "dificultad": 2,
+        "pregunta": "¿Qué DT logró el regreso de River a Primera?",
+        "correcta": "Matías Almeyda",
+        "incorrectas": [
+          "Ramón Díaz",
+          "Marcelo Gallardo",
+          "Juan José López"
+        ]
+      }
+    ],
+    "2013": [
+      {
+        "id": "2013-papa",
+        "dificultad": 2,
+        "pregunta": "¿En qué mes fue elegido papa Jorge Bergoglio?",
+        "correcta": "Marzo",
+        "incorrectas": [
+          "Abril",
+          "Febrero",
+          "Mayo"
+        ]
+      },
+      {
+        "id": "2013-la-plata",
+        "dificultad": 2,
+        "pregunta": "¿Qué ciudad sufrió una inundación histórica el 2 de abril?",
+        "correcta": "La Plata",
+        "incorrectas": [
+          "Santa Fe",
+          "Bahía Blanca",
+          "Mar del Plata"
+        ]
+      },
+      {
+        "id": "2013-francisco",
+        "dificultad": 2,
+        "pregunta": "¿Qué nombre eligió Jorge Bergoglio al ser elegido papa?",
+        "correcta": "Francisco",
+        "incorrectas": [
+          "Juan Pablo III",
+          "Benedicto XVII",
+          "Pío XIII"
+        ]
+      },
+      {
+        "id": "2013-massa",
+        "dificultad": 2,
+        "pregunta": "¿Quién ganó las legislativas bonaerenses de octubre con el Frente Renovador?",
+        "correcta": "Sergio Massa",
+        "incorrectas": [
+          "Martín Insaurralde",
+          "Francisco de Narváez",
+          "Margarita Stolbizer"
+        ]
+      },
+      {
+        "id": "2013-kicillof",
+        "dificultad": 3,
+        "pregunta": "¿Quién asumió como ministro de Economía en noviembre?",
+        "correcta": "Axel Kicillof",
+        "incorrectas": [
+          "Hernán Lorenzino",
+          "Amado Boudou",
+          "Guillermo Moreno"
+        ]
+      },
+      {
+        "id": "2013-sabella",
+        "dificultad": 2,
+        "pregunta": "¿Quién era el DT de la selección?",
+        "correcta": "Alejandro Sabella",
+        "incorrectas": [
+          "Sergio Batista",
+          "Gerardo Martino",
+          "Jorge Sampaoli"
+        ]
+      },
+      {
+        "id": "2013-lanus",
+        "dificultad": 2,
+        "pregunta": "¿Qué club argentino ganó la Copa Sudamericana en diciembre?",
+        "correcta": "Lanús",
+        "incorrectas": [
+          "River Plate",
+          "Arsenal",
+          "Vélez Sarsfield"
+        ]
+      }
+    ],
+    "2014": [
+      {
+        "id": "2014-gotze",
+        "dificultad": 2,
+        "pregunta": "¿Quién hizo el gol de Alemania en la final contra Argentina?",
+        "correcta": "Mario Götze",
+        "incorrectas": [
+          "Thomas Müller",
+          "Miroslav Klose",
+          "André Schürrle"
+        ]
+      },
+      {
+        "id": "2014-griesa",
+        "dificultad": 3,
+        "pregunta": "¿Qué juez de Nueva York falló a favor de los fondos buitre?",
+        "correcta": "Thomas Griesa",
+        "incorrectas": [
+          "Jed Rakoff",
+          "Kimba Wood",
+          "Richard Berman"
+        ]
+      },
+      {
+        "id": "2014-san-lorenzo",
+        "dificultad": 2,
+        "pregunta": "¿Qué club ganó su primera Copa Libertadores?",
+        "correcta": "San Lorenzo",
+        "incorrectas": [
+          "Lanús",
+          "Racing Club",
+          "Huracán"
+        ]
+      },
+      {
+        "id": "2014-heat",
+        "dificultad": 3,
+        "pregunta": "¿Contra qué equipo ganó Ginóbili su cuarta final de la NBA?",
+        "correcta": "Miami Heat",
+        "incorrectas": [
+          "Detroit Pistons",
+          "Cleveland Cavaliers",
+          "Oklahoma City Thunder"
+        ]
+      },
+      {
+        "id": "2014-relatos",
+        "dificultad": 2,
+        "pregunta": "¿Qué película de Damián Szifron se estrenó?",
+        "correcta": "Relatos salvajes",
+        "incorrectas": [
+          "El secreto de sus ojos",
+          "El clan",
+          "Nueve reinas"
+        ]
+      },
+      {
+        "id": "2014-sudamericana",
+        "dificultad": 2,
+        "pregunta": "¿Qué copa ganó River en diciembre, eliminando a Boca en semifinales?",
+        "correcta": "Copa Sudamericana",
+        "incorrectas": [
+          "Copa Libertadores",
+          "Recopa Sudamericana",
+          "Copa Argentina"
+        ]
+      },
+      {
+        "id": "2014-club-paris",
+        "dificultad": 3,
+        "pregunta": "¿Con qué grupo de acreedores llegó Argentina a un acuerdo en mayo?",
+        "correcta": "El Club de París",
+        "incorrectas": [
+          "El FMI",
+          "Los holdouts",
+          "El Banco Mundial"
+        ]
+      },
+      {
+        "id": "2014-cerati",
+        "dificultad": 2,
+        "pregunta": "¿Qué músico murió en septiembre tras cuatro años en coma?",
+        "correcta": "Gustavo Cerati",
+        "incorrectas": [
+          "Luis Alberto Spinetta",
+          "Pappo",
+          "Federico Moura"
+        ]
+      },
+      {
+        "id": "2014-balon-mundial",
+        "dificultad": 2,
+        "pregunta": "¿Qué premio individual recibió Messi en el Mundial de Brasil?",
+        "correcta": "El Balón de Oro del Mundial",
+        "incorrectas": [
+          "El Botín de Oro",
+          "El premio al mejor joven",
+          "El Guante de Oro"
+        ]
+      },
+      {
+        "id": "2014-romero",
+        "dificultad": 2,
+        "pregunta": "¿Qué arquero atajó dos penales en la semifinal contra Países Bajos?",
+        "correcta": "Sergio Romero",
+        "incorrectas": [
+          "Emiliano Martínez",
+          "Willy Caballero",
+          "Agustín Orión"
+        ]
+      }
+    ],
+    "2015": [
+      {
+        "id": "2015-ballotage",
+        "dificultad": 2,
+        "pregunta": "¿A quién le ganó Mauricio Macri el primer ballotage presidencial de la historia?",
+        "correcta": "Daniel Scioli",
+        "incorrectas": [
+          "Sergio Massa",
+          "Aníbal Fernández",
+          "Florencio Randazzo"
+        ]
+      },
+      {
+        "id": "2015-tigres",
+        "dificultad": 2,
+        "pregunta": "¿A qué equipo le ganó River la final de la Libertadores?",
+        "correcta": "Tigres",
+        "incorrectas": [
+          "Atlético Nacional",
+          "Independiente del Valle",
+          "Gremio"
+        ]
+      },
+      {
+        "id": "2015-chile",
+        "dificultad": 2,
+        "pregunta": "¿Contra qué selección perdió Argentina por penales la final de la Copa América?",
+        "correcta": "Chile",
+        "incorrectas": [
+          "Brasil",
+          "Colombia",
+          "Uruguay"
+        ]
+      },
+      {
+        "id": "2015-pumas",
+        "dificultad": 3,
+        "pregunta": "¿En qué puesto terminaron Los Pumas en el Mundial de rugby de Inglaterra?",
+        "correcta": "Cuarto",
+        "incorrectas": [
+          "Tercero",
+          "Quinto",
+          "Segundo"
+        ]
+      },
+      {
+        "id": "2015-vidal",
+        "dificultad": 2,
+        "pregunta": "¿Quién ganó la gobernación bonaerense en octubre?",
+        "correcta": "María Eugenia Vidal",
+        "incorrectas": [
+          "Aníbal Fernández",
+          "Felipe Solá",
+          "Sergio Massa"
+        ]
+      },
+      {
+        "id": "2015-ni-una-menos",
+        "dificultad": 2,
+        "pregunta": "¿Qué movimiento marchó por primera vez el 3 de junio?",
+        "correcta": "Ni Una Menos",
+        "incorrectas": [
+          "Marea Verde",
+          "Mujeres al Poder",
+          "Vivas Nos Queremos"
+        ]
+      },
+      {
+        "id": "2015-michetti",
+        "dificultad": 2,
+        "pregunta": "¿Quién fue la compañera de fórmula de Macri?",
+        "correcta": "Gabriela Michetti",
+        "incorrectas": [
+          "María Eugenia Vidal",
+          "Patricia Bullrich",
+          "Elisa Carrió"
+        ]
+      },
+      {
+        "id": "2015-cepo",
+        "dificultad": 2,
+        "pregunta": "¿Qué levantó el gobierno de Macri en diciembre?",
+        "correcta": "El cepo cambiario",
+        "incorrectas": [
+          "El IVA a los alimentos",
+          "Las retenciones a la soja",
+          "El impuesto a las ganancias"
+        ]
+      },
+      {
+        "id": "2015-martino",
+        "dificultad": 2,
+        "pregunta": "¿Quién era el DT de la selección?",
+        "correcta": "Gerardo Martino",
+        "incorrectas": [
+          "Alejandro Sabella",
+          "Jorge Sampaoli",
+          "Edgardo Bauza"
+        ]
+      },
+      {
+        "id": "2015-debate",
+        "dificultad": 2,
+        "pregunta": "¿Qué se hizo por primera vez antes de las elecciones presidenciales?",
+        "correcta": "Un debate presidencial",
+        "incorrectas": [
+          "Las PASO",
+          "El voto electrónico",
+          "La boleta única"
+        ]
+      }
+    ],
+    "2016": [
+      {
+        "id": "2016-davis",
+        "dificultad": 2,
+        "pregunta": "¿A qué país le ganó Argentina la final de su primera Copa Davis?",
+        "correcta": "Croacia",
+        "incorrectas": [
+          "España",
+          "República Checa",
+          "Rusia"
+        ]
+      },
+      {
+        "id": "2016-leones",
+        "dificultad": 2,
+        "pregunta": "¿Qué equipo argentino ganó el oro olímpico en Río?",
+        "correcta": "Los Leones (hockey masculino)",
+        "incorrectas": [
+          "Las Leonas (hockey femenino)",
+          "Los Pumas 7",
+          "La selección de básquet"
+        ]
+      },
+      {
+        "id": "2016-pareto",
+        "dificultad": 2,
+        "pregunta": "¿En qué deporte ganó Paula Pareto el oro en Río?",
+        "correcta": "Judo",
+        "incorrectas": [
+          "Taekwondo",
+          "Lucha",
+          "Esgrima"
+        ]
+      },
+      {
+        "id": "2016-messi-renuncia",
+        "dificultad": 2,
+        "pregunta": "¿Qué anunció Messi tras perder la final de la Copa América Centenario?",
+        "correcta": "Que dejaba la selección",
+        "incorrectas": [
+          "Que se iba del Barcelona",
+          "Que se retiraba del fútbol",
+          "Que volvía a Newell's"
+        ]
+      },
+      {
+        "id": "2016-holdouts",
+        "dificultad": 3,
+        "pregunta": "¿A quiénes les pagó Argentina en abril para salir del default?",
+        "correcta": "A los holdouts",
+        "incorrectas": [
+          "Al FMI",
+          "Al Club de París",
+          "Al Banco Mundial"
+        ]
+      },
+      {
+        "id": "2016-obama",
+        "dificultad": 2,
+        "pregunta": "¿Qué presidente de Estados Unidos visitó el país en marzo?",
+        "correcta": "Barack Obama",
+        "incorrectas": [
+          "George W. Bush",
+          "Donald Trump",
+          "Bill Clinton"
+        ]
+      },
+      {
+        "id": "2016-del-potro",
+        "dificultad": 2,
+        "pregunta": "¿Qué medalla ganó Del Potro en Río?",
+        "correcta": "Plata",
+        "incorrectas": [
+          "Oro",
+          "Bronce",
+          "Ninguna"
+        ]
+      },
+      {
+        "id": "2016-prat-gay",
+        "dificultad": 3,
+        "pregunta": "¿Quién era el ministro de Hacienda?",
+        "correcta": "Alfonso Prat-Gay",
+        "incorrectas": [
+          "Nicolás Dujovne",
+          "Luis Caputo",
+          "Federico Sturzenegger"
+        ]
+      },
+      {
+        "id": "2016-pena",
+        "dificultad": 3,
+        "pregunta": "¿Quién era el jefe de Gabinete?",
+        "correcta": "Marcos Peña",
+        "incorrectas": [
+          "Horacio Rodríguez Larreta",
+          "Rogelio Frigerio",
+          "Santiago Cafiero"
+        ]
+      },
+      {
+        "id": "2016-centenario",
+        "dificultad": 2,
+        "pregunta": "¿En qué país perdió Argentina la final de la Copa América Centenario?",
+        "correcta": "Estados Unidos",
+        "incorrectas": [
+          "Chile",
+          "Brasil",
+          "México"
+        ]
+      }
+    ],
+    "2017": [
+      {
+        "id": "2017-san-juan",
+        "dificultad": 2,
+        "pregunta": "¿Qué submarino de la Armada desapareció en noviembre?",
+        "correcta": "ARA San Juan",
+        "incorrectas": [
+          "ARA Santa Cruz",
+          "ARA Salta",
+          "ARA Santa Fe"
+        ]
+      },
+      {
+        "id": "2017-bullrich",
+        "dificultad": 3,
+        "pregunta": "¿Quién le ganó a Cristina Kirchner la elección a senador bonaerense?",
+        "correcta": "Esteban Bullrich",
+        "incorrectas": [
+          "Sergio Massa",
+          "Florencio Randazzo",
+          "Graciela Ocaña"
+        ]
+      },
+      {
+        "id": "2017-previsional",
+        "dificultad": 2,
+        "pregunta": "¿Qué ley de diciembre provocó grandes protestas frente al Congreso?",
+        "correcta": "La reforma previsional",
+        "incorrectas": [
+          "La reforma laboral",
+          "La ley de medios",
+          "La reforma tributaria municipal"
+        ]
+      },
+      {
+        "id": "2017-quito",
+        "dificultad": 2,
+        "pregunta": "¿En qué ciudad clasificó Argentina al Mundial con tres goles de Messi?",
+        "correcta": "Quito",
+        "incorrectas": [
+          "La Paz",
+          "Lima",
+          "Asunción"
+        ]
+      },
+      {
+        "id": "2017-lanus",
+        "dificultad": 2,
+        "pregunta": "¿Qué club argentino perdió la final de la Libertadores contra Gremio?",
+        "correcta": "Lanús",
+        "incorrectas": [
+          "River Plate",
+          "San Lorenzo",
+          "Racing Club"
+        ]
+      },
+      {
+        "id": "2017-olavarria",
+        "dificultad": 2,
+        "pregunta": "¿En qué ciudad bonaerense hizo el Indio Solari su recital multitudinario de marzo?",
+        "correcta": "Olavarría",
+        "incorrectas": [
+          "Tandil",
+          "Junín",
+          "Azul"
+        ]
+      },
+      {
+        "id": "2017-dujovne",
+        "dificultad": 3,
+        "pregunta": "¿Quién era el ministro de Hacienda?",
+        "correcta": "Nicolás Dujovne",
+        "incorrectas": [
+          "Alfonso Prat-Gay",
+          "Luis Caputo",
+          "Hernán Lacunza"
+        ]
+      },
+      {
+        "id": "2017-sampaoli",
+        "dificultad": 2,
+        "pregunta": "¿Quién era el DT de la selección?",
+        "correcta": "Jorge Sampaoli",
+        "incorrectas": [
+          "Edgardo Bauza",
+          "Gerardo Martino",
+          "Lionel Scaloni"
+        ]
+      },
+      {
+        "id": "2017-tevez-china",
+        "dificultad": 2,
+        "pregunta": "¿A qué país se fue a jugar Carlos Tevez a principios de año?",
+        "correcta": "China",
+        "incorrectas": [
+          "Estados Unidos",
+          "Arabia Saudita",
+          "Qatar"
+        ]
+      }
+    ],
+    "2018": [
+      {
+        "id": "2018-bernabeu",
+        "dificultad": 2,
+        "pregunta": "¿En qué estadio se jugó la final de la Libertadores entre River y Boca?",
+        "correcta": "Santiago Bernabéu",
+        "incorrectas": [
+          "Monumental de River",
+          "La Bombonera",
+          "Camp Nou"
+        ]
+      },
+      {
+        "id": "2018-g20",
+        "dificultad": 2,
+        "pregunta": "¿Qué cumbre internacional se hizo en Buenos Aires a fin de año?",
+        "correcta": "El G20",
+        "incorrectas": [
+          "La Cumbre de las Américas",
+          "La Cumbre del Mercosur",
+          "La Asamblea de la ONU"
+        ]
+      },
+      {
+        "id": "2018-ive-senado",
+        "dificultad": 2,
+        "pregunta": "¿Qué proyecto rechazó el Senado en agosto?",
+        "correcta": "La legalización del aborto",
+        "incorrectas": [
+          "La reforma previsional",
+          "La ley de medios",
+          "El presupuesto"
+        ]
+      },
+      {
+        "id": "2018-fmi",
+        "dificultad": 2,
+        "pregunta": "¿Con qué organismo firmó Argentina un préstamo récord en junio?",
+        "correcta": "El FMI",
+        "incorrectas": [
+          "El Banco Mundial",
+          "El BID",
+          "El Club de París"
+        ]
+      },
+      {
+        "id": "2018-cuadernos",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llamó la causa basada en los apuntes de un chofer?",
+        "correcta": "La causa de los cuadernos",
+        "incorrectas": [
+          "La causa Odebrecht",
+          "La ruta del dinero K",
+          "La causa Hotesur"
+        ]
+      },
+      {
+        "id": "2018-francia",
+        "dificultad": 2,
+        "pregunta": "¿Qué selección eliminó a Argentina en el Mundial de Rusia?",
+        "correcta": "Francia",
+        "incorrectas": [
+          "Croacia",
+          "Nigeria",
+          "Islandia"
+        ]
+      },
+      {
+        "id": "2018-juventud",
+        "dificultad": 3,
+        "pregunta": "¿Qué evento deportivo internacional se hizo en Buenos Aires en octubre?",
+        "correcta": "Los Juegos Olímpicos de la Juventud",
+        "incorrectas": [
+          "Los Juegos Panamericanos",
+          "El Mundial de Hockey",
+          "El Mundial de Básquet"
+        ]
+      },
+      {
+        "id": "2018-ginobili",
+        "dificultad": 2,
+        "pregunta": "¿Qué basquetbolista argentino anunció su retiro en agosto?",
+        "correcta": "Manu Ginóbili",
+        "incorrectas": [
+          "Luis Scola",
+          "Andrés Nocioni",
+          "Fabricio Oberto"
+        ]
+      },
+      {
+        "id": "2018-micaela",
+        "dificultad": 2,
+        "pregunta": "¿Qué ley de diciembre obliga a capacitar en género a los funcionarios públicos?",
+        "correcta": "Ley Micaela",
+        "incorrectas": [
+          "Ley Brisa",
+          "Ley Lucio",
+          "Ley Justina"
+        ]
+      }
+    ],
+    "2019": [
+      {
+        "id": "2019-copa-america",
+        "dificultad": 2,
+        "pregunta": "¿Qué selección eliminó a Argentina en la semifinal de la Copa América?",
+        "correcta": "Brasil",
+        "incorrectas": [
+          "Chile",
+          "Uruguay",
+          "Colombia"
+        ]
+      },
+      {
+        "id": "2019-alberto",
+        "dificultad": 2,
+        "pregunta": "¿Quién ganó las elecciones presidenciales de octubre?",
+        "correcta": "Alberto Fernández",
+        "incorrectas": [
+          "Mauricio Macri",
+          "Sergio Massa",
+          "Roberto Lavagna"
+        ]
+      },
+      {
+        "id": "2019-pichetto",
+        "dificultad": 2,
+        "pregunta": "¿Quién fue el compañero de fórmula de Macri?",
+        "correcta": "Miguel Ángel Pichetto",
+        "incorrectas": [
+          "Gabriela Michetti",
+          "Ernesto Sanz",
+          "Marcos Peña"
+        ]
+      },
+      {
+        "id": "2019-basquet",
+        "dificultad": 2,
+        "pregunta": "¿Contra qué selección perdió Argentina la final del Mundial de básquet en China?",
+        "correcta": "España",
+        "incorrectas": [
+          "Estados Unidos",
+          "Francia",
+          "Serbia"
+        ]
+      },
+      {
+        "id": "2019-lacunza",
+        "dificultad": 3,
+        "pregunta": "¿Quién reemplazó a Dujovne como ministro de Hacienda en agosto?",
+        "correcta": "Hernán Lacunza",
+        "incorrectas": [
+          "Luis Caputo",
+          "Martín Guzmán",
+          "Guido Sandleris"
+        ]
+      },
+      {
+        "id": "2019-scaloni",
+        "dificultad": 2,
+        "pregunta": "¿Quién era el DT de la selección?",
+        "correcta": "Lionel Scaloni",
+        "incorrectas": [
+          "Jorge Sampaoli",
+          "Gerardo Martino",
+          "Marcelo Gallardo"
+        ]
+      },
+      {
+        "id": "2019-tercero",
+        "dificultad": 2,
+        "pregunta": "¿En qué puesto terminó Argentina en la Copa América de Brasil?",
+        "correcta": "Tercero",
+        "incorrectas": [
+          "Segundo",
+          "Cuarto",
+          "Campeón"
+        ]
+      }
+    ],
+    "2020": [
+      {
+        "id": "2020-cuarentena",
+        "dificultad": 2,
+        "pregunta": "¿Qué empezó en todo el país el 20 de marzo?",
+        "correcta": "La cuarentena obligatoria",
+        "incorrectas": [
+          "El Mundial de Qatar",
+          "Las PASO",
+          "El censo nacional"
+        ]
+      },
+      {
+        "id": "2020-maradona",
+        "dificultad": 2,
+        "pregunta": "¿Qué ídolo del fútbol murió el 25 de noviembre?",
+        "correcta": "Diego Maradona",
+        "incorrectas": [
+          "Carlos Bilardo",
+          "Alfredo Di Stéfano",
+          "René Houseman"
+        ]
+      },
+      {
+        "id": "2020-ive",
+        "dificultad": 2,
+        "pregunta": "¿Qué ley se aprobó en el Senado el 30 de diciembre?",
+        "correcta": "La interrupción voluntaria del embarazo",
+        "incorrectas": [
+          "El impuesto a las grandes fortunas",
+          "La reforma judicial",
+          "La ley de teletrabajo"
+        ]
+      },
+      {
+        "id": "2020-guzman",
+        "dificultad": 3,
+        "pregunta": "¿Qué ministro de Economía renegoció la deuda con los bonistas?",
+        "correcta": "Martín Guzmán",
+        "incorrectas": [
+          "Axel Kicillof",
+          "Sergio Massa",
+          "Matías Kulfas"
+        ]
+      },
+      {
+        "id": "2020-quino",
+        "dificultad": 2,
+        "pregunta": "¿Qué dibujante, creador de Mafalda, murió en septiembre?",
+        "correcta": "Quino",
+        "incorrectas": [
+          "Caloi",
+          "Fontanarrosa",
+          "Liniers"
+        ]
+      },
+      {
+        "id": "2020-cafiero",
+        "dificultad": 3,
+        "pregunta": "¿Quién era el jefe de Gabinete?",
+        "correcta": "Santiago Cafiero",
+        "incorrectas": [
+          "Juan Manzur",
+          "Agustín Rossi",
+          "Marcos Peña"
+        ]
+      }
+    ],
+    "2021": [
+      {
+        "id": "2021-di-maria",
+        "dificultad": 2,
+        "pregunta": "¿Quién hizo el gol de la final de la Copa América en el Maracaná?",
+        "correcta": "Ángel Di María",
+        "incorrectas": [
+          "Lionel Messi",
+          "Lautaro Martínez",
+          "Rodrigo De Paul"
+        ]
+      },
+      {
+        "id": "2021-olivos",
+        "dificultad": 2,
+        "pregunta": "¿Qué escándalo se conoció en agosto por una foto en la residencia de Olivos?",
+        "correcta": "Un cumpleaños en plena cuarentena",
+        "incorrectas": [
+          "Un acto partidario",
+          "Una reunión con empresarios",
+          "Un asado con futbolistas"
+        ]
+      },
+      {
+        "id": "2021-vacunatorio",
+        "dificultad": 2,
+        "pregunta": "¿Qué ministro de Salud renunció por el «vacunatorio VIP»?",
+        "correcta": "Ginés González García",
+        "incorrectas": [
+          "Carla Vizzotti",
+          "Daniel Gollan",
+          "Pablo Yedlin"
+        ]
+      },
+      {
+        "id": "2021-leonas",
+        "dificultad": 2,
+        "pregunta": "¿Qué medalla ganaron Las Leonas en Tokio?",
+        "correcta": "Plata",
+        "incorrectas": [
+          "Oro",
+          "Bronce",
+          "Ninguna"
+        ]
+      },
+      {
+        "id": "2021-scaloni",
+        "dificultad": 2,
+        "pregunta": "¿Quién era el DT de la selección que ganó la Copa América?",
+        "correcta": "Lionel Scaloni",
+        "incorrectas": [
+          "Jorge Sampaoli",
+          "Marcelo Gallardo",
+          "Gerardo Martino"
+        ]
+      },
+      {
+        "id": "2021-dibu",
+        "dificultad": 2,
+        "pregunta": "¿Qué arquero fue figura en los penales de la semifinal contra Colombia?",
+        "correcta": "Emiliano Martínez",
+        "incorrectas": [
+          "Franco Armani",
+          "Sergio Romero",
+          "Juan Musso"
+        ]
+      }
+    ],
+    "2024": [
+      {
+        "id": "2024-lautaro",
+        "dificultad": 2,
+        "pregunta": "¿Quién hizo el gol en la final de la Copa América contra Colombia?",
+        "correcta": "Lautaro Martínez",
+        "incorrectas": [
+          "Julián Álvarez",
+          "Lionel Messi",
+          "Ángel Di María"
+        ]
+      },
+      {
+        "id": "2024-ley-bases",
+        "dificultad": 2,
+        "pregunta": "¿Qué ley impulsada por Milei aprobó el Congreso a mitad de año?",
+        "correcta": "La Ley Bases",
+        "incorrectas": [
+          "La Ley Ómnibus de Emergencia",
+          "La Ley de Presupuesto",
+          "La Ley de Convertibilidad II"
+        ]
+      },
+      {
+        "id": "2024-caputo",
+        "dificultad": 2,
+        "pregunta": "¿Quién era el ministro de Economía?",
+        "correcta": "Luis Caputo",
+        "incorrectas": [
+          "Sergio Massa",
+          "Federico Sturzenegger",
+          "Nicolás Dujovne"
+        ]
+      },
+      {
+        "id": "2024-maligno",
+        "dificultad": 2,
+        "pregunta": "¿En qué disciplina ganó oro José «Maligno» Torres en París?",
+        "correcta": "BMX freestyle",
+        "incorrectas": [
+          "Skateboarding",
+          "Escalada",
+          "Surf"
+        ]
+      },
+      {
+        "id": "2024-miami",
+        "dificultad": 2,
+        "pregunta": "¿En qué ciudad se jugó la final de la Copa América?",
+        "correcta": "Miami",
+        "incorrectas": [
+          "Nueva York",
+          "Los Ángeles",
+          "Houston"
+        ]
+      },
+      {
+        "id": "2024-universidad",
+        "dificultad": 2,
+        "pregunta": "¿Qué reclamo convocó la gran marcha federal de abril?",
+        "correcta": "El financiamiento universitario",
+        "incorrectas": [
+          "La reforma previsional",
+          "El precio de los alimentos",
+          "La inseguridad"
+        ]
+      },
+      {
+        "id": "2024-di-maria",
+        "dificultad": 2,
+        "pregunta": "¿Qué jugador se despidió de la selección tras ganar la Copa América?",
+        "correcta": "Ángel Di María",
+        "incorrectas": [
+          "Lionel Messi",
+          "Nicolás Otamendi",
+          "Rodrigo De Paul"
+        ]
+      }
+    ],
+    "2026": [
+      {
+        "id": "2026-sedes",
+        "dificultad": 2,
+        "pregunta": "¿En qué países se juega el Mundial de fútbol?",
+        "correcta": "Estados Unidos, México y Canadá",
+        "incorrectas": [
+          "Brasil, Argentina y Uruguay",
+          "España, Portugal y Marruecos",
+          "Qatar y Arabia Saudita"
+        ]
+      },
+      {
+        "id": "2026-48",
+        "dificultad": 2,
+        "pregunta": "El Mundial se agrandó. ¿Cuántas selecciones lo juegan?",
+        "correcta": "48",
+        "incorrectas": [
+          "32",
+          "40",
+          "64"
+        ]
+      },
+      {
+        "id": "2026-campeon",
+        "dificultad": 2,
+        "pregunta": "¿Qué título defendía Argentina en el Mundial?",
+        "correcta": "El de Qatar 2022",
+        "incorrectas": [
+          "El de Rusia 2018",
+          "El de Brasil 2014",
+          "El de la Copa Confederaciones"
+        ]
+      },
+      {
+        "id": "2026-invierno",
+        "dificultad": 3,
+        "pregunta": "¿Dónde se jugaron los Juegos Olímpicos de Invierno en febrero?",
+        "correcta": "Milán y Cortina d'Ampezzo",
+        "incorrectas": [
+          "Pekín",
+          "Sochi",
+          "Salt Lake City"
+        ]
+      }
+    ]
+  },
+  "porArtista": {
+    "airbag": [
+      {
+        "id": "airbag-hermanos",
+        "dificultad": 2,
+        "pregunta": "¿Qué tienen en común sus integrantes?",
+        "correcta": "Son hermanos",
+        "incorrectas": [
+          "Son primos",
+          "Fueron compañeros de colegio",
+          "Son padre e hijos"
+        ]
+      },
+      {
+        "id": "airbag-don-torcuato",
+        "dificultad": 3,
+        "pregunta": "¿De qué localidad bonaerense son?",
+        "correcta": "Don Torcuato",
+        "incorrectas": [
+          "Tigre",
+          "San Isidro",
+          "Pilar"
+        ]
+      }
+    ],
+    "alejandra-guzman": [
+      {
+        "id": "alejandra-guzman-madre",
+        "dificultad": 2,
+        "pregunta": "¿Quién es su madre?",
+        "correcta": "Silvia Pinal",
+        "incorrectas": [
+          "Verónica Castro",
+          "María Félix",
+          "Lucía Méndez"
+        ]
+      }
+    ],
+    "alejandro-sanz": [
+      {
+        "id": "alejandro-sanz-madrid",
+        "dificultad": 2,
+        "pregunta": "¿En qué ciudad nació?",
+        "correcta": "Madrid",
+        "incorrectas": [
+          "Sevilla",
+          "Barcelona",
+          "Cádiz"
+        ]
+      }
+    ],
+    "amanda-miguel": [
+      {
+        "id": "amanda-miguel-verdaguer",
+        "dificultad": 2,
+        "pregunta": "¿Con qué cantante argentino estuvo casada?",
+        "correcta": "Diego Verdaguer",
+        "incorrectas": [
+          "Sergio Denis",
+          "Leonardo Favio",
+          "Palito Ortega"
+        ]
+      }
+    ],
+    "andres-calamaro": [
+      {
+        "id": "andres-calamaro-abuelos",
+        "dificultad": 2,
+        "pregunta": "¿En qué banda tocaba los teclados en los 80?",
+        "correcta": "Los Abuelos de la Nada",
+        "incorrectas": [
+          "Virus",
+          "Los Twist",
+          "Soda Stereo"
+        ]
+      },
+      {
+        "id": "andres-calamaro-salmon",
+        "dificultad": 3,
+        "pregunta": "¿Cuántos discos traía «El Salmón»?",
+        "correcta": "5",
+        "incorrectas": [
+          "3",
+          "4",
+          "2"
+        ]
+      },
+      {
+        "id": "andres-calamaro-alta-suciedad",
+        "dificultad": 2,
+        "pregunta": "¿Qué disco solista de 1997 fue un éxito después de su etapa en España con su banda?",
+        "correcta": "Alta suciedad",
+        "incorrectas": [
+          "Honestidad brutal",
+          "El Salmón",
+          "La lengua popular"
+        ]
+      },
+      {
+        "id": "andres-calamaro-mil-horas",
+        "dificultad": 2,
+        "pregunta": "¿Qué hit de Los Abuelos de la Nada compuso?",
+        "correcta": "Mil horas",
+        "incorrectas": [
+          "Seminare",
+          "Cuando pase el temblor",
+          "Ji ji ji"
+        ]
+      }
+    ],
+    "babasonicos": [
+      {
+        "id": "babasonicos-lanus",
+        "dificultad": 3,
+        "pregunta": "¿De qué ciudad del conurbano es la banda?",
+        "correcta": "Lanús",
+        "incorrectas": [
+          "Quilmes",
+          "Avellaneda",
+          "Lomas de Zamora"
+        ]
+      },
+      {
+        "id": "babasonicos-jessico",
+        "dificultad": 3,
+        "pregunta": "¿Qué disco los llevó a la masividad en 2001?",
+        "correcta": "Jessico",
+        "incorrectas": [
+          "Infame",
+          "Miami",
+          "Anoche"
+        ]
+      },
+      {
+        "id": "babasonicos-cantante",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llama el cantante?",
+        "correcta": "Adrián Dárgelos",
+        "incorrectas": [
+          "Diego Uma",
+          "Mariano Roger",
+          "Diego Rodríguez"
+        ]
+      },
+      {
+        "id": "babasonicos-infame",
+        "dificultad": 3,
+        "pregunta": "¿Qué disco incluye «Irresponsables»?",
+        "correcta": "Infame",
+        "incorrectas": [
+          "Jessico",
+          "Anoche",
+          "Mucho"
+        ]
+      },
+      {
+        "id": "babasonicos-hermano",
+        "dificultad": 3,
+        "pregunta": "¿Qué integrante es hermano del cantante?",
+        "correcta": "Diego Uma",
+        "incorrectas": [
+          "Mariano Roger",
+          "Diego Tuñón",
+          "Gabriel Manelli"
+        ]
+      }
+    ],
+    "bacilos": [
+      {
+        "id": "bacilos-millon",
+        "dificultad": 2,
+        "pregunta": "¿Qué hit suyo habla de ganar el primer millón?",
+        "correcta": "Mi primer millón",
+        "incorrectas": [
+          "Caraluna",
+          "Tabaco y chanel",
+          "Pasos de gigante"
+        ]
+      }
+    ],
+    "bad-bunny": [
+      {
+        "id": "bad-bunny-pais",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es?",
+        "correcta": "Puerto Rico",
+        "incorrectas": [
+          "República Dominicana",
+          "Colombia",
+          "Panamá"
+        ]
+      }
+    ],
+    "bersuit-vergarabat": [
+      {
+        "id": "bersuit-vergarabat-cobranza",
+        "dificultad": 3,
+        "pregunta": "¿De qué banda era originalmente «Señor Cobranza»?",
+        "correcta": "Las Manos de Filippi",
+        "incorrectas": [
+          "Los Gardelitos",
+          "Actitud María Marta",
+          "Kapanga"
+        ]
+      },
+      {
+        "id": "bersuit-vergarabat-libertinaje",
+        "dificultad": 3,
+        "pregunta": "¿Qué disco incluye «Se viene» y «Señor Cobranza»?",
+        "correcta": "Libertinaje",
+        "incorrectas": [
+          "Hijos del culo",
+          "La argentinidad al palo",
+          "Y punto"
+        ]
+      },
+      {
+        "id": "bersuit-vergarabat-cordera",
+        "dificultad": 2,
+        "pregunta": "¿Qué cantante dejó la banda en 2009?",
+        "correcta": "Gustavo Cordera",
+        "incorrectas": [
+          "Daniel Suárez",
+          "Germán Sbarbati",
+          "Pepe Céspedes"
+        ]
+      }
+    ],
+    "camila": [
+      {
+        "id": "camila-mexico",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es la banda?",
+        "correcta": "México",
+        "incorrectas": [
+          "Colombia",
+          "España",
+          "Argentina"
+        ]
+      }
+    ],
+    "camilo": [
+      {
+        "id": "camilo-evaluna",
+        "dificultad": 2,
+        "pregunta": "¿Con qué cantante, hija de Ricardo Montaner, se casó?",
+        "correcta": "Evaluna Montaner",
+        "incorrectas": [
+          "Karol G",
+          "Sebastián Yatra",
+          "Danna Paola"
+        ]
+      }
+    ],
+    "carlos-baute": [
+      {
+        "id": "carlos-baute-venezuela",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es?",
+        "correcta": "Venezuela",
+        "incorrectas": [
+          "Colombia",
+          "España",
+          "Panamá"
+        ]
+      }
+    ],
+    "carlos-vives": [
+      {
+        "id": "carlos-vives-vallenato",
+        "dificultad": 2,
+        "pregunta": "¿Qué género popularizó en todo el mundo?",
+        "correcta": "Vallenato",
+        "incorrectas": [
+          "Bachata",
+          "Merengue",
+          "Cumbia villera"
+        ]
+      }
+    ],
+    "catupecu-machu": [
+      {
+        "id": "catupecu-machu-ruiz-diaz",
+        "dificultad": 2,
+        "pregunta": "¿Qué hermanos fundaron la banda?",
+        "correcta": "Fernando y Gabriel Ruiz Díaz",
+        "incorrectas": [
+          "Ricardo y Gustavo Mollo",
+          "Patricio y Gastón Sardelli",
+          "Julio y Marcelo Moura"
+        ]
+      }
+    ],
+    "charly-garcia": [
+      {
+        "id": "charly-garcia-sui-generis",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llamaba su primer grupo con Nito Mestre?",
+        "correcta": "Sui Generis",
+        "incorrectas": [
+          "Almendra",
+          "Vox Dei",
+          "La Máquina de Hacer Pájaros"
+        ]
+      },
+      {
+        "id": "charly-garcia-mendoza",
+        "dificultad": 3,
+        "pregunta": "¿Desde qué piso del hotel de Mendoza saltó a la pileta en el 2000?",
+        "correcta": "Noveno",
+        "incorrectas": [
+          "Quinto",
+          "Séptimo",
+          "Duodécimo"
+        ]
+      },
+      {
+        "id": "charly-garcia-solista",
+        "dificultad": 3,
+        "pregunta": "¿Cuál fue su primer disco solista?",
+        "correcta": "Yendo de la cama al living",
+        "incorrectas": [
+          "Clics modernos",
+          "Piano Bar",
+          "Parte de la religión"
+        ]
+      },
+      {
+        "id": "charly-garcia-seminare",
+        "dificultad": 2,
+        "pregunta": "¿Con qué banda grabó «Seminare»?",
+        "correcta": "Serú Girán",
+        "incorrectas": [
+          "Sui Generis",
+          "La Máquina de Hacer Pájaros",
+          "PorSuiGieco"
+        ]
+      }
+    ],
+    "chayanne": [
+      {
+        "id": "chayanne-los-chicos",
+        "dificultad": 3,
+        "pregunta": "¿En qué grupo infantil empezó?",
+        "correcta": "Los Chicos",
+        "incorrectas": [
+          "Menudo",
+          "Parchís",
+          "Timbiriche"
+        ]
+      },
+      {
+        "id": "chayanne-pais",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es?",
+        "correcta": "Puerto Rico",
+        "incorrectas": [
+          "Venezuela",
+          "Cuba",
+          "Panamá"
+        ]
+      }
+    ],
+    "chichi-peralta": [
+      {
+        "id": "chichi-peralta-dominicana",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es?",
+        "correcta": "República Dominicana",
+        "incorrectas": [
+          "Puerto Rico",
+          "Cuba",
+          "Venezuela"
+        ]
+      }
+    ],
+    "ciro-y-los-persas": [
+      {
+        "id": "ciro-y-los-persas-piojos",
+        "dificultad": 2,
+        "pregunta": "¿De qué banda era cantante su líder antes?",
+        "correcta": "Los Piojos",
+        "incorrectas": [
+          "La Renga",
+          "Los Gardelitos",
+          "Las Pastillas del Abuelo"
+        ]
+      },
+      {
+        "id": "ciro-y-los-persas-nombre",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llama el líder de la banda?",
+        "correcta": "Andrés Ciro Martínez",
+        "incorrectas": [
+          "Ciro Pertusi",
+          "Ciro Fogliatta",
+          "Ciro Rodríguez"
+        ]
+      }
+    ],
+    "coti": [
+      {
+        "id": "coti-color-esperanza",
+        "dificultad": 2,
+        "pregunta": "¿Qué hit de Diego Torres compuso junto a él?",
+        "correcta": "Color esperanza",
+        "incorrectas": [
+          "Muchacha ojos de papel",
+          "Mil horas",
+          "Persiana americana"
+        ]
+      }
+    ],
+    "cristian-castro": [
+      {
+        "id": "cristian-castro-madre",
+        "dificultad": 2,
+        "pregunta": "¿Quién es su madre?",
+        "correcta": "Verónica Castro",
+        "incorrectas": [
+          "Lucía Méndez",
+          "Silvia Pinal",
+          "Thalía"
+        ]
+      }
+    ],
+    "daddy-yankee": [
+      {
+        "id": "daddy-yankee-gasolina",
+        "dificultad": 2,
+        "pregunta": "¿Qué hit de 2004 lo hizo famoso en todo el mundo?",
+        "correcta": "Gasolina",
+        "incorrectas": [
+          "Despacito",
+          "Dile",
+          "Pobre diabla"
+        ]
+      }
+    ],
+    "damas-gratis": [
+      {
+        "id": "damas-gratis-lescano",
+        "dificultad": 2,
+        "pregunta": "¿Quién es el líder de la banda?",
+        "correcta": "Pablo Lescano",
+        "incorrectas": [
+          "Ariel Puchetta",
+          "Ricky Maravilla",
+          "Walter Olmos"
+        ]
+      }
+    ],
+    "divididos": [
+      {
+        "id": "divididos-sumo",
+        "dificultad": 2,
+        "pregunta": "¿De qué banda venían Ricardo Mollo y Diego Arnedo?",
+        "correcta": "Sumo",
+        "incorrectas": [
+          "Riff",
+          "Los Abuelos de la Nada",
+          "Virus"
+        ]
+      },
+      {
+        "id": "divididos-arriero",
+        "dificultad": 3,
+        "pregunta": "¿Qué tema de Atahualpa Yupanqui versionaron?",
+        "correcta": "El arriero",
+        "incorrectas": [
+          "Los ejes de mi carreta",
+          "Luna tucumana",
+          "Zamba de mi esperanza"
+        ]
+      }
+    ],
+    "don-omar": [
+      {
+        "id": "don-omar-rapido",
+        "dificultad": 3,
+        "pregunta": "¿En qué saga de películas de autos actuó?",
+        "correcta": "Rápido y furioso",
+        "incorrectas": [
+          "Need for Speed",
+          "Taxi",
+          "Cars"
+        ]
+      }
+    ],
+    "dread-mar-i": [
+      {
+        "id": "dread-mar-i-reggae",
+        "dificultad": 2,
+        "pregunta": "¿Qué género toca?",
+        "correcta": "Reggae",
+        "incorrectas": [
+          "Cumbia",
+          "Ska",
+          "Cuarteto"
+        ]
+      }
+    ],
+    "enrique-iglesias": [
+      {
+        "id": "enrique-iglesias-padre",
+        "dificultad": 2,
+        "pregunta": "¿Quién es su padre?",
+        "correcta": "Julio Iglesias",
+        "incorrectas": [
+          "Raphael",
+          "Camilo Sesto",
+          "José Luis Perales"
+        ]
+      }
+    ],
+    "estelares": [
+      {
+        "id": "estelares-moretti",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llama el cantante?",
+        "correcta": "Manuel Moretti",
+        "incorrectas": [
+          "Joaquín Levinton",
+          "Ale Sergi",
+          "Piti Fernández"
+        ]
+      }
+    ],
+    "fabiana-cantilo": [
+      {
+        "id": "fabiana-cantilo-bay-biscaynes",
+        "dificultad": 3,
+        "pregunta": "¿Con qué banda femenina cantaba en los 80?",
+        "correcta": "Las Bay Biscaynes",
+        "incorrectas": [
+          "Viuda e Hijas de Roque Enroll",
+          "Las Blacanblus",
+          "Las Chicas de Rojo"
+        ]
+      }
+    ],
+    "fanny-lu": [
+      {
+        "id": "fanny-lu-colombia",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es?",
+        "correcta": "Colombia",
+        "incorrectas": [
+          "Venezuela",
+          "México",
+          "Ecuador"
+        ]
+      }
+    ],
+    "fito-paez": [
+      {
+        "id": "fito-paez-rosario",
+        "dificultad": 2,
+        "pregunta": "¿En qué ciudad nació?",
+        "correcta": "Rosario",
+        "incorrectas": [
+          "Córdoba",
+          "Santa Fe",
+          "Paraná"
+        ]
+      },
+      {
+        "id": "fito-paez-amor-despues",
+        "dificultad": 2,
+        "pregunta": "¿Cuál es su disco más vendido?",
+        "correcta": "El amor después del amor",
+        "incorrectas": [
+          "Circo Beat",
+          "Euforia",
+          "Giros"
+        ]
+      },
+      {
+        "id": "fito-paez-la-la-la",
+        "dificultad": 3,
+        "pregunta": "¿Con quién grabó el disco doble «La la la»?",
+        "correcta": "Luis Alberto Spinetta",
+        "incorrectas": [
+          "Charly García",
+          "León Gieco",
+          "Juan Carlos Baglietto"
+        ]
+      }
+    ],
+    "floricienta": [
+      {
+        "id": "floricienta-bertotti",
+        "dificultad": 2,
+        "pregunta": "¿Quién protagonizaba la tira?",
+        "correcta": "Florencia Bertotti",
+        "incorrectas": [
+          "Laura Esquivel",
+          "Lali Espósito",
+          "Natalia Oreiro"
+        ]
+      }
+    ],
+    "gloria-trevi": [
+      {
+        "id": "gloria-trevi-brasil",
+        "dificultad": 3,
+        "pregunta": "¿En qué país fue detenida en el año 2000?",
+        "correcta": "Brasil",
+        "incorrectas": [
+          "Argentina",
+          "Estados Unidos",
+          "España"
+        ]
+      }
+    ],
+    "guasones": [
+      {
+        "id": "guasones-la-plata",
+        "dificultad": 3,
+        "pregunta": "¿De qué ciudad es la banda?",
+        "correcta": "La Plata",
+        "incorrectas": [
+          "Mar del Plata",
+          "Rosario",
+          "Bahía Blanca"
+        ]
+      }
+    ],
+    "gustavo-cerati": [
+      {
+        "id": "gustavo-cerati-amor-amarillo",
+        "dificultad": 3,
+        "pregunta": "¿Cuál fue su primer disco solista?",
+        "correcta": "Amor amarillo",
+        "incorrectas": [
+          "Bocanada",
+          "Siempre es hoy",
+          "Colores santos"
+        ]
+      },
+      {
+        "id": "gustavo-cerati-bocanada",
+        "dificultad": 3,
+        "pregunta": "¿Qué disco solista incluye «Puente»?",
+        "correcta": "Bocanada",
+        "incorrectas": [
+          "Amor amarillo",
+          "Siempre es hoy",
+          "Fuerza natural"
+        ]
+      },
+      {
+        "id": "gustavo-cerati-fuerza-natural",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llamó su último disco de estudio?",
+        "correcta": "Fuerza natural",
+        "incorrectas": [
+          "Ahí vamos",
+          "Siempre es hoy",
+          "Bocanada"
+        ]
+      }
+    ],
+    "ha-ash": [
+      {
+        "id": "ha-ash-hermanas",
+        "dificultad": 2,
+        "pregunta": "¿Qué relación tienen Hanna y Ashley?",
+        "correcta": "Son hermanas",
+        "incorrectas": [
+          "Son primas",
+          "Son amigas de la infancia",
+          "Son madre e hija"
+        ]
+      }
+    ],
+    "il-divo": [
+      {
+        "id": "il-divo-cuatro",
+        "dificultad": 2,
+        "pregunta": "¿Cuántos cantantes tenía el grupo originalmente?",
+        "correcta": "4",
+        "incorrectas": [
+          "3",
+          "5",
+          "2"
+        ]
+      }
+    ],
+    "indio-solari": [
+      {
+        "id": "indio-solari-fundamentalistas",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llama su banda solista?",
+        "correcta": "Los Fundamentalistas del Aire Acondicionado",
+        "incorrectas": [
+          "Los Ministros del Ruido",
+          "Los Socios del Desierto",
+          "Los Profetas del Ventilador"
+        ]
+      }
+    ],
+    "intoxicados": [
+      {
+        "id": "intoxicados-viejas-locas",
+        "dificultad": 2,
+        "pregunta": "¿De qué banda venía el cantante?",
+        "correcta": "Viejas Locas",
+        "incorrectas": [
+          "Jóvenes Pordioseros",
+          "Los Gardelitos",
+          "La 25"
+        ]
+      },
+      {
+        "id": "intoxicados-pity",
+        "dificultad": 2,
+        "pregunta": "¿Cómo le dicen al cantante?",
+        "correcta": "Pity",
+        "incorrectas": [
+          "Piti",
+          "Rolo",
+          "Chizzo"
+        ]
+      }
+    ],
+    "j-balvin": [
+      {
+        "id": "j-balvin-medellin",
+        "dificultad": 2,
+        "pregunta": "¿En qué ciudad nació?",
+        "correcta": "Medellín",
+        "incorrectas": [
+          "Bogotá",
+          "Cali",
+          "Barranquilla"
+        ]
+      }
+    ],
+    "jarabe-de-palo": [
+      {
+        "id": "jarabe-de-palo-pau",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llamaba el cantante?",
+        "correcta": "Pau Donés",
+        "incorrectas": [
+          "Joan Manuel Serrat",
+          "Rosendo",
+          "Enrique Bunbury"
+        ]
+      }
+    ],
+    "jeanette": [
+      {
+        "id": "jeanette-londres",
+        "dificultad": 3,
+        "pregunta": "¿En qué ciudad nació?",
+        "correcta": "Londres",
+        "incorrectas": [
+          "Madrid",
+          "Barcelona",
+          "París"
+        ]
+      }
+    ],
+    "jesse-joy": [
+      {
+        "id": "jesse-joy-hermanos",
+        "dificultad": 2,
+        "pregunta": "¿Qué relación tienen Jesse y Joy?",
+        "correcta": "Son hermanos",
+        "incorrectas": [
+          "Son pareja",
+          "Son primos",
+          "Son madre e hijo"
+        ]
+      },
+      {
+        "id": "jesse-joy-mexico",
+        "dificultad": 2,
+        "pregunta": "¿De qué país son?",
+        "correcta": "México",
+        "incorrectas": [
+          "Colombia",
+          "España",
+          "Argentina"
+        ]
+      }
+    ],
+    "juanes": [
+      {
+        "id": "juanes-camisa",
+        "dificultad": 2,
+        "pregunta": "¿Qué hit suyo habla de una camisa negra?",
+        "correcta": "La camisa negra",
+        "incorrectas": [
+          "A Dios le pido",
+          "Es por ti",
+          "Fíjate bien"
+        ]
+      },
+      {
+        "id": "juanes-ekhymosis",
+        "dificultad": 3,
+        "pregunta": "¿En qué banda de metal empezó?",
+        "correcta": "Ekhymosis",
+        "incorrectas": [
+          "Kraken",
+          "Aterciopelados",
+          "Hermética"
+        ]
+      }
+    ],
+    "julieta-venegas": [
+      {
+        "id": "julieta-venegas-tijuana",
+        "dificultad": 3,
+        "pregunta": "¿En qué ciudad creció?",
+        "correcta": "Tijuana",
+        "incorrectas": [
+          "Guadalajara",
+          "Monterrey",
+          "Ciudad de México"
+        ]
+      },
+      {
+        "id": "julieta-venegas-acordeon",
+        "dificultad": 2,
+        "pregunta": "¿Qué instrumento la caracteriza?",
+        "correcta": "El acordeón",
+        "incorrectas": [
+          "El violín",
+          "El bandoneón",
+          "La armónica"
+        ]
+      }
+    ],
+    "la-beriso": [
+      {
+        "id": "la-beriso-rolo",
+        "dificultad": 2,
+        "pregunta": "¿Cómo le dicen al cantante?",
+        "correcta": "Rolo",
+        "incorrectas": [
+          "Pity",
+          "Chizzo",
+          "Piti"
+        ]
+      }
+    ],
+    "la-mosca": [
+      {
+        "id": "la-mosca-zarate",
+        "dificultad": 3,
+        "pregunta": "¿De qué ciudad es la banda?",
+        "correcta": "Zárate",
+        "incorrectas": [
+          "Campana",
+          "Escobar",
+          "San Nicolás"
+        ]
+      }
+    ],
+    "la-oreja-de-van-gogh": [
+      {
+        "id": "la-oreja-de-van-gogh-san-sebastian",
+        "dificultad": 3,
+        "pregunta": "¿De qué ciudad es la banda?",
+        "correcta": "San Sebastián",
+        "incorrectas": [
+          "Bilbao",
+          "Madrid",
+          "Valencia"
+        ]
+      }
+    ],
+    "la-quinta-estacion": [
+      {
+        "id": "la-quinta-estacion-espana",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es Natalia Jiménez, la voz de la banda?",
+        "correcta": "España",
+        "incorrectas": [
+          "México",
+          "Colombia",
+          "Argentina"
+        ]
+      }
+    ],
+    "la-renga": [
+      {
+        "id": "la-renga-mataderos",
+        "dificultad": 2,
+        "pregunta": "¿De qué barrio porteño es la banda?",
+        "correcta": "Mataderos",
+        "incorrectas": [
+          "Villa Lugano",
+          "Liniers",
+          "Floresta"
+        ]
+      },
+      {
+        "id": "la-renga-chizzo",
+        "dificultad": 2,
+        "pregunta": "¿Cómo le dicen al cantante?",
+        "correcta": "Chizzo",
+        "incorrectas": [
+          "Piti",
+          "Rolo",
+          "Pity"
+        ]
+      }
+    ],
+    "las-pastillas-del-abuelo": [
+      {
+        "id": "las-pastillas-del-abuelo-piti",
+        "dificultad": 2,
+        "pregunta": "¿Cómo le dicen al cantante?",
+        "correcta": "Piti",
+        "incorrectas": [
+          "Pity",
+          "Rolo",
+          "Chano"
+        ]
+      }
+    ],
+    "las-pelotas": [
+      {
+        "id": "las-pelotas-sumo",
+        "dificultad": 2,
+        "pregunta": "¿De qué banda venían sus fundadores?",
+        "correcta": "Sumo",
+        "incorrectas": [
+          "Divididos",
+          "Riff",
+          "Los Violadores"
+        ]
+      }
+    ],
+    "leo-mattioli": [
+      {
+        "id": "leo-mattioli-santa-fe",
+        "dificultad": 2,
+        "pregunta": "¿De qué ciudad era?",
+        "correcta": "Santa Fe",
+        "incorrectas": [
+          "Rosario",
+          "Córdoba",
+          "Paraná"
+        ]
+      },
+      {
+        "id": "leo-mattioli-leon",
+        "dificultad": 3,
+        "pregunta": "¿Cómo le decían?",
+        "correcta": "El León Santafesino",
+        "incorrectas": [
+          "El Rey de la Cumbia",
+          "El Potro",
+          "El Gitano"
+        ]
+      }
+    ],
+    "los-abuelos-de-la-nada": [
+      {
+        "id": "los-abuelos-de-la-nada-miguel",
+        "dificultad": 2,
+        "pregunta": "¿Quién era el líder y cantante?",
+        "correcta": "Miguel Abuelo",
+        "incorrectas": [
+          "Cachorro López",
+          "Andrés Calamaro",
+          "Gustavo Bazterrica"
+        ]
+      },
+      {
+        "id": "los-abuelos-de-la-nada-cachorro",
+        "dificultad": 3,
+        "pregunta": "¿Qué bajista de la banda luego fue un gran productor?",
+        "correcta": "Cachorro López",
+        "incorrectas": [
+          "Daniel Melingo",
+          "Gustavo Bazterrica",
+          "Polo Corbella"
+        ]
+      }
+    ],
+    "los-angeles-azules": [
+      {
+        "id": "los-angeles-azules-iztapalapa",
+        "dificultad": 3,
+        "pregunta": "¿De qué zona de Ciudad de México es la banda?",
+        "correcta": "Iztapalapa",
+        "incorrectas": [
+          "Coyoacán",
+          "Tepito",
+          "Xochimilco"
+        ]
+      }
+    ],
+    "los-autenticos-decadentes": [
+      {
+        "id": "los-autenticos-decadentes-cucho",
+        "dificultad": 2,
+        "pregunta": "¿Cómo le dicen a Gustavo Parisi, una de sus voces?",
+        "correcta": "Cucho",
+        "incorrectas": [
+          "Pity",
+          "Bahiano",
+          "Chizzo"
+        ]
+      }
+    ],
+    "los-enanitos-verdes": [
+      {
+        "id": "los-enanitos-verdes-mendoza",
+        "dificultad": 2,
+        "pregunta": "¿De qué provincia es la banda?",
+        "correcta": "Mendoza",
+        "incorrectas": [
+          "San Juan",
+          "Córdoba",
+          "Tucumán"
+        ]
+      },
+      {
+        "id": "los-enanitos-verdes-marciano",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llamaba el cantante?",
+        "correcta": "Marciano Cantero",
+        "incorrectas": [
+          "Felipe Staiti",
+          "Daniel Piccolo",
+          "Tito Dávila"
+        ]
+      }
+    ],
+    "los-fabulosos-cadillacs": [
+      {
+        "id": "los-fabulosos-cadillacs-bajista",
+        "dificultad": 3,
+        "pregunta": "¿Quién es el bajista de la banda?",
+        "correcta": "Flavio Cianciarulo",
+        "incorrectas": [
+          "Sergio Rotman",
+          "Mario Siperman",
+          "Fernando Ricciardi"
+        ]
+      }
+    ],
+    "los-pericos": [
+      {
+        "id": "los-pericos-bahiano",
+        "dificultad": 2,
+        "pregunta": "¿Qué cantante histórico tuvo la banda?",
+        "correcta": "El Bahiano",
+        "incorrectas": [
+          "Pity Álvarez",
+          "Cucho Parisi",
+          "Fidel Nadal"
+        ]
+      }
+    ],
+    "los-piojos": [
+      {
+        "id": "los-piojos-palomar",
+        "dificultad": 3,
+        "pregunta": "¿De qué localidad del oeste del conurbano salió la banda?",
+        "correcta": "El Palomar",
+        "incorrectas": [
+          "Haedo",
+          "Ramos Mejía",
+          "Caseros"
+        ]
+      },
+      {
+        "id": "los-piojos-despedida",
+        "dificultad": 2,
+        "pregunta": "¿En qué estadio hicieron su último recital en 2009?",
+        "correcta": "River Plate",
+        "incorrectas": [
+          "Vélez Sarsfield",
+          "Huracán",
+          "Estadio Único de La Plata"
+        ]
+      }
+    ],
+    "los-rodriguez": [
+      {
+        "id": "los-rodriguez-madrid",
+        "dificultad": 2,
+        "pregunta": "¿En qué ciudad se formó la banda?",
+        "correcta": "Madrid",
+        "incorrectas": [
+          "Barcelona",
+          "Buenos Aires",
+          "Sevilla"
+        ]
+      },
+      {
+        "id": "los-rodriguez-calamaro",
+        "dificultad": 2,
+        "pregunta": "¿Qué cantante argentino formaba la banda junto a Ariel Rot?",
+        "correcta": "Andrés Calamaro",
+        "incorrectas": [
+          "Fito Páez",
+          "Coti",
+          "Vicentico"
+        ]
+      }
+    ],
+    "luis-alberto-spinetta": [
+      {
+        "id": "luis-alberto-spinetta-almendra",
+        "dificultad": 2,
+        "pregunta": "¿Con qué banda debutó a fines de los 60?",
+        "correcta": "Almendra",
+        "incorrectas": [
+          "Pescado Rabioso",
+          "Invisible",
+          "Sui Generis"
+        ]
+      },
+      {
+        "id": "luis-alberto-spinetta-flaco",
+        "dificultad": 2,
+        "pregunta": "¿Cómo le decían?",
+        "correcta": "El Flaco",
+        "incorrectas": [
+          "El Indio",
+          "El Negro",
+          "El Pelado"
+        ]
+      }
+    ],
+    "luis-fonsi": [
+      {
+        "id": "luis-fonsi-despacito",
+        "dificultad": 2,
+        "pregunta": "¿Qué hit grabó con Daddy Yankee en 2017?",
+        "correcta": "Despacito",
+        "incorrectas": [
+          "Gasolina",
+          "Échame la culpa",
+          "Vente pa' ca"
+        ]
+      }
+    ],
+    "luis-miguel": [
+      {
+        "id": "luis-miguel-romance",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llamó su disco de boleros de 1991?",
+        "correcta": "Romance",
+        "incorrectas": [
+          "Segundo romance",
+          "Aries",
+          "Mis romances"
+        ]
+      },
+      {
+        "id": "luis-miguel-puerto-rico",
+        "dificultad": 3,
+        "pregunta": "¿En qué país nació?",
+        "correcta": "Puerto Rico",
+        "incorrectas": [
+          "México",
+          "Italia",
+          "España"
+        ]
+      }
+    ],
+    "maluma": [
+      {
+        "id": "maluma-medellin",
+        "dificultad": 2,
+        "pregunta": "¿En qué ciudad nació?",
+        "correcta": "Medellín",
+        "incorrectas": [
+          "Bogotá",
+          "Cartagena",
+          "Cali"
+        ]
+      }
+    ],
+    "mana": [
+      {
+        "id": "mana-guadalajara",
+        "dificultad": 2,
+        "pregunta": "¿De qué ciudad es la banda?",
+        "correcta": "Guadalajara",
+        "incorrectas": [
+          "Monterrey",
+          "Ciudad de México",
+          "Tijuana"
+        ]
+      }
+    ],
+    "marco-antonio-solis": [
+      {
+        "id": "marco-antonio-solis-bukis",
+        "dificultad": 2,
+        "pregunta": "¿En qué grupo empezó?",
+        "correcta": "Los Bukis",
+        "incorrectas": [
+          "Los Temerarios",
+          "Los Tigres del Norte",
+          "Bronco"
+        ]
+      }
+    ],
+    "marisela": [
+      {
+        "id": "marisela-camilo",
+        "dificultad": 3,
+        "pregunta": "¿Qué cantante español produjo sus primeros discos?",
+        "correcta": "Camilo Sesto",
+        "incorrectas": [
+          "Julio Iglesias",
+          "Raphael",
+          "Juan Gabriel"
+        ]
+      }
+    ],
+    "michel-telo": [
+      {
+        "id": "michel-telo-brasil",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es?",
+        "correcta": "Brasil",
+        "incorrectas": [
+          "Portugal",
+          "Paraguay",
+          "Uruguay"
+        ]
+      }
+    ],
+    "miranda": [
+      {
+        "id": "miranda-cantantes",
+        "dificultad": 2,
+        "pregunta": "¿Quiénes son sus cantantes?",
+        "correcta": "Ale Sergi y Juliana Gattas",
+        "incorrectas": [
+          "Lali y Peter Lanzani",
+          "Ale Sergi y Natalie Pérez",
+          "Joaquín Levinton y Juliana Gattas"
+        ]
+      },
+      {
+        "id": "miranda-es-mentira",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llamó su primer disco?",
+        "correcta": "Es mentira",
+        "incorrectas": [
+          "Sin restricciones",
+          "El disco de tu corazón",
+          "Miranda Fuerte"
+        ]
+      }
+    ],
+    "mon-laferte": [
+      {
+        "id": "mon-laferte-chile",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es?",
+        "correcta": "Chile",
+        "incorrectas": [
+          "México",
+          "Argentina",
+          "Perú"
+        ]
+      }
+    ],
+    "nek": [
+      {
+        "id": "nek-italia",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es?",
+        "correcta": "Italia",
+        "incorrectas": [
+          "España",
+          "Francia",
+          "Argentina"
+        ]
+      }
+    ],
+    "no-te-va-gustar": [
+      {
+        "id": "no-te-va-gustar-uruguay",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es la banda?",
+        "correcta": "Uruguay",
+        "incorrectas": [
+          "Argentina",
+          "Chile",
+          "Paraguay"
+        ]
+      },
+      {
+        "id": "no-te-va-gustar-emiliano",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llama el cantante?",
+        "correcta": "Emiliano Brancciari",
+        "incorrectas": [
+          "Martín Gil",
+          "Ruben Rada",
+          "Jorge Drexler"
+        ]
+      }
+    ],
+    "pappo": [
+      {
+        "id": "pappo-riff",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llamaba su banda de heavy metal de los 80?",
+        "correcta": "Riff",
+        "incorrectas": [
+          "V8",
+          "Hermética",
+          "Patricio Rey"
+        ]
+      },
+      {
+        "id": "pappo-pappos-blues",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llamaba su banda de blues de los 70?",
+        "correcta": "Pappo's Blues",
+        "incorrectas": [
+          "Manal",
+          "Aeroblus",
+          "La Pesada del Rock and Roll"
+        ]
+      }
+    ],
+    "patito-feo": [
+      {
+        "id": "patito-feo-esquivel",
+        "dificultad": 2,
+        "pregunta": "¿Quién protagonizaba la tira?",
+        "correcta": "Laura Esquivel",
+        "incorrectas": [
+          "Florencia Bertotti",
+          "Lali Espósito",
+          "Brenda Asnicar"
+        ]
+      }
+    ],
+    "patricio-rey-y-sus-redonditos-de-ricota": [
+      {
+        "id": "patricio-rey-y-sus-redonditos-de-ricota-la-plata",
+        "dificultad": 2,
+        "pregunta": "¿En qué ciudad se formó la banda?",
+        "correcta": "La Plata",
+        "incorrectas": [
+          "Rosario",
+          "Mar del Plata",
+          "Bahía Blanca"
+        ]
+      },
+      {
+        "id": "patricio-rey-y-sus-redonditos-de-ricota-poli",
+        "dificultad": 3,
+        "pregunta": "¿Cómo le decían a Carmen Castro, la mánager?",
+        "correcta": "La Negra Poli",
+        "incorrectas": [
+          "La Rubia Poli",
+          "La Flaca Poli",
+          "La Turca Poli"
+        ]
+      },
+      {
+        "id": "patricio-rey-y-sus-redonditos-de-ricota-skay",
+        "dificultad": 3,
+        "pregunta": "¿Quién era el guitarrista?",
+        "correcta": "Skay Beilinson",
+        "incorrectas": [
+          "Sergio Dawi",
+          "Semilla Bucciarelli",
+          "Walter Sidotti"
+        ]
+      },
+      {
+        "id": "patricio-rey-y-sus-redonditos-de-ricota-gulp",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llamó su primer disco?",
+        "correcta": "Gulp!",
+        "incorrectas": [
+          "Oktubre",
+          "Un baión para el ojo idiota",
+          "Lobo suelto, cordero atado"
+        ]
+      }
+    ],
+    "pescado-rabioso": [
+      {
+        "id": "pescado-rabioso-spinetta",
+        "dificultad": 2,
+        "pregunta": "¿Quién lideraba la banda?",
+        "correcta": "Luis Alberto Spinetta",
+        "incorrectas": [
+          "Charly García",
+          "Litto Nebbia",
+          "Pappo"
+        ]
+      }
+    ],
+    "pimpinela": [
+      {
+        "id": "pimpinela-hermanos",
+        "dificultad": 2,
+        "pregunta": "¿Qué relación tienen Lucía y Joaquín Galán?",
+        "correcta": "Son hermanos",
+        "incorrectas": [
+          "Son pareja",
+          "Son primos",
+          "Son padre e hija"
+        ]
+      }
+    ],
+    "rata-blanca": [
+      {
+        "id": "rata-blanca-giardino",
+        "dificultad": 2,
+        "pregunta": "¿Quién es el guitarrista y fundador?",
+        "correcta": "Walter Giardino",
+        "incorrectas": [
+          "Ricardo Iorio",
+          "Adrián Barilari",
+          "Claudio Marciello"
+        ]
+      },
+      {
+        "id": "rata-blanca-barilari",
+        "dificultad": 2,
+        "pregunta": "¿Quién canta «Mujer amante»?",
+        "correcta": "Adrián Barilari",
+        "incorrectas": [
+          "Walter Giardino",
+          "Ricardo Iorio",
+          "Saúl Blanch"
+        ]
+      }
+    ],
+    "ratones-paranoicos": [
+      {
+        "id": "ratones-paranoicos-oldham",
+        "dificultad": 3,
+        "pregunta": "¿Qué ex mánager de los Rolling Stones produjo un disco de la banda?",
+        "correcta": "Andrew Loog Oldham",
+        "incorrectas": [
+          "Allen Klein",
+          "Brian Epstein",
+          "Mick Taylor"
+        ]
+      }
+    ],
+    "reik": [
+      {
+        "id": "reik-mexico",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es la banda?",
+        "correcta": "México",
+        "incorrectas": [
+          "Colombia",
+          "Venezuela",
+          "España"
+        ]
+      }
+    ],
+    "ricardo-arjona": [
+      {
+        "id": "ricardo-arjona-guatemala",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es?",
+        "correcta": "Guatemala",
+        "incorrectas": [
+          "Honduras",
+          "El Salvador",
+          "Costa Rica"
+        ]
+      },
+      {
+        "id": "ricardo-arjona-basquet",
+        "dificultad": 3,
+        "pregunta": "¿Qué deporte jugó en la selección de su país?",
+        "correcta": "Básquet",
+        "incorrectas": [
+          "Fútbol",
+          "Vóley",
+          "Béisbol"
+        ]
+      }
+    ],
+    "ricardo-montaner": [
+      {
+        "id": "ricardo-montaner-valentin-alsina",
+        "dificultad": 3,
+        "pregunta": "¿En qué localidad del conurbano bonaerense nació?",
+        "correcta": "Valentín Alsina",
+        "incorrectas": [
+          "Avellaneda",
+          "Lomas de Zamora",
+          "Quilmes"
+        ]
+      },
+      {
+        "id": "ricardo-montaner-venezuela",
+        "dificultad": 2,
+        "pregunta": "¿En qué país se crió y empezó su carrera?",
+        "correcta": "Venezuela",
+        "incorrectas": [
+          "México",
+          "Colombia",
+          "España"
+        ]
+      },
+      {
+        "id": "ricardo-montaner-mau-ricky",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llama el dúo de sus hijos?",
+        "correcta": "Mau y Ricky",
+        "incorrectas": [
+          "Jesse & Joy",
+          "Ha*Ash",
+          "Río Roma"
+        ]
+      }
+    ],
+    "ricky-martin": [
+      {
+        "id": "ricky-martin-menudo",
+        "dificultad": 2,
+        "pregunta": "¿En qué grupo juvenil empezó su carrera?",
+        "correcta": "Menudo",
+        "incorrectas": [
+          "Los Chicos",
+          "Magneto",
+          "Timbiriche"
+        ]
+      },
+      {
+        "id": "ricky-martin-copa",
+        "dificultad": 2,
+        "pregunta": "¿Qué canción suya fue el himno del Mundial de Francia 98?",
+        "correcta": "La copa de la vida",
+        "incorrectas": [
+          "Waka Waka",
+          "Gasolina",
+          "María"
+        ]
+      },
+      {
+        "id": "ricky-martin-vida-loca",
+        "dificultad": 2,
+        "pregunta": "¿Qué hit en inglés lo hizo estallar en 1999?",
+        "correcta": "Livin' la vida loca",
+        "incorrectas": [
+          "She Bangs",
+          "Shake Your Bon-Bon",
+          "Bailamos"
+        ]
+      },
+      {
+        "id": "ricky-martin-puerto-rico",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es?",
+        "correcta": "Puerto Rico",
+        "incorrectas": [
+          "República Dominicana",
+          "Cuba",
+          "Venezuela"
+        ]
+      }
+    ],
+    "rocio-durcal": [
+      {
+        "id": "rocio-durcal-espana",
+        "dificultad": 2,
+        "pregunta": "¿De qué país era?",
+        "correcta": "España",
+        "incorrectas": [
+          "México",
+          "Argentina",
+          "Colombia"
+        ]
+      }
+    ],
+    "romeo-santos": [
+      {
+        "id": "romeo-santos-aventura",
+        "dificultad": 2,
+        "pregunta": "¿De qué grupo de bachata era la voz?",
+        "correcta": "Aventura",
+        "incorrectas": [
+          "Xtreme",
+          "Grupo Extra",
+          "Toby Love y los Reyes"
+        ]
+      },
+      {
+        "id": "romeo-santos-nueva-york",
+        "dificultad": 3,
+        "pregunta": "¿En qué ciudad nació?",
+        "correcta": "Nueva York",
+        "incorrectas": [
+          "Santo Domingo",
+          "Miami",
+          "San Juan"
+        ]
+      }
+    ],
+    "selena": [
+      {
+        "id": "selena-tejano",
+        "dificultad": 2,
+        "pregunta": "¿Qué género la hizo famosa?",
+        "correcta": "Tejano",
+        "incorrectas": [
+          "Vallenato",
+          "Bachata",
+          "Reggaetón"
+        ]
+      }
+    ],
+    "seru-giran": [
+      {
+        "id": "seru-giran-bajista",
+        "dificultad": 2,
+        "pregunta": "¿Quién era el bajista?",
+        "correcta": "Pedro Aznar",
+        "incorrectas": [
+          "David Lebón",
+          "Oscar Moro",
+          "Fernando Samalea"
+        ]
+      },
+      {
+        "id": "seru-giran-moro",
+        "dificultad": 2,
+        "pregunta": "¿Quién era el baterista?",
+        "correcta": "Oscar Moro",
+        "incorrectas": [
+          "Pedro Aznar",
+          "David Lebón",
+          "Fernando Samalea"
+        ]
+      }
+    ],
+    "shakira": [
+      {
+        "id": "shakira-de-la-rua",
+        "dificultad": 2,
+        "pregunta": "¿Con qué hijo de un presidente argentino estuvo en pareja?",
+        "correcta": "Antonio de la Rúa",
+        "incorrectas": [
+          "Máximo Kirchner",
+          "Carlos Menem Junior",
+          "Marcos Peña"
+        ]
+      },
+      {
+        "id": "shakira-barranquilla",
+        "dificultad": 2,
+        "pregunta": "¿En qué ciudad nació?",
+        "correcta": "Barranquilla",
+        "incorrectas": [
+          "Medellín",
+          "Bogotá",
+          "Cali"
+        ]
+      },
+      {
+        "id": "shakira-waka",
+        "dificultad": 2,
+        "pregunta": "¿Qué canción suya fue el himno del Mundial de Sudáfrica?",
+        "correcta": "Waka Waka",
+        "incorrectas": [
+          "La copa de la vida",
+          "Hips Don't Lie",
+          "Loca"
+        ]
+      }
+    ],
+    "sin-bandera": [
+      {
+        "id": "sin-bandera-noel",
+        "dificultad": 3,
+        "pregunta": "¿De qué país es Noel Schajris, una de sus voces?",
+        "correcta": "Argentina",
+        "incorrectas": [
+          "México",
+          "Uruguay",
+          "Chile"
+        ]
+      }
+    ],
+    "soda-stereo": [
+      {
+        "id": "soda-stereo-separacion",
+        "dificultad": 3,
+        "pregunta": "¿En qué año se separó la banda por primera vez?",
+        "correcta": "1997",
+        "incorrectas": [
+          "1995",
+          "1999",
+          "2001"
+        ]
+      },
+      {
+        "id": "soda-stereo-ultimo-concierto",
+        "dificultad": 2,
+        "pregunta": "¿En qué estadio dio su último concierto antes de separarse?",
+        "correcta": "River Plate",
+        "incorrectas": [
+          "Vélez Sarsfield",
+          "La Bombonera",
+          "Obras Sanitarias"
+        ]
+      },
+      {
+        "id": "soda-stereo-me-veras-volver",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llamó la gira de regreso?",
+        "correcta": "Me Verás Volver",
+        "incorrectas": [
+          "Gracias Totales",
+          "Signos en vivo",
+          "Comfort y Música para Volar"
+        ]
+      },
+      {
+        "id": "soda-stereo-baterista",
+        "dificultad": 2,
+        "pregunta": "¿Quién es el baterista?",
+        "correcta": "Charly Alberti",
+        "incorrectas": [
+          "Zeta Bosio",
+          "Fernando Samalea",
+          "Tweety González"
+        ]
+      },
+      {
+        "id": "soda-stereo-unplugged",
+        "dificultad": 3,
+        "pregunta": "¿Qué disco grabó para MTV en formato acústico?",
+        "correcta": "Comfort y Música para Volar",
+        "incorrectas": [
+          "Ruido Blanco",
+          "El Último Concierto",
+          "Sueño Stereo"
+        ]
+      }
+    ],
+    "tan-bionica": [
+      {
+        "id": "tan-bionica-chano",
+        "dificultad": 2,
+        "pregunta": "¿Cómo le dicen al cantante?",
+        "correcta": "Chano",
+        "incorrectas": [
+          "Piti",
+          "Rolo",
+          "Pity"
+        ]
+      }
+    ],
+    "thalia": [
+      {
+        "id": "thalia-mottola",
+        "dificultad": 3,
+        "pregunta": "¿Con qué empresario de la música se casó?",
+        "correcta": "Tommy Mottola",
+        "incorrectas": [
+          "Emilio Estefan",
+          "Rudy Pérez",
+          "Clive Davis"
+        ]
+      }
+    ],
+    "turf": [
+      {
+        "id": "turf-cantante",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llama el cantante?",
+        "correcta": "Joaquín Levinton",
+        "incorrectas": [
+          "Leandro Lopatín",
+          "Manuel Moretti",
+          "Ale Sergi"
+        ]
+      }
+    ],
+    "vicentico": [
+      {
+        "id": "vicentico-nombre",
+        "dificultad": 3,
+        "pregunta": "¿Cuál es su nombre real?",
+        "correcta": "Gabriel Fernández Capello",
+        "incorrectas": [
+          "Gabriel Ruiz Díaz",
+          "Gabriel Fernández Ordóñez",
+          "Gabriel Cianciarulo"
+        ]
+      },
+      {
+        "id": "vicentico-caminos",
+        "dificultad": 3,
+        "pregunta": "¿De qué género es originalmente «Los caminos de la vida», que versionó como solista?",
+        "correcta": "Vallenato",
+        "incorrectas": [
+          "Bolero",
+          "Cumbia santafesina",
+          "Tango"
+        ]
+      }
+    ],
+    "viejas-locas": [
+      {
+        "id": "viejas-locas-lugano",
+        "dificultad": 3,
+        "pregunta": "¿De qué barrio porteño es la banda?",
+        "correcta": "Villa Lugano",
+        "incorrectas": [
+          "Mataderos",
+          "Villa Soldati",
+          "Liniers"
+        ]
+      }
+    ],
+    "vilma-palma-e-vampiros": [
+      {
+        "id": "vilma-palma-e-vampiros-rosario",
+        "dificultad": 2,
+        "pregunta": "¿De qué ciudad es la banda?",
+        "correcta": "Rosario",
+        "incorrectas": [
+          "Santa Fe",
+          "Córdoba",
+          "Paraná"
+        ]
+      }
+    ],
+    "virus": [
+      {
+        "id": "virus-moura",
+        "dificultad": 2,
+        "pregunta": "¿Qué cantante de la banda murió en 1988?",
+        "correcta": "Federico Moura",
+        "incorrectas": [
+          "Marcelo Moura",
+          "Julio Moura",
+          "Mario Serra"
+        ]
+      },
+      {
+        "id": "virus-la-plata",
+        "dificultad": 2,
+        "pregunta": "¿De qué ciudad es la banda?",
+        "correcta": "La Plata",
+        "incorrectas": [
+          "Rosario",
+          "Córdoba",
+          "Mendoza"
+        ]
+      }
+    ],
+    "wisin-yandel": [
+      {
+        "id": "wisin-yandel-pais",
+        "dificultad": 2,
+        "pregunta": "¿De qué país son?",
+        "correcta": "Puerto Rico",
+        "incorrectas": [
+          "Panamá",
+          "Cuba",
+          "República Dominicana"
+        ]
+      }
+    ],
+    "wos": [
+      {
+        "id": "wos-gallos",
+        "dificultad": 3,
+        "pregunta": "¿Qué competencia internacional de freestyle ganó en 2018?",
+        "correcta": "Red Bull Batalla de los Gallos",
+        "incorrectas": [
+          "FMS Internacional",
+          "God Level",
+          "Supremacía MC"
+        ]
+      },
+      {
+        "id": "wos-nombre",
+        "dificultad": 2,
+        "pregunta": "¿Cuál es su nombre real?",
+        "correcta": "Valentín Oliva",
+        "incorrectas": [
+          "Valentín Ortiz",
+          "Mauro Lombardo",
+          "Facundo Ramírez"
+        ]
+      }
+    ],
+    "yuridia": [
+      {
+        "id": "yuridia-academia",
+        "dificultad": 3,
+        "pregunta": "¿Qué reality la hizo conocida?",
+        "correcta": "La Academia",
+        "incorrectas": [
+          "Operación Triunfo",
+          "La Voz",
+          "Factor X"
+        ]
+      }
+    ]
+  }
+}

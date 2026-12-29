@@ -1,0 +1,78 @@
+export interface Cancion {
+  id: string
+  spotifyUri: string
+  titulo: string
+  artista: string
+  artistaId: string
+  anio: number
+  genero: string
+  duracionSeg: number
+  youtubeId?: string | null
+}
+
+export interface Paquete {
+  id: string
+  nombre: string
+  canciones: Cancion[]
+  codigos: Record<string, string> // id de canción → SVG del código de Spotify
+}
+
+export interface Pregunta {
+  id: string
+  dificultad: number
+  pregunta: string
+  correcta: string
+  incorrectas: string[]
+}
+
+export interface Historia {
+  porAnio: Record<string, Pregunta[]>
+  porArtista: Record<string, Pregunta[]>
+}
+
+export type Fuente = 'spotify' | 'youtube'
+export type Tiempo = 15 | 30 | 45 | null // null = sin tiempo
+
+export interface Config {
+  jugadores: string[]
+  porJugador: number
+  paquetes: string[]
+  tiempo: Tiempo
+  fuente: Fuente
+}
+
+export type Categoria = 'anio' | 'artista' | 'genero'
+
+export interface PreguntaTurno {
+  id: string
+  categoria: Categoria
+  prefijo: string
+  texto: string
+  opciones: string[] // ya mezcladas
+  correcta: string
+}
+
+export interface Marcas {
+  cancion: boolean
+  artista: boolean
+  anio: boolean
+}
+
+export interface Turno {
+  jugador: number
+  paqueteId: string
+  cancion: Cancion
+  desdeSeg: number
+  marcas: Marcas
+  pregunta: PreguntaTurno | null
+  arriesgo: boolean
+  acerto: boolean | null
+  puntos: number
+}
+
+export interface Stats {
+  arriesgo: number
+  gano: number
+}
+
+export type Pantalla = 'config' | 'escuchar' | 'marcar' | 'pregunta' | 'resultado' | 'final'

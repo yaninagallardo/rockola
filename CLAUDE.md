@@ -6,7 +6,7 @@ Lo programa Yani, desarrolladora frontend (React, Angular). Hablale en español 
 
 ## Stack y comandos
 
-- React 19 + Vite + TypeScript, PWA con `vite-plugin-pwa`, QR con `qrcode`.
+- React 19 + Vite + TypeScript, QR con `qrcode`. Es solo web: no es una app instalable (`public/sw.js` da de baja el service worker de las versiones anteriores).
 - Sin router: la navegación es por estado (`pantalla` en `App.tsx`), así no hay problemas de rutas en GitHub Pages.
 - `npm run dev` para desarrollar (`npm run dev -- --host` para probar desde el celu en la misma red).
 - `npm run build` tiene que pasar sin errores antes de cada commit (corre `tsc -b`).

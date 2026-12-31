@@ -41,11 +41,14 @@ export function Configurar({ inicial, paquetes, onEmpezar }: Props) {
   const turnos = c.porJugador * c.jugadores.length
   const sugerencia = c.jugadores.length > 8 && c.porJugador > 3
   const puede = c.jugadores.length >= 2 && temas > 0
-  const hayFiltro = c.estilos.length > 0 || c.epocas.length > 0
+  const todoMarcado = c.estilos.length === ESTILOS.length && c.epocas.length === EPOCAS.length
 
   const elegidos = ESTILOS.filter((e) => c.estilos.includes(e.id)).map((e) => e.label).join(', ')
   const anios = EPOCAS.filter((e) => c.epocas.includes(e.id)).map((e) => e.label).join(', ')
-  const resumen = `${elegidos || 'Todos los estilos'} · ${anios ? `Años ${anios}` : 'Todas las épocas'}`
+  // Con todo marcado o nada marcado suenan todas: se resume igual
+  const todosEstilos = c.estilos.length === 0 || c.estilos.length === ESTILOS.length
+  const todasEpocas = c.epocas.length === 0 || c.epocas.length === EPOCAS.length
+  const resumen = `${todosEstilos ? 'Todos los estilos' : elegidos} · ${todasEpocas ? 'Todas las épocas' : `Años ${anios}`}`
   const aviso = temas === 0 ? 'No hay canciones con esa combinación'
     : temas < turnos ? 'Son pocas para la partida: algunas se van a repetir' : ''
 
@@ -111,7 +114,11 @@ export function Configurar({ inicial, paquetes, onEmpezar }: Props) {
             <section className="columna" style={{ gap: 10 }} aria-labelledby="que-suena">
               <div className="cabecera" style={{ minHeight: 44 }}>
                 <h2 className="etiqueta" id="que-suena">Qué suena</h2>
-                {hayFiltro && <button className="filtro" onClick={() => set({ estilos: [], epocas: [] })}>Todo</button>}
+                <button className="filtro" onClick={() => set(todoMarcado
+                  ? { estilos: [], epocas: [] }
+                  : { estilos: ESTILOS.map((e) => e.id), epocas: EPOCAS.map((e) => e.id) })}>
+                  {todoMarcado ? 'Ninguno' : 'Todo'}
+                </button>
               </div>
               <div className="columna" style={{ gap: 6 }} role="group" aria-label="Estilo">
                 <span style={{ fontWeight: 600 }}>Estilo</span>

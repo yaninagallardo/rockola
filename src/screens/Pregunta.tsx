@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import type { Config, Turno } from '../types'
 import { Cabecera } from '../components/Cabecera'
 import { Cruz, Tilde } from '../components/Iconos'
@@ -16,37 +16,16 @@ interface Props {
 export function Pregunta({ config, turno, onSalir, onCancelar, onResultado }: Props) {
   const p = turno.pregunta!
   const [elegida, setElegida] = useState<string | null>(null)
-  const [corroborada, setCorroborada] = useState(false)
-  const [quedan, setQuedan] = useState(config.tiempo ?? 0)
-  const sinTiempo = !corroborada && config.tiempo !== null && quedan <= 0
-  const terminada = corroborada || sinTiempo
+  const [corroborada, setCorroborada] = useState(false) // recién ahí se muestra la correcta
   const base = Object.values(turno.marcas).filter(Boolean).length
-
-  useEffect(() => {
-    if (config.tiempo === null || terminada) return
-    const t = setInterval(() => setQuedan((q) => q - 1), 1000)
-    return () => clearInterval(t)
-  }, [config.tiempo, terminada])
 
   return (
     <main className="pantalla">
       <div className="contenedor">
         <Cabecera
           onSalir={onSalir}
-          derecha={
-            <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-              <span style={{ fontSize: 14, fontWeight: 700 }}>Turno de {config.jugadores[turno.jugador]}</span>
-              {config.tiempo !== null && (
-                <span className="icono titulo num" style={{ width: 52, color: 'var(--celeste)', fontSize: 19 }} aria-live="polite">{Math.max(quedan, 0)}</span>
-              )}
-            </div>
-          }
+          derecha={<span style={{ fontSize: 14, fontWeight: 700 }}>Turno de {config.jugadores[turno.jugador]}</span>}
         />
-        {config.tiempo !== null && (
-          <div className="barra" role="img" aria-label={`Quedan ${Math.max(quedan, 0)} de ${config.tiempo} segundos`}>
-            <div style={{ width: `${(Math.max(quedan, 0) / config.tiempo) * 100}%` }} />
-          </div>
-        )}
         <div className="grilla">
           <div className="columna">
             <span className="aviso">Pregunta de riesgo · {NOMBRE_CATEGORIA[p.categoria]}</span>
@@ -60,28 +39,28 @@ export function Pregunta({ config, turno, onSalir, onCancelar, onResultado }: Pr
           <div className="columna" style={{ gap: 10 }}>
             {p.opciones.map((o, i) => {
               const esCorrecta = o === p.correcta
-              const clase = !terminada ? (o === elegida ? ' elegida' : '')
-                : esCorrecta ? ' bien' : corroborada && o === elegida ? ' mal' : ' apagada'
+              const clase = !corroborada ? (o === elegida ? ' elegida' : '')
+                : esCorrecta ? ' bien' : o === elegida ? ' mal' : ' apagada'
               return (
-                <button key={o} className={'alternativa' + clase} disabled={terminada} aria-pressed={o === elegida} onClick={() => setElegida(o)}>
+                <button key={o} className={'alternativa' + clase} disabled={corroborada} aria-pressed={o === elegida} onClick={() => setElegida(o)}>
                   <span className="letra">{'ABCD'[i]}</span>
                   <span style={{ flex: 1 }}>{o}</span>
-                  {terminada && esCorrecta && <Tilde />}
+                  {corroborada && esCorrecta && <Tilde />}
                   {corroborada && o === elegida && !esCorrecta && <Cruz />}
                 </button>
               )
             })}
-            {!terminada && (
+            {!corroborada && (
               <p className="suave ayuda" aria-live="polite">
                 {elegida === null ? 'Elegí una respuesta. Se puede cambiar hasta corroborar.' : 'Revisá la respuesta y tocá Corroborar.'}
               </p>
             )}
           </div>
         </div>
-        {terminada ? (
+        {corroborada ? (
           <div className="pie">
-            <button className="cta" onClick={() => onResultado(corroborada && elegida === p.correcta)}>
-              {sinTiempo ? 'Se acabó el tiempo · Ver resultado' : 'Ver resultado'}
+            <button className="cta" onClick={() => onResultado(elegida === p.correcta)}>
+              Ver resultado
             </button>
           </div>
         ) : (

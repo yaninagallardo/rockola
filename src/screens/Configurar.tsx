@@ -1,11 +1,11 @@
 import { useState } from 'react'
 import { PAQUETES } from '../data/paquetes'
-import type { Config, Fuente, Paquete, Tiempo } from '../types'
+import type { Config, Fuente, Paquete, Fragmento } from '../types'
 import { Atras, Play } from '../components/Iconos'
 
 const COLORES = ['#ff7a59', '#7cc6ff', '#4fd69c', '#ffd36b', '#c79bff', '#ff9ec7']
-const TIEMPOS: { v: Tiempo; label: string }[] = [
-  { v: 15, label: '15 s' }, { v: 30, label: '30 s' }, { v: 45, label: '45 s' }, { v: null, label: 'Sin tiempo' },
+const FRAGMENTOS: { v: Fragmento; label: string }[] = [
+  { v: 15, label: '15 s' }, { v: 30, label: '30 s' }, { v: 45, label: '45 s' }, { v: null, label: 'Sin límite' },
 ]
 const MAX_JUGADORES = 20
 const MIN_POR_TURNO = 1.5
@@ -140,10 +140,10 @@ export function Configurar({ inicial, paquetes, onEmpezar }: Props) {
             </div>
 
             <div className="columna" style={{ gap: 8 }}>
-              <span style={{ fontWeight: 600 }}>Tiempo para la pregunta de riesgo</span>
+              <span style={{ fontWeight: 600 }}>Duración del fragmento</span>
               <div className="fila-opciones" style={{ gridTemplateColumns: 'repeat(4, minmax(0, 1fr))' }}>
-                {TIEMPOS.map((t) => (
-                  <button key={t.label} className="opcion" aria-pressed={c.tiempo === t.v} onClick={() => set({ tiempo: t.v })}>{t.label}</button>
+                {FRAGMENTOS.map((f) => (
+                  <button key={f.label} className="opcion" aria-pressed={c.fragmento === f.v} onClick={() => set({ fragmento: f.v })}>{f.label}</button>
                 ))}
               </div>
             </div>

@@ -1,3 +1,5 @@
+import { migrarConfig } from './config'
+
 // Lo que se guarda entre partidas en el navegador.
 const K = {
   reproducidas: 'rockola.reproducidas',
@@ -27,6 +29,6 @@ export const guardado = {
   guardarReproducidas: (s: Set<string>) => escribir(K.reproducidas, [...s]),
   preguntasUsadas: () => new Set(leer<string[]>(K.preguntasUsadas, [])),
   guardarPreguntasUsadas: (s: Set<string>) => escribir(K.preguntasUsadas, [...s]),
-  config: <T>(porDefecto: T) => leer<T>(K.config, porDefecto),
+  config: <T extends object>(porDefecto: T) => migrarConfig(leer<object>(K.config, {}), porDefecto),
   guardarConfig: (c: unknown) => escribir(K.config, c),
 }

@@ -104,8 +104,6 @@ button:disabled { cursor: not-allowed; opacity: .5; }
 .si-no.si[aria-pressed='true'] { background: var(--verde); border-color: var(--verde); color: #0b2a1d; }
 .si-no.no[aria-pressed='true'] { background: var(--rojo); border-color: var(--rojo); color: #3a0a12; }
 
-.barra { height: 6px; border-radius: 3px; background: var(--borde); overflow: hidden; }
-.barra > div { height: 100%; background: var(--celeste); transition: width 1s linear; }
 .alternativa { display: flex; align-items: center; gap: 14px; min-height: 60px; padding: 10px 16px 10px 10px; border-radius: 16px; border: 2px solid var(--borde); background: var(--card); font-size: clamp(16px, 1.6vw, 20px); font-weight: 700; text-align: left; }
 .alternativa .letra { width: 40px; height: 40px; flex: none; border-radius: 10px; background: var(--fondo); color: var(--coral); display: flex; align-items: center; justify-content: center; font-family: var(--titulo); font-weight: 800; }
 .alternativa.elegida { border-color: var(--coral); }
@@ -128,5 +126,5 @@ button:disabled { cursor: not-allowed; opacity: .5; }
 
 @keyframes girar { to { transform: rotate(360deg); } }
 .gira { animation: girar 6s linear infinite; }
-@media (prefers-reduced-motion: reduce) { .gira { animation: none; } .barra > div { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .gira { animation: none; } }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }

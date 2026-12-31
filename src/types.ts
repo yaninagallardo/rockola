@@ -31,13 +31,13 @@ export interface Historia {
 }
 
 export type Fuente = 'spotify' | 'youtube'
-export type Tiempo = 15 | 30 | 45 | null // null = sin tiempo
+export type Fragmento = 15 | 30 | 45 | null // segundos; null = sin límite
 
 export interface Config {
   jugadores: string[]
   porJugador: number
   paquetes: string[]
-  tiempo: Tiempo
+  fragmento: Fragmento
   fuente: Fuente
 }
 

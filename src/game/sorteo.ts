@@ -1,4 +1,4 @@
-import type { Cancion, Categoria, Historia, Paquete, Pregunta, PreguntaTurno } from '../types'
+import type { Cancion, Categoria, Fragmento, Historia, Paquete, Pregunta, PreguntaTurno } from '../types'
 
 export const azar = <T,>(lista: readonly T[]) => lista[Math.floor(Math.random() * lista.length)]
 
@@ -41,10 +41,16 @@ export function siguienteCancion(paquetes: Paquete[], reproducidas: Set<string>,
   return { paquete: elegido.p, cancion }
 }
 
-/** Segundo desde el que adelantar: saltea 10 s al principio y deja 30 s al final. */
-export function desdeAlAzar(c: Cancion) {
+/** Segundo desde el que adelantar: saltea 10 s al principio y deja al final 30 s, o el fragmento si es más largo. */
+export function desdeAlAzar(c: Cancion, fragmento: Fragmento) {
   const largo = Math.max(c.duracionSeg, 60)
-  return Math.round(10 + Math.random() * (largo - 40))
+  const margen = Math.max(30, fragmento ?? 30)
+  return Math.round(10 + Math.random() * Math.max(0, largo - 10 - margen))
+}
+
+/** Segundo en el que termina el fragmento, sin pasarse de la canción. null = sin límite. */
+export function hastaSeg(c: Cancion, desdeSeg: number, fragmento: Fragmento) {
+  return fragmento === null ? null : Math.min(desdeSeg + fragmento, c.duracionSeg)
 }
 
 export function formatoTiempo(seg: number) {

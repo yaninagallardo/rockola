@@ -15,7 +15,7 @@ const CONFIG_INICIAL: Config = {
   jugadores: ['Jugador 1', 'Jugador 2'],
   porJugador: 10,
   paquetes: PAQUETES.map((p) => p.id),
-  tiempo: 15,
+  fragmento: 30,
   fuente: 'spotify',
 }
 
@@ -56,7 +56,7 @@ export default function App() {
     if (!s) return
     guardado.guardarReproducidas(reproducidas.current)
     setTurno({
-      jugador, paqueteId: s.paquete.id, cancion: s.cancion, desdeSeg: desdeAlAzar(s.cancion),
+      jugador, paqueteId: s.paquete.id, cancion: s.cancion, desdeSeg: desdeAlAzar(s.cancion, config.fragmento),
       marcas: { cancion: false, artista: false, anio: false }, pregunta: null, preguntaVista: null, arriesgo: false, acerto: null, puntos: 0,
     })
     setPantalla('escuchar')
@@ -75,7 +75,7 @@ export default function App() {
     if (!s) return
     guardado.guardarReproducidas(reproducidas.current)
     setTurno({
-      jugador: 0, paqueteId: s.paquete.id, cancion: s.cancion, desdeSeg: desdeAlAzar(s.cancion),
+      jugador: 0, paqueteId: s.paquete.id, cancion: s.cancion, desdeSeg: desdeAlAzar(s.cancion, c.fragmento),
       marcas: { cancion: false, artista: false, anio: false }, pregunta: null, preguntaVista: null, arriesgo: false, acerto: null, puntos: 0,
     })
     setPantalla('escuchar')

@@ -1,5 +1,5 @@
 {
-  "nombre": "Rock nacional",
+  "nombre": "Rock en español",
   "canciones": [
     {
       "id": "airbag-amor-de-verano",
@@ -11,7 +11,10 @@
       "anio": 2006,
       "genero": "Rock",
       "duracionSeg": 197,
-      "youtubeId": "yj6bnrCoFLQ"
+      "youtubeId": "yj6bnrCoFLQ",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/7rocqOEREl0vp5CRYTeZFv",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Amor+de+verano+Airbag"
     },
     {
       "id": "airbag-por-mil-noches",
@@ -23,7 +26,10 @@
       "anio": 2013,
       "genero": "Rock",
       "duracionSeg": 284,
-      "youtubeId": "kdfkr1WEzIc"
+      "youtubeId": "kdfkr1WEzIc",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/5vHWh24GAsXJ7tnIu8v7UN",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Por+Mil+Noches+Airbag"
     },
     {
       "id": "airbag-solo-aqui",
@@ -35,7 +41,10 @@
       "anio": 2004,
       "genero": "Rock",
       "duracionSeg": 234,
-      "youtubeId": "_Btub_Z5UqA"
+      "youtubeId": "_Btub_Z5UqA",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/0OcYoSGA1CFGZcCuPLyfhj",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Solo+aqu%C3%AD+Airbag"
     },
     {
       "id": "andres-calamaro-cartas-sin-marcar",
@@ -47,7 +56,10 @@
       "anio": 1988,
       "genero": "Rock",
       "duracionSeg": 265,
-      "youtubeId": "rx_jlKkF3w0"
+      "youtubeId": "rx_jlKkF3w0",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/3c0oav6jecH5t4ddyVgIs3",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Cartas+Sin+Marcar+Andr%C3%A9s+Calamaro"
     },
     {
       "id": "andres-calamaro-flaca",
@@ -59,7 +71,10 @@
       "anio": 1997,
       "genero": "Rock",
       "duracionSeg": 278,
-      "youtubeId": "UjqNoxpgfPs"
+      "youtubeId": "UjqNoxpgfPs",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/1p7m9H4H8s0Y7SgRm7j3ED",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Flaca+Andr%C3%A9s+Calamaro"
     },
     {
       "id": "andres-calamaro-la-parte-de-adelante",
@@ -71,7 +86,10 @@
       "anio": 1999,
       "genero": "Rock",
       "duracionSeg": 262,
-      "youtubeId": "f0SG-aGlOxE"
+      "youtubeId": "f0SG-aGlOxE",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/0fHTVPRRKmWaRuIwrsNTMp",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+parte+de+adelante+Andr%C3%A9s+Calamaro"
     },
     {
       "id": "andres-calamaro-loco",
@@ -83,7 +101,10 @@
       "anio": 1997,
       "genero": "Rock",
       "duracionSeg": 217,
-      "youtubeId": "hWRyjW8k0qc"
+      "youtubeId": "hWRyjW8k0qc",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/0jePqZlutXGa8xz6NNyKAy",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Loco+Andr%C3%A9s+Calamaro"
     },
     {
       "id": "andres-calamaro-mi-gin-tonic",
@@ -95,7 +116,10 @@
       "anio": 2007,
       "genero": "Rock",
       "duracionSeg": 173,
-      "youtubeId": "jlGszvq9JDQ"
+      "youtubeId": "jlGszvq9JDQ",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/3ygTSaLvRj9l4xqrXDcbkx",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Mi+gin+tonic+Andr%C3%A9s+Calamaro"
     },
     {
       "id": "andres-calamaro-te-quiero-igual",
@@ -107,7 +131,10 @@
       "anio": 1999,
       "genero": "Rock",
       "duracionSeg": 236,
-      "youtubeId": "y0Igi-OCNUU"
+      "youtubeId": "y0Igi-OCNUU",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/7qIw4D1PcDHigDohKkLB0W",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Te+quiero+igual+Andr%C3%A9s+Calamaro"
     },
     {
       "id": "attaque-77-arrancacorazones",
@@ -119,7 +146,10 @@
       "anio": 2003,
       "genero": "Punk rock",
       "duracionSeg": 259,
-      "youtubeId": "oblZatYQpGc"
+      "youtubeId": "oblZatYQpGc",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/2zogXcCqvKJwh3o67W3GG3",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Arrancacorazones+Attaque+77"
     },
     {
       "id": "attaque-77-chance",
@@ -131,7 +161,10 @@
       "anio": 2007,
       "genero": "Punk rock",
       "duracionSeg": 329,
-      "youtubeId": "MvuzbrIhGWI"
+      "youtubeId": "MvuzbrIhGWI",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/5jU0mt57ZibD3Us55vMs9Y",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Chance+Attaque+77"
     },
     {
       "id": "attaque-77-hacelo-por-mi",
@@ -143,7 +176,10 @@
       "anio": 1990,
       "genero": "Punk rock",
       "duracionSeg": 230,
-      "youtubeId": "GoMg-IUetzk"
+      "youtubeId": "GoMg-IUetzk",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/5zqXco5gN08t20hf5AO62z",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Hacelo+por+M%C3%AD+Attaque+77"
     },
     {
       "id": "babasonicos-carismatico",
@@ -155,7 +191,10 @@
       "anio": 2005,
       "genero": "Rock",
       "duracionSeg": 156,
-      "youtubeId": "4zAevT0nqKc"
+      "youtubeId": "4zAevT0nqKc",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/0JEoezwc786AUMKs2CBQRI",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Carism%C3%A1tico+Babasonicos"
     },
     {
       "id": "babasonicos-como-eran-las-cosas",
@@ -167,7 +206,10 @@
       "anio": 2008,
       "genero": "Rock",
       "duracionSeg": 241,
-      "youtubeId": "7ZbAobHAn1s"
+      "youtubeId": "7ZbAobHAn1s",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/61qPUnazSdkvua4wgA4L8C",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Como+Eran+Las+Cosas+Babasonicos"
     },
     {
       "id": "babasonicos-el-loco",
@@ -179,7 +221,10 @@
       "anio": 2001,
       "genero": "Rock",
       "duracionSeg": 186,
-      "youtubeId": "OsfrBzD0qLo"
+      "youtubeId": "OsfrBzD0qLo",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/2jEjxOyKqMpkcThWl697hf",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=El+Loco+Babasonicos"
     },
     {
       "id": "babasonicos-en-privado",
@@ -191,7 +236,10 @@
       "anio": 2011,
       "genero": "Rock",
       "duracionSeg": 235,
-      "youtubeId": "cZaTUUvg_ds"
+      "youtubeId": "cZaTUUvg_ds",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/0ZyNiSXRbq68lmBjV0vJkR",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=En+Privado+Babasonicos"
     },
     {
       "id": "babasonicos-irresponsables",
@@ -203,7 +251,10 @@
       "anio": 2003,
       "genero": "Rock",
       "duracionSeg": 156,
-      "youtubeId": "gZV2Q9zH2eg"
+      "youtubeId": "gZV2Q9zH2eg",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/0dsViRiDTIuexAL42Nc1Kh",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Irresponsables+Babasonicos"
     },
     {
       "id": "babasonicos-puesto",
@@ -215,7 +266,10 @@
       "anio": 2005,
       "genero": "Rock",
       "duracionSeg": 206,
-      "youtubeId": "5zSBOSRFCGc"
+      "youtubeId": "5zSBOSRFCGc",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/5zpZUFF7YyPG90nkR88RYd",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Puesto+Babasonicos"
     },
     {
       "id": "babasonicos-putita",
@@ -227,7 +281,10 @@
       "anio": 2003,
       "genero": "Rock",
       "duracionSeg": 226,
-      "youtubeId": "7siu5MQ_8s0"
+      "youtubeId": "7siu5MQ_8s0",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/0SaKhiBPgdRaQKA7Bxu3ek",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Putita+Babasonicos"
     },
     {
       "id": "babasonicos-risa",
@@ -239,7 +296,10 @@
       "anio": 2003,
       "genero": "Rock",
       "duracionSeg": 187,
-      "youtubeId": "YmKVjlfxvyU"
+      "youtubeId": "YmKVjlfxvyU",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/3L55aSsDkT5ojgy3WXjh7s",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Risa+Babasonicos"
     },
     {
       "id": "bersuit-vergarabat-desconexion-sideral",
@@ -251,7 +311,10 @@
       "anio": 2000,
       "genero": "Rock",
       "duracionSeg": 291,
-      "youtubeId": "qMUWBIONJKk"
+      "youtubeId": "qMUWBIONJKk",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/2vAwpcT3V607tEib9booQZ",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Desconexi%C3%B3n+Sideral+Bersuit+Vergarabat"
     },
     {
       "id": "bersuit-vergarabat-el-viento-trae-una-copla",
@@ -263,7 +326,10 @@
       "anio": 2004,
       "genero": "Rock",
       "duracionSeg": 255,
-      "youtubeId": "i_y-h3hBC5o"
+      "youtubeId": "i_y-h3hBC5o",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/47FUHIQxAfah44tYUGBsrC",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=El+Viento+Trae+Una+Copla+Bersuit+Vergarabat"
     },
     {
       "id": "bersuit-vergarabat-esperando-el-impacto",
@@ -275,7 +341,10 @@
       "anio": 2005,
       "genero": "Rock",
       "duracionSeg": 217,
-      "youtubeId": "_ncM5Sm2eVs"
+      "youtubeId": "_ncM5Sm2eVs",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/5gvLj641O9EknHeN2uQlDy",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Esperando+El+Impacto+Bersuit+Vergarabat"
     },
     {
       "id": "bersuit-vergarabat-perro-amor-explota",
@@ -287,7 +356,10 @@
       "anio": 1998,
       "genero": "Rock",
       "duracionSeg": 269,
-      "youtubeId": "sgLOIBiAbvs"
+      "youtubeId": "sgLOIBiAbvs",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/7a0yeeNookEFR7YjYAhyrf",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Perro+Amor+Explota+Bersuit+Vergarabat"
     },
     {
       "id": "bersuit-vergarabat-sr-cobranza",
@@ -299,7 +371,10 @@
       "anio": 1998,
       "genero": "Rock",
       "duracionSeg": 260,
-      "youtubeId": "iC2hFdvSNHk"
+      "youtubeId": "iC2hFdvSNHk",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/0zXMZx9kvFO6x58JiIh4BJ",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Sr.+Cobranza+Bersuit+Vergarabat"
     },
     {
       "id": "bersuit-vergarabat-toco-y-me-voy",
@@ -311,7 +386,10 @@
       "anio": 2000,
       "genero": "Rock",
       "duracionSeg": 250,
-      "youtubeId": "NDVrzDqwfTE"
+      "youtubeId": "NDVrzDqwfTE",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/0NELwHhQu4EVcmGmu8D7vV",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Toco+Y+Me+Voy+Bersuit+Vergarabat"
     },
     {
       "id": "bersuit-vergarabat-un-pacto",
@@ -323,7 +401,10 @@
       "anio": 1998,
       "genero": "Rock",
       "duracionSeg": 295,
-      "youtubeId": "Tm40gxuNKXg"
+      "youtubeId": "Tm40gxuNKXg",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/1lcwoylQLJUtl2pNNdZQ7p",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Un+Pacto+Bersuit+Vergarabat"
     },
     {
       "id": "callejeros-9-de-julio",
@@ -335,7 +416,10 @@
       "anio": 2006,
       "genero": "Rock",
       "duracionSeg": 227,
-      "youtubeId": "P0kwvtEP59M"
+      "youtubeId": "P0kwvtEP59M",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/04bg4edMdpKhsgkSzYqj55",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=9+de+Julio+Callejeros"
     },
     {
       "id": "callejeros-creo",
@@ -347,7 +431,10 @@
       "anio": 2006,
       "genero": "Rock",
       "duracionSeg": 290,
-      "youtubeId": "ezlpwCLgiE8"
+      "youtubeId": "ezlpwCLgiE8",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/5Bi9Cq5oVFy1OtUgecbegZ",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Creo+Callejeros"
     },
     {
       "id": "callejeros-una-nueva-noche-fria",
@@ -359,7 +446,10 @@
       "anio": 2004,
       "genero": "Rock",
       "duracionSeg": 278,
-      "youtubeId": "ETlwaavtXyk"
+      "youtubeId": "ETlwaavtXyk",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/39KmBOGkD1ztCbVeo2uspA",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Una+Nueva+Noche+Fr%C3%ADa+Callejeros"
     },
     {
       "id": "catupecu-machu-a-veces-vuelvo",
@@ -371,7 +461,10 @@
       "anio": 2004,
       "genero": "Rock",
       "duracionSeg": 266,
-      "youtubeId": "RoyuWqwqEOg"
+      "youtubeId": "RoyuWqwqEOg",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/2E2dLZK0gSTl6vjr53BfKM",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=A+Veces+Vuelvo+Catupecu+Machu"
     },
     {
       "id": "catupecu-machu-magia-veneno",
@@ -383,7 +476,10 @@
       "anio": 2004,
       "genero": "Rock",
       "duracionSeg": 239,
-      "youtubeId": "aS5N7icUHPM"
+      "youtubeId": "aS5N7icUHPM",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/6zielPkg61vCK5DfqqvjE9",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Magia+Veneno+Catupecu+Machu"
     },
     {
       "id": "charly-garcia-demoliendo-hoteles",
@@ -395,7 +491,10 @@
       "anio": 1984,
       "genero": "Rock",
       "duracionSeg": 136,
-      "youtubeId": "DeMCz0O7-FM"
+      "youtubeId": "DeMCz0O7-FM",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/29iIRrSuANyjnwag69PHOJ",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Demoliendo+Hoteles+Charly+Garc%C3%ADa"
     },
     {
       "id": "charly-garcia-inconsciente-colectivo",
@@ -407,7 +506,10 @@
       "anio": 1982,
       "genero": "Rock",
       "duracionSeg": 234,
-      "youtubeId": "SNZ6Qd58ixI"
+      "youtubeId": "SNZ6Qd58ixI",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/1JTKEiTpAtlK01CEwRRals",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Inconsciente+Colectivo+Charly+Garc%C3%ADa"
     },
     {
       "id": "charly-garcia-no-voy-en-tren",
@@ -419,7 +521,10 @@
       "anio": 1987,
       "genero": "Rock",
       "duracionSeg": 182,
-      "youtubeId": "P3L10KNMptw"
+      "youtubeId": "P3L10KNMptw",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/0rliTXrA8nLBuJcxDuueWU",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=No+Voy+en+Tren+Charly+Garc%C3%ADa"
     },
     {
       "id": "charly-garcia-nos-siguen-pegando-abajo",
@@ -431,7 +536,10 @@
       "anio": 1983,
       "genero": "Rock",
       "duracionSeg": 207,
-      "youtubeId": "jzO8x1pnbCk"
+      "youtubeId": "jzO8x1pnbCk",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/4VikOud5ZmdmHH6h7uQeDB",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Nos+Siguen+Pegando+Abajo+Charly+Garc%C3%ADa"
     },
     {
       "id": "charly-garcia-rezo-por-vos",
@@ -443,7 +551,10 @@
       "anio": 1987,
       "genero": "Rock",
       "duracionSeg": 269,
-      "youtubeId": "iTA75Z6E4eA"
+      "youtubeId": "iTA75Z6E4eA",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/6dOzqs6o4DNzXs4jF2v1Yq",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Rezo+por+Vos+Charly+Garc%C3%ADa"
     },
     {
       "id": "charly-garcia-yendo-de-la-cama-al-living",
@@ -455,7 +566,10 @@
       "anio": 1982,
       "genero": "Rock",
       "duracionSeg": 285,
-      "youtubeId": "ldgUatPszek"
+      "youtubeId": "ldgUatPszek",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/13tz2i3p3x2dMK9906nVFk",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Yendo+De+La+Cama+Al+Living+Charly+Garc%C3%ADa"
     },
     {
       "id": "ciro-y-los-persas-antes-y-despues",
@@ -467,7 +581,10 @@
       "anio": 2009,
       "genero": "Rock",
       "duracionSeg": 303,
-      "youtubeId": "L7kYDDKEJKc"
+      "youtubeId": "L7kYDDKEJKc",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/2skJs6Q3KjYDhJms5AAbPT",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Antes+y+Despu%C3%A9s+Ciro+y+los+Persas"
     },
     {
       "id": "ciro-y-los-persas-astros",
@@ -479,7 +596,10 @@
       "anio": 2012,
       "genero": "Rock",
       "duracionSeg": 253,
-      "youtubeId": "w6rdJOGMX50"
+      "youtubeId": "w6rdJOGMX50",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/60C5JJpuLf91wE2Ws71M4D",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Astros+Ciro+y+los+Persas"
     },
     {
       "id": "ciro-y-los-persas-me-gusta",
@@ -491,7 +611,10 @@
       "anio": 2012,
       "genero": "Rock",
       "duracionSeg": 290,
-      "youtubeId": "f2YwQ9AGFd8"
+      "youtubeId": "f2YwQ9AGFd8",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/5BzdT1RouELZ6xEtmx6IkF",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Me+Gusta+Ciro+y+los+Persas"
     },
     {
       "id": "ciro-y-los-persas-mirenla",
@@ -503,7 +626,10 @@
       "anio": 2012,
       "genero": "Rock",
       "duracionSeg": 256,
-      "youtubeId": "ejCjXjaDPb0"
+      "youtubeId": "ejCjXjaDPb0",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/28mSlKTCK8VplLKIW2HHLB",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=M%C3%ADrenla+Ciro+y+los+Persas"
     },
     {
       "id": "coti-nada-fue-un-error",
@@ -515,7 +641,10 @@
       "anio": 2003,
       "genero": "Pop rock",
       "duracionSeg": 208,
-      "youtubeId": "Hev8HBCiQnY"
+      "youtubeId": "Hev8HBCiQnY",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/1Ev18ptTlc3CBQMmKsIfjY",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Nada+Fue+Un+Error+Coti"
     },
     {
       "id": "divididos-que-ves",
@@ -527,7 +656,10 @@
       "anio": 1993,
       "genero": "Rock",
       "duracionSeg": 314,
-      "youtubeId": "CJkgBc2S5oY"
+      "youtubeId": "CJkgBc2S5oY",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/0aad6vDkOmu9d1aFNvOwYC",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=%C2%BFQu%C3%A9+Ves%3F+Divididos"
     },
     {
       "id": "dread-mar-i-hoja-en-blanco",
@@ -539,7 +671,10 @@
       "anio": 2016,
       "genero": "Reggae",
       "duracionSeg": 282,
-      "youtubeId": "7Yij0fzyY4A"
+      "youtubeId": "7Yij0fzyY4A",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/2FTUzxmv1019uIxTQ1n3nR",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Hoja+en+Blanco+Dread+Mar+I"
     },
     {
       "id": "estelares-es-el-amor",
@@ -551,7 +686,10 @@
       "anio": 2016,
       "genero": "Rock",
       "duracionSeg": 242,
-      "youtubeId": "9ObRKPwBf7s"
+      "youtubeId": "9ObRKPwBf7s",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/08MlcdHmD6lU6JcoSpob77",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Es+el+Amor+Estelares"
     },
     {
       "id": "estelares-un-dia-perfecto",
@@ -563,7 +701,10 @@
       "anio": 2006,
       "genero": "Rock",
       "duracionSeg": 243,
-      "youtubeId": "FYryPZPh5UI"
+      "youtubeId": "FYryPZPh5UI",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/5w3GTe4W2fHBC3tLnqCr1B",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Un+Dia+Perfecto+Estelares"
     },
     {
       "id": "estelares-ella-dijo",
@@ -575,7 +716,10 @@
       "anio": 2006,
       "genero": "Rock",
       "duracionSeg": 285,
-      "youtubeId": "7K8q9Xh_aJw"
+      "youtubeId": "7K8q9Xh_aJw",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/6cFf4Jfy7ThUwGzbqFcZsx",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Ella+Dijo+Estelares"
     },
     {
       "id": "fabiana-cantilo-mi-enfermedad",
@@ -587,7 +731,10 @@
       "anio": 1991,
       "genero": "Pop rock",
       "duracionSeg": 202,
-      "youtubeId": "1YfCh5NLE30"
+      "youtubeId": "1YfCh5NLE30",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/46bGEqzd7anKKovVOZ9bTF",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Mi+enfermedad+Fabiana+Cantilo"
     },
     {
       "id": "fito-paez-11-y-6",
@@ -599,7 +746,10 @@
       "anio": 1985,
       "genero": "Rock",
       "duracionSeg": 178,
-      "youtubeId": "JXzSU38zpho"
+      "youtubeId": "JXzSU38zpho",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/2PkTjm1QAJCZbJ9MqC4RqA",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=11+Y+6+Fito+Paez"
     },
     {
       "id": "fito-paez-el-amor-despues-del-amor",
@@ -611,7 +761,10 @@
       "anio": 1992,
       "genero": "Rock",
       "duracionSeg": 312,
-      "youtubeId": "knvgOdKPaMQ"
+      "youtubeId": "knvgOdKPaMQ",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/1PQzZbitOJ6XPFg7FFzsKQ",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=El+amor+despu%C3%A9s+del+amor+Fito+Paez"
     },
     {
       "id": "fito-paez-mariposa-tecknicolor",
@@ -623,7 +776,10 @@
       "anio": 1994,
       "genero": "Rock",
       "duracionSeg": 222,
-      "youtubeId": "CRBincBc_8k"
+      "youtubeId": "CRBincBc_8k",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/2RognU2ViRdA6HxnpAITJl",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Mariposa+tecknicolor+Fito+Paez"
     },
     {
       "id": "guasones-reyes-de-la-noche",
@@ -635,7 +791,10 @@
       "anio": 2005,
       "genero": "Rock",
       "duracionSeg": 250,
-      "youtubeId": "AErFRyzHB2k"
+      "youtubeId": "AErFRyzHB2k",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/3nnDwYz3dEd4p2ESdpS1G0",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Reyes+de+la+Noche+Guasones"
     },
     {
       "id": "gustavo-cerati-adios",
@@ -647,7 +806,10 @@
       "anio": 2006,
       "genero": "Rock",
       "duracionSeg": 234,
-      "youtubeId": "GUf81ofAZV0"
+      "youtubeId": "GUf81ofAZV0",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/1rh4kDY9T4fHVDum8Foi5k",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Adi%C3%B3s+Gustavo+Cerati"
     },
     {
       "id": "gustavo-cerati-cactus",
@@ -659,7 +821,10 @@
       "anio": 2009,
       "genero": "Rock",
       "duracionSeg": 235,
-      "youtubeId": "QrU8QbORHQY"
+      "youtubeId": "QrU8QbORHQY",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/1NeZxBuSEhikl0ZrOSgpuW",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Cactus+Gustavo+Cerati"
     },
     {
       "id": "gustavo-cerati-crimen",
@@ -671,7 +836,10 @@
       "anio": 2006,
       "genero": "Rock",
       "duracionSeg": 232,
-      "youtubeId": "PAmWdwJVQQY"
+      "youtubeId": "PAmWdwJVQQY",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/3oqWr0jDWNXxWufNogGREp",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Crimen+Gustavo+Cerati"
     },
     {
       "id": "gustavo-cerati-deja-vu",
@@ -683,7 +851,94 @@
       "anio": 2009,
       "genero": "Rock",
       "duracionSeg": 205,
-      "youtubeId": "wZHKL6VUQQA"
+      "youtubeId": "wZHKL6VUQQA",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/6WgUNHiMwJazeG4kWPAH1m",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Deja+Vu+Gustavo+Cerati"
+    },
+    {
+      "id": "heroes-del-silencio-entre-dos-tierras",
+      "spotifyUri": "spotify:track:4rJdaSwOCHLBhxdMsymeMw",
+      "titulo": "Entre dos tierras",
+      "artista": "Heroes Del Silencio",
+      "artistaId": "heroes-del-silencio",
+      "anio": 1990,
+      "genero": "Rock",
+      "estilo": "rock",
+      "duracionSeg": 368,
+      "youtubeId": "C0U1d2ecob4",
+      "spotifyUrl": "https://open.spotify.com/track/4rJdaSwOCHLBhxdMsymeMw",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Entre+dos+tierras+Heroes+Del+Silencio"
+    },
+    {
+      "id": "heroes-del-silencio-flor-de-loto",
+      "spotifyUri": "spotify:track:7A0ssOm7kMkPlLPHWpaPUQ",
+      "titulo": "Flor de loto",
+      "artista": "Heroes Del Silencio",
+      "artistaId": "heroes-del-silencio",
+      "anio": 2006,
+      "genero": "Rock",
+      "estilo": "rock",
+      "duracionSeg": 380,
+      "youtubeId": "HaeauouNX1k",
+      "spotifyUrl": "https://open.spotify.com/track/7A0ssOm7kMkPlLPHWpaPUQ",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Flor+de+loto+Heroes+Del+Silencio"
+    },
+    {
+      "id": "heroes-del-silencio-hechizo",
+      "spotifyUri": "spotify:track:4IIXnqZUndaRlMwomxZwIr",
+      "titulo": "Hechizo",
+      "artista": "Heroes Del Silencio",
+      "artistaId": "heroes-del-silencio",
+      "anio": 1990,
+      "genero": "Rock",
+      "estilo": "rock",
+      "duracionSeg": 277,
+      "youtubeId": "WuvWibpDrIg",
+      "spotifyUrl": "https://open.spotify.com/track/4IIXnqZUndaRlMwomxZwIr",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Hechizo+Heroes+Del+Silencio"
+    },
+    {
+      "id": "heroes-del-silencio-la-chispa-adecuada-bendecida-3",
+      "spotifyUri": "spotify:track:0JiwybZpLST3DzJawCbRtC",
+      "titulo": "La chispa adecuada (Bendecida 3)",
+      "artista": "Heroes Del Silencio",
+      "artistaId": "heroes-del-silencio",
+      "anio": 1995,
+      "genero": "Rock",
+      "estilo": "rock",
+      "duracionSeg": 327,
+      "youtubeId": "x1VRF0zi0dc",
+      "spotifyUrl": "https://open.spotify.com/track/0JiwybZpLST3DzJawCbRtC",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+chispa+adecuada+%28Bendecida+3%29+Heroes+Del+Silencio"
+    },
+    {
+      "id": "heroes-del-silencio-la-sirena-varada",
+      "spotifyUri": "spotify:track:185xDOLU8KPZKqhUICnjRz",
+      "titulo": "La sirena varada",
+      "artista": "Heroes Del Silencio",
+      "artistaId": "heroes-del-silencio",
+      "anio": 1993,
+      "genero": "Rock",
+      "estilo": "rock",
+      "duracionSeg": 257,
+      "youtubeId": "xJSt3uBtl_M",
+      "spotifyUrl": "https://open.spotify.com/track/185xDOLU8KPZKqhUICnjRz",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+sirena+varada+Heroes+Del+Silencio"
+    },
+    {
+      "id": "heroes-del-silencio-maldito-duende",
+      "spotifyUri": "spotify:track:7vcDJCAO356RYkCfiUozmE",
+      "titulo": "Maldito duende",
+      "artista": "Heroes Del Silencio",
+      "artistaId": "heroes-del-silencio",
+      "anio": 1990,
+      "genero": "Rock",
+      "estilo": "rock",
+      "duracionSeg": 253,
+      "youtubeId": "AXvW4nIke2I",
+      "spotifyUrl": "https://open.spotify.com/track/7vcDJCAO356RYkCfiUozmE",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Maldito+duende+Heroes+Del+Silencio"
     },
     {
       "id": "indio-solari-el-tesoro-de-los-inocentes",
@@ -695,7 +950,10 @@
       "anio": 2004,
       "genero": "Rock",
       "duracionSeg": 259,
-      "youtubeId": "R5BLseQkma0"
+      "youtubeId": "R5BLseQkma0",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/6RZZtPtwZdiYmqRGZhRlW8",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=El+Tesoro+de+los+Inocentes+Indio+Solari"
     },
     {
       "id": "indio-solari-flight-956",
@@ -707,7 +965,10 @@
       "anio": 2007,
       "genero": "Rock",
       "duracionSeg": 307,
-      "youtubeId": "0W2NVt5ZR-I"
+      "youtubeId": "0W2NVt5ZR-I",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/1hABbMLDKI5MPaGTjM589D",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Flight+956+Indio+Solari"
     },
     {
       "id": "indio-solari-habia-una-vez",
@@ -719,7 +980,10 @@
       "anio": 2013,
       "genero": "Rock",
       "duracionSeg": 268,
-      "youtubeId": "zgdl59zOANQ"
+      "youtubeId": "zgdl59zOANQ",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/3ayHT7okY784fCWMYDbspt",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Hab%C3%ADa+una+Vez...+Indio+Solari"
     },
     {
       "id": "intoxicados-esta-saliendo-el-sol",
@@ -731,7 +995,10 @@
       "anio": 2003,
       "genero": "Rock",
       "duracionSeg": 249,
-      "youtubeId": "_aAd2EIT9d0"
+      "youtubeId": "_aAd2EIT9d0",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/2pmHBQiIjVfTyn3p1rRbSB",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Esta+Saliendo+El+Sol+Intoxicados"
     },
     {
       "id": "intoxicados-nunca-quise",
@@ -743,7 +1010,10 @@
       "anio": 2005,
       "genero": "Rock",
       "duracionSeg": 260,
-      "youtubeId": "ybhNZqEnkYQ"
+      "youtubeId": "ybhNZqEnkYQ",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/0ZAJ660VP57lLK4U7NlGOy",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Nunca+quise+Intoxicados"
     },
     {
       "id": "intoxicados-fuego",
@@ -755,7 +1025,10 @@
       "anio": 2005,
       "genero": "Rock",
       "duracionSeg": 262,
-      "youtubeId": "q6Rf-KrIuvI"
+      "youtubeId": "q6Rf-KrIuvI",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/6q41qt2R9K8BXEzmzImEGO",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Fuego+Intoxicados"
     },
     {
       "id": "jovenes-pordioseros-descontrolado",
@@ -767,7 +1040,10 @@
       "anio": 2004,
       "genero": "Rock",
       "duracionSeg": 175,
-      "youtubeId": "r-WHwjECMhA"
+      "youtubeId": "r-WHwjECMhA",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/3KDClBkoakbdF0pSdF2PP7",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Descontrolado+J%C3%B3venes+Pordioseros"
     },
     {
       "id": "la-beriso-como-olvidarme",
@@ -779,7 +1055,10 @@
       "anio": 2014,
       "genero": "Rock",
       "duracionSeg": 289,
-      "youtubeId": "uo8qDCDZhK0"
+      "youtubeId": "uo8qDCDZhK0",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/4BoHTlFIrDSrPNp768Tyek",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Como+Olvidarme+La+Beriso"
     },
     {
       "id": "la-beriso-madrugada",
@@ -791,7 +1070,10 @@
       "anio": 2014,
       "genero": "Rock",
       "duracionSeg": 282,
-      "youtubeId": "qkkG6g6vT34"
+      "youtubeId": "qkkG6g6vT34",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/4SGCn3ZVXa7bepHuAdQvC9",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Madrugada+La+Beriso"
     },
     {
       "id": "la-franela-hacer-un-puente",
@@ -803,7 +1085,10 @@
       "anio": 2011,
       "genero": "Rock",
       "duracionSeg": 283,
-      "youtubeId": "I8cnKNB2WIk"
+      "youtubeId": "I8cnKNB2WIk",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/18Q3WTfyWX1tdS1cp42NhA",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Hacer+un+puente+La+Franela"
     },
     {
       "id": "la-franela-fue-tan-bueno",
@@ -815,7 +1100,10 @@
       "anio": 2014,
       "genero": "Rock",
       "duracionSeg": 295,
-      "youtubeId": "qlZGT0se3Zk"
+      "youtubeId": "qlZGT0se3Zk",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/0i2elQQdEZwsDX5icf0Co8",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Fue+Tan+Bueno+La+Franela"
     },
     {
       "id": "la-mosca-para-no-verte-mas",
@@ -827,7 +1115,10 @@
       "anio": 2000,
       "genero": "Pop rock",
       "duracionSeg": 192,
-      "youtubeId": "k0B7ED40AFU"
+      "youtubeId": "k0B7ED40AFU",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/19CmuECYssqkPWANF4nLWM",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Para+No+Verte+M%C3%A1s+La+Mosca"
     },
     {
       "id": "la-mosca-te-quiero-comer-la-boca",
@@ -839,7 +1130,10 @@
       "anio": 2001,
       "genero": "Pop rock",
       "duracionSeg": 205,
-      "youtubeId": "gUO-8ZlRYyU"
+      "youtubeId": "gUO-8ZlRYyU",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/6Y5k0NupErwLzOQXDxfVFa",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Te+Quiero+Comer+La+Boca+La+Mosca"
     },
     {
       "id": "la-mosca-todos-tenemos-un-amor",
@@ -851,7 +1145,10 @@
       "anio": 2001,
       "genero": "Pop rock",
       "duracionSeg": 228,
-      "youtubeId": "Us88gRx1r3A"
+      "youtubeId": "Us88gRx1r3A",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/6SgkilvKX94WfXRbhr3RCu",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Todos+Tenemos+Un+Amor+La+Mosca"
     },
     {
       "id": "la-renga-balada-del-diablo-y-la-muerte",
@@ -863,7 +1160,10 @@
       "anio": 1996,
       "genero": "Rock",
       "duracionSeg": 336,
-      "youtubeId": "VC5NaNsR7-8"
+      "youtubeId": "VC5NaNsR7-8",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/4ObkiTmpsSU31gqGhTb8SH",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Balada+Del+Diablo+y+La+Muerte+La+Renga"
     },
     {
       "id": "las-pastillas-del-abuelo-rompecabezas-de-amor",
@@ -875,7 +1175,10 @@
       "anio": 2015,
       "genero": "Rock",
       "duracionSeg": 312,
-      "youtubeId": "M05xCP34uUw"
+      "youtubeId": "M05xCP34uUw",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/2w1rgt3mIKrEGsEMalyIqy",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Rompecabezas+de+Amor+Las+Pastillas+del+Abuelo"
     },
     {
       "id": "las-pastillas-del-abuelo-que-es-dios",
@@ -887,7 +1190,10 @@
       "anio": 2008,
       "genero": "Rock",
       "duracionSeg": 350,
-      "youtubeId": "SMXU0yoggrk"
+      "youtubeId": "SMXU0yoggrk",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/2DrZfGVtpki6TN2e5qdH3o",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=%C2%BFQu%C3%A9+es+Dios%3F+Las+Pastillas+del+Abuelo"
     },
     {
       "id": "las-pelotas-personalmente",
@@ -899,7 +1205,10 @@
       "anio": 2010,
       "genero": "Rock",
       "duracionSeg": 250,
-      "youtubeId": "843sGpiT5iw"
+      "youtubeId": "843sGpiT5iw",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/7q7XFO9av9VpNJSXKJwJxD",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Personalmente+Las+Pelotas"
     },
     {
       "id": "las-pelotas-sera",
@@ -911,7 +1220,10 @@
       "anio": 2003,
       "genero": "Rock",
       "duracionSeg": 182,
-      "youtubeId": "GPeiU6RqIjA"
+      "youtubeId": "GPeiU6RqIjA",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/60IzIxSuVAtU71yCmHjxHH",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Ser%C3%A1+Las+Pelotas"
     },
     {
       "id": "los-abuelos-de-la-nada-lunes-por-la-madrugada",
@@ -923,7 +1235,10 @@
       "anio": 1984,
       "genero": "Rock",
       "duracionSeg": 194,
-      "youtubeId": "C8PGUudTYRs"
+      "youtubeId": "C8PGUudTYRs",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/6VPIaZNNJFOY9U17geQz1o",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Lunes+Por+La+Madrugada+Los+Abuelos+De+La+Nada"
     },
     {
       "id": "los-abuelos-de-la-nada-mil-horas",
@@ -935,7 +1250,10 @@
       "anio": 1983,
       "genero": "Rock",
       "duracionSeg": 165,
-      "youtubeId": "6viFf207jPo"
+      "youtubeId": "6viFf207jPo",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/4AvQGX7JNmA0VkwT1JmL8D",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Mil+Horas+Los+Abuelos+De+La+Nada"
     },
     {
       "id": "los-autenticos-decadentes-loco-tu-forma-de-ser",
@@ -947,7 +1265,10 @@
       "anio": 1989,
       "genero": "Ska",
       "duracionSeg": 313,
-      "youtubeId": "fgXDHQm5eq4"
+      "youtubeId": "fgXDHQm5eq4",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/3ydweVPwq9PCEVJ8WwqT6u",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Loco+%28Tu+Forma+De+Ser%29+Los+Aut%C3%A9nticos+Decadentes"
     },
     {
       "id": "los-autenticos-decadentes-un-osito-de-peluche-de-taiwan",
@@ -959,7 +1280,10 @@
       "anio": 2003,
       "genero": "Ska",
       "duracionSeg": 247,
-      "youtubeId": "w_QE2EjF-P8"
+      "youtubeId": "w_QE2EjF-P8",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/6iCnJkKswtMYoSmT58HmEn",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Un+Osito+de+Peluche+de+Taiw%C3%A1n+Los+Aut%C3%A9nticos+Decadentes"
     },
     {
       "id": "los-autenticos-decadentes-no-me-importa-el-dinero",
@@ -971,7 +1295,10 @@
       "anio": 2012,
       "genero": "Ska",
       "duracionSeg": 235,
-      "youtubeId": "LXFL5mdfP40"
+      "youtubeId": "LXFL5mdfP40",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/4wXjnoLIMTninCnKRgGsQc",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=No+Me+Importa+el+Dinero+Los+Aut%C3%A9nticos+Decadentes"
     },
     {
       "id": "los-enanitos-verdes-la-muralla-verde",
@@ -983,7 +1310,10 @@
       "anio": 1986,
       "genero": "Pop rock",
       "duracionSeg": 161,
-      "youtubeId": "tYGZ1YCD2YU"
+      "youtubeId": "tYGZ1YCD2YU",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/6OKhBvddAlWxxFnjbpilhu",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+Muralla+Verde+Los+Enanitos+Verdes"
     },
     {
       "id": "los-enanitos-verdes-lamento-boliviano",
@@ -995,7 +1325,10 @@
       "anio": 1994,
       "genero": "Pop rock",
       "duracionSeg": 222,
-      "youtubeId": "hReAuaAuJOE"
+      "youtubeId": "hReAuaAuJOE",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/6Pur3hWy6Nzc27ilmsp5HA",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Lamento+Boliviano+Los+Enanitos+Verdes"
     },
     {
       "id": "los-enanitos-verdes-por-el-resto",
@@ -1007,7 +1340,10 @@
       "anio": 1987,
       "genero": "Pop rock",
       "duracionSeg": 266,
-      "youtubeId": "7Y-xGsEPnsU"
+      "youtubeId": "7Y-xGsEPnsU",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/2tgUxOJHTjFxKHmfhyZGuS",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Por+el+Resto+Los+Enanitos+Verdes"
     },
     {
       "id": "los-fabulosos-cadillacs-demasiada-presion",
@@ -1019,7 +1355,10 @@
       "anio": 1990,
       "genero": "Ska",
       "duracionSeg": 252,
-      "youtubeId": "54jHqhulFj8"
+      "youtubeId": "54jHqhulFj8",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/1CwyfupBufLXfYdPr8LhDF",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Demasiada+Presi%C3%B3n+Los+Fabulosos+Cadillacs"
     },
     {
       "id": "los-fabulosos-cadillacs-mal-bicho",
@@ -1031,7 +1370,10 @@
       "anio": 1995,
       "genero": "Ska",
       "duracionSeg": 244,
-      "youtubeId": "9xua8KKPZME"
+      "youtubeId": "9xua8KKPZME",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/5nofWp3plvxYX1xgHpe4fi",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Mal+Bicho+Los+Fabulosos+Cadillacs"
     },
     {
       "id": "los-fabulosos-cadillacs-siguiendo-la-luna",
@@ -1043,7 +1385,10 @@
       "anio": 1992,
       "genero": "Ska",
       "duracionSeg": 292,
-      "youtubeId": "VsG782R3L6U"
+      "youtubeId": "VsG782R3L6U",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/1orgfjGJoycODSItcGVatE",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Siguiendo+la+Luna+Los+Fabulosos+Cadillacs"
     },
     {
       "id": "los-fabulosos-cadillacs-vasos-vacios",
@@ -1055,7 +1400,10 @@
       "anio": 1988,
       "genero": "Ska",
       "duracionSeg": 280,
-      "youtubeId": "8Zdhan166z0"
+      "youtubeId": "8Zdhan166z0",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/198qSChSMQFuSimdeeY9gK",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Vasos+Vac%C3%ADos+Los+Fabulosos+Cadillacs"
     },
     {
       "id": "los-pericos-pupilas-lejanas",
@@ -1067,7 +1415,10 @@
       "anio": 1998,
       "genero": "Reggae",
       "duracionSeg": 235,
-      "youtubeId": "zPxlLzbFpMg"
+      "youtubeId": "zPxlLzbFpMg",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/4k3K6Ke6KfAWb7zyQWrTEA",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Pupilas+Lejanas+Los+Pericos"
     },
     {
       "id": "los-piojos-bicho-de-ciudad",
@@ -1079,7 +1430,10 @@
       "anio": 2007,
       "genero": "Rock",
       "duracionSeg": 321,
-      "youtubeId": "BpG_jF12CQQ"
+      "youtubeId": "BpG_jF12CQQ",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/0pSDFUNlOZlkaQry1fFI5Q",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Bicho+de+Ciudad+Los+Piojos"
     },
     {
       "id": "los-piojos-como-ali",
@@ -1091,7 +1445,10 @@
       "anio": 2003,
       "genero": "Rock",
       "duracionSeg": 212,
-      "youtubeId": "gRhFTU45F5U"
+      "youtubeId": "gRhFTU45F5U",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/0cM9sRFZWDVUJRiPS7UXnX",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Como+Al%C3%AD+Los+Piojos"
     },
     {
       "id": "los-piojos-el-farolito",
@@ -1103,7 +1460,10 @@
       "anio": 1996,
       "genero": "Rock",
       "duracionSeg": 254,
-      "youtubeId": "Jf_Ach2THWs"
+      "youtubeId": "Jf_Ach2THWs",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/5QpdTr2fHXLF0Oj8TcGHmV",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=El+Farolito+Los+Piojos"
     },
     {
       "id": "los-piojos-tan-solo",
@@ -1115,7 +1475,10 @@
       "anio": 1992,
       "genero": "Rock",
       "duracionSeg": 240,
-      "youtubeId": "uv1urNGwtOc"
+      "youtubeId": "uv1urNGwtOc",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/6Soxxi73U6SO4rOGJwYYxI",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Tan+Solo+Los+Piojos"
     },
     {
       "id": "los-rodriguez-dulce-condena",
@@ -1127,7 +1490,10 @@
       "anio": 1993,
       "genero": "Rock",
       "duracionSeg": 282,
-      "youtubeId": "fsu0WLS4ZuE"
+      "youtubeId": "fsu0WLS4ZuE",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/61X9MrPozPv0V0WbX9ACUX",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Dulce+condena+Los+Rodriguez"
     },
     {
       "id": "los-rodriguez-para-no-olvidar",
@@ -1139,7 +1505,10 @@
       "anio": 1995,
       "genero": "Rock",
       "duracionSeg": 235,
-      "youtubeId": "JUwTh6fZugQ"
+      "youtubeId": "JUwTh6fZugQ",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/1ZGs4W7LBJy68hRPTsvMFc",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Para+no+olvidar+Los+Rodriguez"
     },
     {
       "id": "los-rodriguez-sin-documentos",
@@ -1151,7 +1520,10 @@
       "anio": 1993,
       "genero": "Rock",
       "duracionSeg": 285,
-      "youtubeId": "pOXC3NCqZTU"
+      "youtubeId": "pOXC3NCqZTU",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/6eOT73H5zfEwTCe1Y0FDCc",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Sin+documentos+Los+Rodriguez"
     },
     {
       "id": "los-rodriguez-mucho-mejor",
@@ -1163,7 +1535,10 @@
       "anio": 1995,
       "genero": "Rock",
       "duracionSeg": 235,
-      "youtubeId": "dX1Fe7kFmww"
+      "youtubeId": "dX1Fe7kFmww",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/06xLo8Oa53wmBMdWcIsqPL",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Mucho+mejor+Los+Rodriguez"
     },
     {
       "id": "los-tipitos-campanas-en-la-noche",
@@ -1175,7 +1550,10 @@
       "anio": 2004,
       "genero": "Rock",
       "duracionSeg": 238,
-      "youtubeId": "sNl9W2WmVrA"
+      "youtubeId": "sNl9W2WmVrA",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/0C9V5jMElp7laZZdsCHufD",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Campanas+en+la+Noche+Los+Tipitos"
     },
     {
       "id": "los-tipitos-silencio",
@@ -1187,7 +1565,10 @@
       "anio": 2004,
       "genero": "Rock",
       "duracionSeg": 289,
-      "youtubeId": "QRDdx2wq_-g"
+      "youtubeId": "QRDdx2wq_-g",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/0lZLhOrIYSAnMeEICJnYSH",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Silencio+Los+Tipitos"
     },
     {
       "id": "luis-alberto-spinetta-seguir-viviendo-sin-tu-amor",
@@ -1199,7 +1580,10 @@
       "anio": 1991,
       "genero": "Rock",
       "duracionSeg": 161,
-      "youtubeId": "PtVimx9g3LE"
+      "youtubeId": "PtVimx9g3LE",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/2qBirMakpTdz9ymxrZEyzg",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Seguir+Viviendo+Sin+Tu+Amor+Luis+Alberto+Spinetta"
     },
     {
       "id": "mancha-de-rolando-arde-la-ciudad",
@@ -1211,7 +1595,52 @@
       "anio": 2004,
       "genero": "Rock",
       "duracionSeg": 253,
-      "youtubeId": "-8vxXsfbxj4"
+      "youtubeId": "-8vxXsfbxj4",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/3SyKG06yOK3omo29EwZ8dP",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Arde+la+Ciudad+Mancha+De+Rolando"
+    },
+    {
+      "id": "memphis-la-blusera-la-bifurcada",
+      "spotifyUri": "spotify:track:27CWpqB02ZcqgAyb2Lok4a",
+      "titulo": "La Bifurcada",
+      "artista": "Memphis La Blusera",
+      "artistaId": "memphis-la-blusera",
+      "anio": 1998,
+      "genero": "Blues rock",
+      "estilo": "rock",
+      "duracionSeg": 288,
+      "youtubeId": "_6Sp00WcPDE",
+      "spotifyUrl": "https://open.spotify.com/track/27CWpqB02ZcqgAyb2Lok4a",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+Bifurcada+Memphis+La+Blusera"
+    },
+    {
+      "id": "miguel-mateos-zas-tira-para-arriba",
+      "spotifyUri": "spotify:track:67wEz8F9d1SBBeX4IOWfck",
+      "titulo": "Tirá para Arriba",
+      "artista": "Miguel Mateos - Zas",
+      "artistaId": "miguel-mateos-zas",
+      "anio": 1984,
+      "genero": "Rock",
+      "estilo": "rock",
+      "duracionSeg": 309,
+      "youtubeId": "9UXx5e3ugT4",
+      "spotifyUrl": "https://open.spotify.com/track/67wEz8F9d1SBBeX4IOWfck",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Tir%C3%A1+para+Arriba+Miguel+Mateos+-+Zas"
+    },
+    {
+      "id": "molotov-gimme-tha-power",
+      "spotifyUri": "spotify:track:6FY8Imjs6YSglIAqnbU9mM",
+      "titulo": "Gimme Tha Power",
+      "artista": "Molotov",
+      "artistaId": "molotov",
+      "anio": 1997,
+      "genero": "Rap rock",
+      "estilo": "rock",
+      "duracionSeg": 250,
+      "youtubeId": "9YI4aqaVSg0",
+      "spotifyUrl": "https://open.spotify.com/track/6FY8Imjs6YSglIAqnbU9mM",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Gimme+Tha+Power+Molotov"
     },
     {
       "id": "no-te-va-gustar-a-las-nueve",
@@ -1223,7 +1652,24 @@
       "anio": 2012,
       "genero": "Rock",
       "duracionSeg": 208,
-      "youtubeId": "j7uxvgJcWqc"
+      "youtubeId": "j7uxvgJcWqc",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/0CgpCtEPvyDizcg2p47VrU",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=A+las+Nueve+No+Te+Va+Gustar"
+    },
+    {
+      "id": "no-te-va-gustar-al-vacio",
+      "spotifyUri": "spotify:track:2Et0SWz6wuSONAROBvCY71",
+      "titulo": "Al Vacío",
+      "artista": "No Te Va Gustar",
+      "artistaId": "no-te-va-gustar",
+      "anio": 2004,
+      "genero": "Rock",
+      "estilo": "rock",
+      "duracionSeg": 263,
+      "youtubeId": "YSflLkVEvTk",
+      "spotifyUrl": "https://open.spotify.com/track/2Et0SWz6wuSONAROBvCY71",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Al+Vac%C3%ADo+No+Te+Va+Gustar"
     },
     {
       "id": "no-te-va-gustar-tan-lejos",
@@ -1235,7 +1681,24 @@
       "anio": 2010,
       "genero": "Rock",
       "duracionSeg": 300,
-      "youtubeId": "ofixFLuVmgE"
+      "youtubeId": "ofixFLuVmgE",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/2Od0CgYgYgeCXFyZazD98g",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Tan+lejos+No+Te+Va+Gustar"
+    },
+    {
+      "id": "no-te-va-gustar-verte-reir",
+      "spotifyUri": "spotify:track:6StWP4Tvs8Ci6QOCIDefYk",
+      "titulo": "Verte Reír",
+      "artista": "No Te Va Gustar",
+      "artistaId": "no-te-va-gustar",
+      "anio": 2004,
+      "genero": "Rock",
+      "estilo": "rock",
+      "duracionSeg": 266,
+      "youtubeId": "FYkx7rwpreY",
+      "spotifyUrl": "https://open.spotify.com/track/6StWP4Tvs8Ci6QOCIDefYk",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Verte+Re%C3%ADr+No+Te+Va+Gustar"
     },
     {
       "id": "no-te-va-gustar-chau",
@@ -1247,7 +1710,10 @@
       "anio": 2019,
       "genero": "Rock",
       "duracionSeg": 319,
-      "youtubeId": "EqlxeomPjoI"
+      "youtubeId": "EqlxeomPjoI",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/3uP1USIwwDpOA8uw0LjY2P",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Chau+No+Te+Va+Gustar"
     },
     {
       "id": "pappo-juntos-a-la-par",
@@ -1259,7 +1725,10 @@
       "anio": 2003,
       "genero": "Blues rock",
       "duracionSeg": 161,
-      "youtubeId": "82oqLCiGQvA"
+      "youtubeId": "82oqLCiGQvA",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/1Ig4pCPanhzXl7C86MmBUc",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Juntos+a+la+Par+Pappo"
     },
     {
       "id": "patricio-rey-y-sus-redonditos-de-ricota-ji-ji-ji",
@@ -1271,7 +1740,10 @@
       "anio": 1986,
       "genero": "Rock",
       "duracionSeg": 335,
-      "youtubeId": "CnJqYsSOgfg"
+      "youtubeId": "CnJqYsSOgfg",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/0VWBsKl936U9OO0zypvRCZ",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Ji+Ji+Ji+Patricio+Rey+y+sus+Redonditos+de+Ricota"
     },
     {
       "id": "patricio-rey-y-sus-redonditos-de-ricota-la-bestia-pop",
@@ -1283,7 +1755,10 @@
       "anio": 1985,
       "genero": "Rock",
       "duracionSeg": 247,
-      "youtubeId": "PAq7xAqXTxk"
+      "youtubeId": "PAq7xAqXTxk",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/6BHlafXY1L2eetDCwict05",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+Bestia+Pop+Patricio+Rey+y+sus+Redonditos+de+Ricota"
     },
     {
       "id": "patricio-rey-y-sus-redonditos-de-ricota-mi-perro-dinamita",
@@ -1295,7 +1770,52 @@
       "anio": 1991,
       "genero": "Rock",
       "duracionSeg": 156,
-      "youtubeId": "84DBTr67OnY"
+      "youtubeId": "84DBTr67OnY",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/6D7Ss3H1k1SZTVGx0GPcUB",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Mi+Perro+Dinamita+Patricio+Rey+y+sus+Redonditos+de+Ricota"
+    },
+    {
+      "id": "patricio-rey-y-sus-redonditos-de-ricota-musica-para-pastillas",
+      "spotifyUri": "spotify:track:7BN9D25jlz4wgAhjpvdf8q",
+      "titulo": "Música para Pastillas",
+      "artista": "Patricio Rey y sus Redonditos de Ricota",
+      "artistaId": "patricio-rey-y-sus-redonditos-de-ricota",
+      "anio": 1986,
+      "genero": "Rock",
+      "estilo": "rock",
+      "duracionSeg": 275,
+      "youtubeId": "VMbDoQkQdFo",
+      "spotifyUrl": "https://open.spotify.com/track/7BN9D25jlz4wgAhjpvdf8q",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=M%C3%BAsica+para+Pastillas+Patricio+Rey+y+sus+Redonditos+de+Ricota"
+    },
+    {
+      "id": "patricio-rey-y-sus-redonditos-de-ricota-tarea-fina",
+      "spotifyUri": "spotify:track:4mZHvbJWkK9uVmD9SvHKao",
+      "titulo": "Tarea Fina",
+      "artista": "Patricio Rey y sus Redonditos de Ricota",
+      "artistaId": "patricio-rey-y-sus-redonditos-de-ricota",
+      "anio": 1991,
+      "genero": "Rock",
+      "estilo": "rock",
+      "duracionSeg": 223,
+      "youtubeId": "s3c7GX_-w9M",
+      "spotifyUrl": "https://open.spotify.com/track/4mZHvbJWkK9uVmD9SvHKao",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Tarea+Fina+Patricio+Rey+y+sus+Redonditos+de+Ricota"
+    },
+    {
+      "id": "patricio-rey-y-sus-redonditos-de-ricota-todo-un-palo",
+      "spotifyUri": "spotify:track:5etBIAwIW3m3Ei1K50kfSw",
+      "titulo": "Todo un Palo",
+      "artista": "Patricio Rey y sus Redonditos de Ricota",
+      "artistaId": "patricio-rey-y-sus-redonditos-de-ricota",
+      "anio": 1988,
+      "genero": "Rock",
+      "estilo": "rock",
+      "duracionSeg": 441,
+      "youtubeId": "AMnDmWnVO5Q",
+      "spotifyUrl": "https://open.spotify.com/track/5etBIAwIW3m3Ei1K50kfSw",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Todo+un+Palo+Patricio+Rey+y+sus+Redonditos+de+Ricota"
     },
     {
       "id": "patricio-rey-y-sus-redonditos-de-ricota-un-poco-de-amor-frances",
@@ -1307,7 +1827,10 @@
       "anio": 1991,
       "genero": "Rock",
       "duracionSeg": 206,
-      "youtubeId": "WlFLpKaC4_c"
+      "youtubeId": "WlFLpKaC4_c",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/14rcLGX83RpsORAIzC4U4g",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Un+Poco+de+Amor+Franc%C3%A9s+Patricio+Rey+y+sus+Redonditos+de+Ricota"
     },
     {
       "id": "patricio-rey-y-sus-redonditos-de-ricota-vencedores-vencidos",
@@ -1319,7 +1842,10 @@
       "anio": 1988,
       "genero": "Rock",
       "duracionSeg": 208,
-      "youtubeId": "17Bz8rNJNsQ"
+      "youtubeId": "17Bz8rNJNsQ",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/1nYD14iq9R9CBUK8UvBjkK",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Vencedores+Vencidos+Patricio+Rey+y+sus+Redonditos+de+Ricota"
     },
     {
       "id": "patricio-rey-y-sus-redonditos-de-ricota-yo-canibal",
@@ -1331,7 +1857,10 @@
       "anio": 1993,
       "genero": "Rock",
       "duracionSeg": 177,
-      "youtubeId": "kaduUcuka2k"
+      "youtubeId": "kaduUcuka2k",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/4RqTK17MElLFiriBi9ysyU",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Yo+Can%C3%ADbal+Patricio+Rey+y+sus+Redonditos+de+Ricota"
     },
     {
       "id": "pescado-rabioso-bajan",
@@ -1343,7 +1872,10 @@
       "anio": 1973,
       "genero": "Rock",
       "duracionSeg": 204,
-      "youtubeId": "UsNboV5bWxc"
+      "youtubeId": "UsNboV5bWxc",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/6hmYi0E6EBEmDeztQHaH0C",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Bajan+Pescado+Rabioso"
     },
     {
       "id": "rata-blanca-aun-estas-en-mis-suenos",
@@ -1355,7 +1887,10 @@
       "anio": 2005,
       "genero": "Heavy metal",
       "duracionSeg": 303,
-      "youtubeId": "c0aQkYxjMdI"
+      "youtubeId": "c0aQkYxjMdI",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/7aqnWkjL494Hn9bxJZ2YBm",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=A%C3%BAn+Est%C3%A1s+En+Mis+Sue%C3%B1os+Rata+Blanca"
     },
     {
       "id": "rata-blanca-mujer-amante",
@@ -1367,7 +1902,10 @@
       "anio": 1990,
       "genero": "Heavy metal",
       "duracionSeg": 363,
-      "youtubeId": "UIl27cgpKaw"
+      "youtubeId": "UIl27cgpKaw",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/4eCrF1FgVL4se3AkHOnLDL",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Mujer+Amante+Rata+Blanca"
     },
     {
       "id": "ratones-paranoicos-rock-del-gato",
@@ -1379,7 +1917,10 @@
       "anio": 1989,
       "genero": "Rock",
       "duracionSeg": 182,
-      "youtubeId": "4sliGo63vQQ"
+      "youtubeId": "4sliGo63vQQ",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/3QyB8F5ZhYoai6qjC3evt4",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Rock+del+Gato+Ratones+Paranoicos"
     },
     {
       "id": "ratones-paranoicos-sigue-girando",
@@ -1391,7 +1932,10 @@
       "anio": 2006,
       "genero": "Rock",
       "duracionSeg": 239,
-      "youtubeId": "WwyYqDX5JvM"
+      "youtubeId": "WwyYqDX5JvM",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/4wjbUTC312rQO7rziAONDa",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Sigue+Girando+Ratones+Paranoicos"
     },
     {
       "id": "seru-giran-salir-de-la-melancolia",
@@ -1403,7 +1947,10 @@
       "anio": 1981,
       "genero": "Rock",
       "duracionSeg": 126,
-      "youtubeId": "Csxuv6XMPO4"
+      "youtubeId": "Csxuv6XMPO4",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/4T9Elo8e4WcZzWm6PF3WgW",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Salir+De+La+Melancol%C3%ADa+Ser%C3%BA+Gir%C3%A1n"
     },
     {
       "id": "seru-giran-seminare",
@@ -1415,7 +1962,10 @@
       "anio": 1978,
       "genero": "Rock",
       "duracionSeg": 203,
-      "youtubeId": "xVdtGR_zgdA"
+      "youtubeId": "xVdtGR_zgdA",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/7yPsoib9EoQVmK3loJgptI",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Seminare+Ser%C3%BA+Gir%C3%A1n"
     },
     {
       "id": "soda-stereo-cuando-pase-el-temblor",
@@ -1427,7 +1977,10 @@
       "anio": 1985,
       "genero": "Rock",
       "duracionSeg": 229,
-      "youtubeId": "UEchfRz0D8Q"
+      "youtubeId": "UEchfRz0D8Q",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/5BgRSqd7xAhEfWgA9opde9",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Cuando+Pase+El+Temblor+Soda+Stereo"
     },
     {
       "id": "soda-stereo-de-musica-ligera",
@@ -1439,7 +1992,10 @@
       "anio": 1990,
       "genero": "Rock",
       "duracionSeg": 213,
-      "youtubeId": "T_FkEw27XJ0"
+      "youtubeId": "T_FkEw27XJ0",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/4it4NYn9wNqGV54joA6oN0",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=De+M%C3%BAsica+Ligera+Soda+Stereo"
     },
     {
       "id": "soda-stereo-en-la-ciudad-de-la-furia",
@@ -1451,7 +2007,10 @@
       "anio": 1988,
       "genero": "Rock",
       "duracionSeg": 346,
-      "youtubeId": "_GZiCe00zVY"
+      "youtubeId": "_GZiCe00zVY",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/7J2885UBOaG6x3LLkp2YGf",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=En+La+Ciudad+De+La+Furia+Soda+Stereo"
     },
     {
       "id": "soda-stereo-persiana-americana",
@@ -1463,7 +2022,10 @@
       "anio": 1986,
       "genero": "Rock",
       "duracionSeg": 292,
-      "youtubeId": "LalPz4lIZYk"
+      "youtubeId": "LalPz4lIZYk",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/71awpJoi5bqGMBrTkHDDoL",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Persiana+Americana+Soda+Stereo"
     },
     {
       "id": "soda-stereo-tratame-suavemente",
@@ -1475,7 +2037,24 @@
       "anio": 1984,
       "genero": "Rock",
       "duracionSeg": 201,
-      "youtubeId": "UPVfQKUHTSc"
+      "youtubeId": "UPVfQKUHTSc",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/65DBZofI0b79kfHTcWWDuU",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Tr%C3%A1tame+Suavemente+Soda+Stereo"
+    },
+    {
+      "id": "sumo-mejor-no-hablar-de-ciertas-cosas",
+      "spotifyUri": "spotify:track:0FHpUs8anxUWl3pMXMhmXj",
+      "titulo": "Mejor No Hablar de Ciertas Cosas",
+      "artista": "Sumo",
+      "artistaId": "sumo",
+      "anio": 1985,
+      "genero": "Rock",
+      "estilo": "rock",
+      "duracionSeg": 287,
+      "youtubeId": "P7M9U0D06iI",
+      "spotifyUrl": "https://open.spotify.com/track/0FHpUs8anxUWl3pMXMhmXj",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Mejor+No+Hablar+de+Ciertas+Cosas+Sumo"
     },
     {
       "id": "tan-bionica-ciudad-magica",
@@ -1487,7 +2066,10 @@
       "anio": 2013,
       "genero": "Pop rock",
       "duracionSeg": 210,
-      "youtubeId": "V419yO6FeIU"
+      "youtubeId": "V419yO6FeIU",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/3YOWpKcFHDTqwSzvzRuSmR",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Ciudad+M%C3%A1gica+Tan+Bionica"
     },
     {
       "id": "turf-loco-un-poco",
@@ -1499,7 +2081,10 @@
       "anio": 2001,
       "genero": "Pop rock",
       "duracionSeg": 207,
-      "youtubeId": "Wde08ujtR4g"
+      "youtubeId": "Wde08ujtR4g",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/7dmdwwxTx9aoUsfXbRHIoQ",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Loco+Un+Poco+Turf"
     },
     {
       "id": "turf-magia-blanca",
@@ -1511,7 +2096,10 @@
       "anio": 2004,
       "genero": "Pop rock",
       "duracionSeg": 262,
-      "youtubeId": "_SKaPv4DVgE"
+      "youtubeId": "_SKaPv4DVgE",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/4PfoTZ8nDhWEZNeDpLxy7G",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Magia+Blanca+Turf"
     },
     {
       "id": "turf-pasos-al-costado",
@@ -1523,7 +2111,10 @@
       "anio": 2004,
       "genero": "Pop rock",
       "duracionSeg": 257,
-      "youtubeId": "F50LVtbQ5Qk"
+      "youtubeId": "F50LVtbQ5Qk",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/7upAH0ezzsThyvr33YKn4u",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Pasos+Al+Costado+Turf"
     },
     {
       "id": "vicentico-algo-contigo",
@@ -1535,7 +2126,10 @@
       "anio": 2003,
       "genero": "Pop rock",
       "duracionSeg": 218,
-      "youtubeId": "ZDgyVKHuG8M"
+      "youtubeId": "ZDgyVKHuG8M",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/4zsDA31stWMtLveU61hejd",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Algo+Contigo+Vicentico"
     },
     {
       "id": "vicentico-los-caminos-de-la-vida",
@@ -1547,7 +2141,10 @@
       "anio": 2004,
       "genero": "Pop rock",
       "duracionSeg": 239,
-      "youtubeId": "21u11ive2kM"
+      "youtubeId": "21u11ive2kM",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/1crk0MXXyFQ1zVow6YTJOo",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Los+Caminos+de+la+Vida+Vicentico"
     },
     {
       "id": "vicentico-paisaje",
@@ -1559,7 +2156,10 @@
       "anio": 2010,
       "genero": "Pop rock",
       "duracionSeg": 217,
-      "youtubeId": "baYp-Sn_cgM"
+      "youtubeId": "baYp-Sn_cgM",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/76lY4r2aBw8XC9BXJtKz3C",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Paisaje+Vicentico"
     },
     {
       "id": "vicentico-solo-un-momento",
@@ -1571,7 +2171,10 @@
       "anio": 2010,
       "genero": "Pop rock",
       "duracionSeg": 236,
-      "youtubeId": "3EVyraLWf_s"
+      "youtubeId": "3EVyraLWf_s",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/4UH2LBATmFlpN0XGRSpXoL",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Solo+un+Momento+Vicentico"
     },
     {
       "id": "vicentico-no-te-apartes-de-mi",
@@ -1583,7 +2186,10 @@
       "anio": 2012,
       "genero": "Pop rock",
       "duracionSeg": 198,
-      "youtubeId": "tJOu5ukveiQ"
+      "youtubeId": "tJOu5ukveiQ",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/74KqkyHbpneHF6JT8EwUOO",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=No+Te+Apartes+de+M%C3%AD+Vicentico"
     },
     {
       "id": "viejas-locas-me-gustas-mucho",
@@ -1595,7 +2201,10 @@
       "anio": 1999,
       "genero": "Rock",
       "duracionSeg": 200,
-      "youtubeId": "Gs9TnZXAS-Q"
+      "youtubeId": "Gs9TnZXAS-Q",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/2kB1rqoTaZ3j6ChtIWGurm",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Me+Gustas+Mucho+Viejas+Locas"
     },
     {
       "id": "viejas-locas-todo-sigue-igual",
@@ -1607,7 +2216,10 @@
       "anio": 1999,
       "genero": "Rock",
       "duracionSeg": 215,
-      "youtubeId": "S5NCI3msj1c"
+      "youtubeId": "S5NCI3msj1c",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/75dqA2rQHnUtP7XjvkmKh2",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Todo+Sigue+Igual+Viejas+Locas"
     },
     {
       "id": "vilma-palma-e-vampiros-auto-rojo",
@@ -1619,7 +2231,10 @@
       "anio": 1993,
       "genero": "Pop rock",
       "duracionSeg": 306,
-      "youtubeId": "DqKXK8A_Lr0"
+      "youtubeId": "DqKXK8A_Lr0",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/5PSCWHpXi8I45NXURHyhBA",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Auto+Rojo+Vilma+Palma+e+Vampiros"
     },
     {
       "id": "vilma-palma-e-vampiros-la-pachanga",
@@ -1631,7 +2246,10 @@
       "anio": 1991,
       "genero": "Pop rock",
       "duracionSeg": 282,
-      "youtubeId": "D9FigU0KddY"
+      "youtubeId": "D9FigU0KddY",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/1x6bkwDyWIOZNFY5blRSs1",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+Pachanga+Vilma+Palma+e+Vampiros"
     },
     {
       "id": "virus-amor-descartable",
@@ -1643,7 +2261,10 @@
       "anio": 1984,
       "genero": "New wave",
       "duracionSeg": 210,
-      "youtubeId": "P3cKrz1xHAY"
+      "youtubeId": "P3cKrz1xHAY",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/46lIx69EL4rkLtlfqoomyw",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Amor+Descartable+Virus"
     },
     {
       "id": "virus-imagenes-paganas",
@@ -1655,7 +2276,10 @@
       "anio": 1986,
       "genero": "New wave",
       "duracionSeg": 269,
-      "youtubeId": "am-JeYOF6bk"
+      "youtubeId": "am-JeYOF6bk",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/6hiXQhwO98tEbNNbWtNS1Y",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Im%C3%A1genes+Paganas+Virus"
     },
     {
       "id": "virus-pronta-entrega",
@@ -1667,7 +2291,10 @@
       "anio": 1985,
       "genero": "New wave",
       "duracionSeg": 273,
-      "youtubeId": "hrnoayz4phI"
+      "youtubeId": "hrnoayz4phI",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/4UXE0ZLGIoLUOFqTECzoQe",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Pronta+Entrega+Virus"
     },
     {
       "id": "wos-quemaras",
@@ -1679,7 +2306,10 @@
       "anio": 2024,
       "genero": "Rap",
       "duracionSeg": 263,
-      "youtubeId": "vodT0YDwdxc"
+      "youtubeId": "vodT0YDwdxc",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/37o3TuM0nRPMa9f9qpUKlo",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=QUEMAR%C3%81S+WOS"
     },
     {
       "id": "arbol-el-fantasma",
@@ -1691,7 +2321,10 @@
       "anio": 2005,
       "genero": "Rock",
       "duracionSeg": 238,
-      "youtubeId": "extN3AdocCc"
+      "youtubeId": "extN3AdocCc",
+      "estilo": "rock",
+      "spotifyUrl": "https://open.spotify.com/track/0N361WhEqVunVl5ZBkfd70",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=El+Fantasma+%C3%81rbol"
     }
   ]
 }

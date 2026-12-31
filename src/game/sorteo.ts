@@ -43,6 +43,7 @@ export function siguienteCancion(paquetes: Paquete[], reproducidas: Set<string>,
 
 /** Segundo desde el que adelantar: saltea 10 s al principio y deja al final 30 s, o el fragmento si es más largo. */
 export function desdeAlAzar(c: Cancion, fragmento: Fragmento) {
+  if (c.duracionSeg === null) return 60 // sin duración no se puede sortear: arranca en 1:00
   const largo = Math.max(c.duracionSeg, 60)
   const margen = Math.max(30, fragmento ?? 30)
   return Math.round(10 + Math.random() * Math.max(0, largo - 10 - margen))
@@ -50,7 +51,7 @@ export function desdeAlAzar(c: Cancion, fragmento: Fragmento) {
 
 /** Segundo en el que termina el fragmento, sin pasarse de la canción. null = sin límite. */
 export function hastaSeg(c: Cancion, desdeSeg: number, fragmento: Fragmento) {
-  return fragmento === null ? null : Math.min(desdeSeg + fragmento, c.duracionSeg)
+  return fragmento === null ? null : Math.min(desdeSeg + fragmento, c.duracionSeg ?? Infinity)
 }
 
 export function formatoTiempo(seg: number) {
@@ -60,13 +61,14 @@ export function formatoTiempo(seg: number) {
 const PREFIJO = {
   anio: 'El año en que salió este tema…',
   artista: 'La banda o quien canta este tema…',
+  geografia: '',
   genero: '',
 }
 
 /**
  * Elige la pregunta de riesgo: sortea entre las categorías que tienen preguntas sin usar
  * para esta canción. Si ya se usaron todas, las libera y vuelve a empezar.
- * Si no hay ninguna de historia, arma la de género.
+ * Si no hay ninguna cargada, arma la de género.
  */
 export function elegirPregunta(
   cancion: Cancion,
@@ -78,6 +80,7 @@ export function elegirPregunta(
   const fuentes: [Categoria, Pregunta[]][] = [
     ['anio', (historia.porAnio[String(cancion.anio)] ?? []).filter((p) => p.id !== evitar)],
     ['artista', (historia.porArtista[cancion.artistaId] ?? []).filter((p) => p.id !== evitar)],
+    ['geografia', (historia.geografia ?? []).filter((p) => p.id !== evitar)],
   ]
   let conLibres = fuentes.filter(([, l]) => l.some((p) => !usadas.has(p.id)))
   if (conLibres.length === 0 && fuentes.some(([, l]) => l.length > 0)) {

@@ -11,7 +11,10 @@
       "anio": 2010,
       "genero": "Pop rock",
       "duracionSeg": 213,
-      "youtubeId": "3vPR2ZeUpxs"
+      "youtubeId": "3vPR2ZeUpxs",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/0aaTGNeISpwMnq7jr0Xtf8",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=D%C3%ADa+De+Suerte+Alejandra+Guzman"
     },
     {
       "id": "alejandra-guzman-te-esperaba",
@@ -23,7 +26,10 @@
       "anio": 1993,
       "genero": "Pop rock",
       "duracionSeg": 261,
-      "youtubeId": "mxAzHX2b_hA"
+      "youtubeId": "mxAzHX2b_hA",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/1ojfUUOUjzBxZVGNnj5wd3",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Te+Esperaba+Alejandra+Guzman"
     },
     {
       "id": "alejandro-sanz-amiga-mia",
@@ -35,7 +41,24 @@
       "anio": 1997,
       "genero": "Pop latino",
       "duracionSeg": 291,
-      "youtubeId": "AmMFGS2akwQ"
+      "youtubeId": "AmMFGS2akwQ",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/6kQYMqjobmB8MkWwa9OUyA",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Amiga+m%C3%ADa+Alejandro+Sanz"
+    },
+    {
+      "id": "alex-ubago-sin-miedo-a-nada-solo-alex",
+      "spotifyUri": "spotify:track:39pJIXIjx9qMkH9LzScpuT",
+      "titulo": "Sin miedo a nada - sólo Alex",
+      "artista": "Alex Ubago",
+      "artistaId": "alex-ubago",
+      "anio": 2002,
+      "genero": "Balada",
+      "estilo": "baladas",
+      "duracionSeg": 311,
+      "youtubeId": "zmN74QPICjk",
+      "spotifyUrl": "https://open.spotify.com/track/39pJIXIjx9qMkH9LzScpuT",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Sin+miedo+a+nada+-+s%C3%B3lo+Alex+Alex+Ubago"
     },
     {
       "id": "amanda-miguel-asi-no-te-amara-jamas",
@@ -47,7 +70,10 @@
       "anio": 1981,
       "genero": "Balada",
       "duracionSeg": 171,
-      "youtubeId": "G7ktj4mWwEE"
+      "youtubeId": "G7ktj4mWwEE",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/0hTao6s03MkTStWfxAmnGk",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=As%C3%AD+No+Te+Amar%C3%A1+Jam%C3%A1s+Amanda+Miguel"
     },
     {
       "id": "amanda-miguel-el-me-mintio",
@@ -59,7 +85,10 @@
       "anio": 1981,
       "genero": "Balada",
       "duracionSeg": 222,
-      "youtubeId": "5CL2xcD0Wk8"
+      "youtubeId": "5CL2xcD0Wk8",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/6lZ2Qk3WcmrG4iDmaEqpvH",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=%C3%89l+Me+Minti%C3%B3+Amanda+Miguel"
     },
     {
       "id": "ana-gabriel-simplemente-amigos",
@@ -71,67 +100,24 @@
       "anio": 1988,
       "genero": "Balada",
       "duracionSeg": 228,
-      "youtubeId": "kF5dQugED-M"
+      "youtubeId": "kF5dQugED-M",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/5qGx6HUkOxs0NGvPzn9qrz",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Simplemente+Amigos+Ana+Gabriel"
     },
     {
-      "id": "bom-bailar-o-morir",
-      "spotifyUri": "spotify:track:4nyj108v7ibkjDfhB3Fpot",
-      "archivo": "bom-bailar-o-morir.mp3",
-      "titulo": "BAILAR O MORIR",
-      "artista": "BOM, Miranda!, Lali",
-      "artistaId": "bom",
-      "anio": 2026,
+      "id": "azucar-moreno-solo-se-vive-una-vez",
+      "spotifyUri": "spotify:track:5dg7OfEwTVvUZfqt24ObwI",
+      "titulo": "Sólo Se Vive una Vez",
+      "artista": "Azucar Moreno",
+      "artistaId": "azucar-moreno",
+      "anio": 1990,
       "genero": "Pop latino",
-      "duracionSeg": 155,
-      "youtubeId": "0_g9QqeIejk"
-    },
-    {
-      "id": "bom-en-italia",
-      "spotifyUri": "spotify:track:6GLo8QFCRc0cJZdRwYSfrp",
-      "archivo": "bom-en-italia.mp3",
-      "titulo": "EN ITALIA",
-      "artista": "BOM, Miranda!, Lali",
-      "artistaId": "bom",
-      "anio": 2026,
-      "genero": "Pop latino",
-      "duracionSeg": 146,
-      "youtubeId": "NPHAbKe9spU"
-    },
-    {
-      "id": "bom-migajas",
-      "spotifyUri": "spotify:track:3chpdbsrGsNug2Kalhj3Fz",
-      "archivo": "bom-migajas.mp3",
-      "titulo": "MIGAJAS",
-      "artista": "BOM, Miranda!, Lali",
-      "artistaId": "bom",
-      "anio": 2026,
-      "genero": "Pop latino",
-      "duracionSeg": 156,
-      "youtubeId": "8U1_ekYllpY"
-    },
-    {
-      "id": "bom-senora",
-      "spotifyUri": "spotify:track:28UHGAvWXgP3aTYM1y37fu",
-      "archivo": "bom-senora.mp3",
-      "titulo": "SEÑORA",
-      "artista": "BOM, Miranda!, Lali",
-      "artistaId": "bom",
-      "anio": 2026,
-      "genero": "Pop latino",
-      "duracionSeg": 145,
-      "youtubeId": "RcUvo62blBY"
-    },
-    {
-      "id": "bom-vivo-del-pop",
-      "spotifyUri": "spotify:track:2y6fujem5GThiVehsSrq61",
-      "archivo": "bom-vivo-del-pop.mp3",
-      "titulo": "VIVO DEL POP",
-      "artista": "BOM, Miranda!, Lali",
-      "artistaId": "bom",
-      "anio": 2026,
-      "genero": "Pop latino",
-      "duracionSeg": 144,
-      "youtubeId": "uoen6uTcp2U"
+      "estilo": "pop",
+      "duracionSeg": 211,
+      "youtubeId": "LJeUjbu6mgU",
+      "spotifyUrl": "https://open.spotify.com/track/5dg7OfEwTVvUZfqt24ObwI",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=S%C3%B3lo+Se+Vive+una+Vez+Azucar+Moreno"
     },
     {
       "id": "bacilos-caraluna",
@@ -143,7 +129,10 @@
       "anio": 2002,
       "genero": "Pop latino",
       "duracionSeg": 266,
-      "youtubeId": "BmdxKtTkO7w"
+      "youtubeId": "BmdxKtTkO7w",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/7DhYjNLksXZhbRQeheAums",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Caraluna+Bacilos"
     },
     {
       "id": "bacilos-mi-primer-millon",
@@ -155,7 +144,99 @@
       "anio": 2002,
       "genero": "Pop latino",
       "duracionSeg": 237,
-      "youtubeId": "JQhG_3wDMjk"
+      "youtubeId": "JQhG_3wDMjk",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/5fSDXbY8o9pA3TKwAbfwML",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Mi+Primer+Millon+Bacilos"
+    },
+    {
+      "id": "belinda-luz-sin-gravedad",
+      "spotifyUri": "spotify:track:60CEVNgCHcVyWCPy6Kh2K6",
+      "titulo": "Luz Sin Gravedad",
+      "artista": "Belinda",
+      "artistaId": "belinda",
+      "anio": 2006,
+      "genero": "Pop latino",
+      "estilo": "pop",
+      "duracionSeg": 242,
+      "youtubeId": "zz3Occm9AvA",
+      "spotifyUrl": "https://open.spotify.com/track/60CEVNgCHcVyWCPy6Kh2K6",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Luz+Sin+Gravedad+Belinda"
+    },
+    {
+      "id": "bom-bailar-o-morir",
+      "spotifyUri": "spotify:track:4nyj108v7ibkjDfhB3Fpot",
+      "archivo": "bom-bailar-o-morir.mp3",
+      "titulo": "BAILAR O MORIR",
+      "artista": "BOM, Miranda!, Lali",
+      "artistaId": "bom",
+      "anio": 2026,
+      "genero": "Pop latino",
+      "duracionSeg": 155,
+      "youtubeId": "0_g9QqeIejk",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/4nyj108v7ibkjDfhB3Fpot",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=BAILAR+O+MORIR+BOM"
+    },
+    {
+      "id": "bom-en-italia",
+      "spotifyUri": "spotify:track:6GLo8QFCRc0cJZdRwYSfrp",
+      "archivo": "bom-en-italia.mp3",
+      "titulo": "EN ITALIA",
+      "artista": "BOM, Miranda!, Lali",
+      "artistaId": "bom",
+      "anio": 2026,
+      "genero": "Pop latino",
+      "duracionSeg": 146,
+      "youtubeId": "NPHAbKe9spU",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/6GLo8QFCRc0cJZdRwYSfrp",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=EN+ITALIA+BOM"
+    },
+    {
+      "id": "bom-migajas",
+      "spotifyUri": "spotify:track:3chpdbsrGsNug2Kalhj3Fz",
+      "archivo": "bom-migajas.mp3",
+      "titulo": "MIGAJAS",
+      "artista": "BOM, Miranda!, Lali",
+      "artistaId": "bom",
+      "anio": 2026,
+      "genero": "Pop latino",
+      "duracionSeg": 156,
+      "youtubeId": "8U1_ekYllpY",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/3chpdbsrGsNug2Kalhj3Fz",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=MIGAJAS+BOM"
+    },
+    {
+      "id": "bom-senora",
+      "spotifyUri": "spotify:track:28UHGAvWXgP3aTYM1y37fu",
+      "archivo": "bom-senora.mp3",
+      "titulo": "SEÑORA",
+      "artista": "BOM, Miranda!, Lali",
+      "artistaId": "bom",
+      "anio": 2026,
+      "genero": "Pop latino",
+      "duracionSeg": 145,
+      "youtubeId": "RcUvo62blBY",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/28UHGAvWXgP3aTYM1y37fu",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=SE%C3%91ORA+BOM"
+    },
+    {
+      "id": "bom-vivo-del-pop",
+      "spotifyUri": "spotify:track:2y6fujem5GThiVehsSrq61",
+      "archivo": "bom-vivo-del-pop.mp3",
+      "titulo": "VIVO DEL POP",
+      "artista": "BOM, Miranda!, Lali",
+      "artistaId": "bom",
+      "anio": 2026,
+      "genero": "Pop latino",
+      "duracionSeg": 144,
+      "youtubeId": "uoen6uTcp2U",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/2y6fujem5GThiVehsSrq61",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=VIVO+DEL+POP+BOM"
     },
     {
       "id": "cafe-tacvba-eres",
@@ -167,7 +248,10 @@
       "anio": 2003,
       "genero": "Pop rock",
       "duracionSeg": 268,
-      "youtubeId": "98Akpf1ph2o"
+      "youtubeId": "98Akpf1ph2o",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/6kdCN6gTWLcLxmLXoUcwuI",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Eres+Caf%C3%A9+Tacvba"
     },
     {
       "id": "camila-alejate-de-mi",
@@ -179,7 +263,10 @@
       "anio": 2010,
       "genero": "Pop latino",
       "duracionSeg": 259,
-      "youtubeId": "KstbkZwnTv0"
+      "youtubeId": "KstbkZwnTv0",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/15AbuFJdFrbINydSMSqVhV",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Al%C3%A9jate+de+M%C3%AD+Camila"
     },
     {
       "id": "camila-besame",
@@ -191,7 +278,10 @@
       "anio": 2010,
       "genero": "Pop latino",
       "duracionSeg": 252,
-      "youtubeId": "biUYbAk-S1w"
+      "youtubeId": "biUYbAk-S1w",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/4LjyEL2sAQU7QZPC6GuTf6",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=B%C3%A9same+Camila"
     },
     {
       "id": "camila-todo-cambio",
@@ -203,7 +293,10 @@
       "anio": 2006,
       "genero": "Pop latino",
       "duracionSeg": 194,
-      "youtubeId": "gO8-9OWzPOQ"
+      "youtubeId": "gO8-9OWzPOQ",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/4OyzSXRSadNQt5EMwASdap",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Todo+Cambi%C3%B3+Camila"
     },
     {
       "id": "camilo-millones",
@@ -215,7 +308,10 @@
       "anio": 2021,
       "genero": "Pop latino",
       "duracionSeg": 222,
-      "youtubeId": "krP539YBF7U"
+      "youtubeId": "krP539YBF7U",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/3YAnNBdk0uHyakXXzMbNJq",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Millones+Camilo"
     },
     {
       "id": "camilo-vida-de-rico",
@@ -227,7 +323,10 @@
       "anio": 2021,
       "genero": "Pop latino",
       "duracionSeg": 185,
-      "youtubeId": "qKp1f7Vn9dM"
+      "youtubeId": "qKp1f7Vn9dM",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/4nTduFjaTmGysc9WKNuCcs",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Vida+de+Rico+Camilo"
     },
     {
       "id": "carlos-baute-colgando-en-tus-manos",
@@ -239,7 +338,10 @@
       "anio": 2008,
       "genero": "Pop latino",
       "duracionSeg": 233,
-      "youtubeId": "qExd-3oCTl4"
+      "youtubeId": "qExd-3oCTl4",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/3UI9I3e1g1y5T3SMfdgfGO",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Colgando+en+tus+manos+Carlos+Baute"
     },
     {
       "id": "carlos-vives-cancion-bonita",
@@ -251,7 +353,10 @@
       "anio": 2021,
       "genero": "Vallenato",
       "duracionSeg": 170,
-      "youtubeId": "1JuJ1C0XVHk"
+      "youtubeId": "1JuJ1C0XVHk",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/5iF33sXejXwfTuidVHMll0",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Canci%C3%B3n+Bonita+Carlos+Vives"
     },
     {
       "id": "carlos-vives-la-bicicleta",
@@ -263,7 +368,10 @@
       "anio": 2016,
       "genero": "Vallenato",
       "duracionSeg": 254,
-      "youtubeId": "-UV0QGLmYys"
+      "youtubeId": "-UV0QGLmYys",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/7IRuf7FrdQvOGs0g9mSNGr",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+Bicicleta+Carlos+Vives"
     },
     {
       "id": "chayanne-dejaria-todo",
@@ -275,7 +383,24 @@
       "anio": 1998,
       "genero": "Pop latino",
       "duracionSeg": 284,
-      "youtubeId": "20w73WEjX0M"
+      "youtubeId": "20w73WEjX0M",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/79mdw3IznNCFsF7R9O2KGz",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Dejar%C3%ADa+Todo+Chayanne"
+    },
+    {
+      "id": "chayanne-si-nos-quedara-poco-tiempo",
+      "spotifyUri": "spotify:track:5Z8lZ3FhHDMF85kZXXGhFZ",
+      "titulo": "Si Nos Quedara Poco Tiempo",
+      "artista": "Chayanne",
+      "artistaId": "chayanne",
+      "anio": 2007,
+      "genero": "Pop latino",
+      "estilo": "pop",
+      "duracionSeg": 199,
+      "youtubeId": "adzkF8IftoE",
+      "spotifyUrl": "https://open.spotify.com/track/5Z8lZ3FhHDMF85kZXXGhFZ",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Si+Nos+Quedara+Poco+Tiempo+Chayanne"
     },
     {
       "id": "chayanne-tiempo-de-vals",
@@ -287,7 +412,10 @@
       "anio": 1990,
       "genero": "Pop latino",
       "duracionSeg": 248,
-      "youtubeId": "Pzkl9aGQd5s"
+      "youtubeId": "Pzkl9aGQd5s",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/2d6m2u18196oYQS2mbaO6t",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Tiempo+De+Vals+Chayanne"
     },
     {
       "id": "chayanne-torero",
@@ -299,7 +427,10 @@
       "anio": 1998,
       "genero": "Pop latino",
       "duracionSeg": 219,
-      "youtubeId": "GuZzuQvv7uc"
+      "youtubeId": "GuZzuQvv7uc",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/2es7AohVgF03LwjmQyaVMl",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Torero+Chayanne"
     },
     {
       "id": "chayanne-un-siglo-sin-ti",
@@ -311,7 +442,10 @@
       "anio": 1998,
       "genero": "Pop latino",
       "duracionSeg": 281,
-      "youtubeId": "dNGjCmKKl8E"
+      "youtubeId": "dNGjCmKKl8E",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/5NSJ0qoxwbO26tVvqpL4N2",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Un+Siglo+Sin+Ti+Chayanne"
     },
     {
       "id": "chayanne-y-tu-te-vas",
@@ -323,7 +457,10 @@
       "anio": 1998,
       "genero": "Pop latino",
       "duracionSeg": 285,
-      "youtubeId": "ODsqyfI5R28"
+      "youtubeId": "ODsqyfI5R28",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/34hM4PLlhyBysgL50IWdHf",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Y+T%C3%BA+Te+Vas+Chayanne"
     },
     {
       "id": "chayanne-yo-te-amo",
@@ -335,7 +472,10 @@
       "anio": 2000,
       "genero": "Pop latino",
       "duracionSeg": 289,
-      "youtubeId": "YkVbgpXXR0M"
+      "youtubeId": "YkVbgpXXR0M",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/2sKo5u6IppUEudIz265wYa",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Yo+Te+Amo+Chayanne"
     },
     {
       "id": "chichi-peralta-procura",
@@ -347,7 +487,24 @@
       "anio": 1997,
       "genero": "Merengue",
       "duracionSeg": 271,
-      "youtubeId": "pry-ZU6StYk"
+      "youtubeId": "pry-ZU6StYk",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/2q9udNV9NK0BL3q9p6TLxf",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Procura+ChiChi+Peralta"
+    },
+    {
+      "id": "christina-aguilera-pero-me-acuerdo-de-ti",
+      "spotifyUri": "spotify:track:4B1sb2YVO03sBmyR8bvzEB",
+      "titulo": "Pero Me Acuerdo de Tí",
+      "artista": "Christina Aguilera",
+      "artistaId": "christina-aguilera",
+      "anio": 2000,
+      "genero": "Balada",
+      "estilo": "baladas",
+      "duracionSeg": 266,
+      "youtubeId": "-hMC8pQkEmk",
+      "spotifyUrl": "https://open.spotify.com/track/4B1sb2YVO03sBmyR8bvzEB",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Pero+Me+Acuerdo+de+T%C3%AD+Christina+Aguilera"
     },
     {
       "id": "cristian-castro-azul",
@@ -359,7 +516,24 @@
       "anio": 2001,
       "genero": "Balada",
       "duracionSeg": 260,
-      "youtubeId": "29NM6ySmwfQ"
+      "youtubeId": "29NM6ySmwfQ",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/7iAXEpyYmNpEDBtALzxbMm",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Azul+Cristian+Castro"
+    },
+    {
+      "id": "cristian-castro-lloviendo-estrellas",
+      "spotifyUri": "spotify:track:5b00r2xveYfVIOExZJJ395",
+      "titulo": "Lloviendo Estrellas",
+      "artista": "Cristian Castro",
+      "artistaId": "cristian-castro",
+      "anio": 2001,
+      "genero": "Balada",
+      "estilo": "baladas",
+      "duracionSeg": 256,
+      "youtubeId": "B8rBl4pwN0E",
+      "spotifyUrl": "https://open.spotify.com/track/5b00r2xveYfVIOExZJJ395",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Lloviendo+Estrellas+Cristian+Castro"
     },
     {
       "id": "cristian-castro-no-podras",
@@ -371,7 +545,10 @@
       "anio": 1992,
       "genero": "Balada",
       "duracionSeg": 240,
-      "youtubeId": "yZ8mJgcsbw8"
+      "youtubeId": "yZ8mJgcsbw8",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/6ZIwZmQ2ph6QK13sItmDEx",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=No+Podras+Cristian+Castro"
     },
     {
       "id": "cristian-castro-por-amarte-asi",
@@ -383,7 +560,136 @@
       "anio": 1999,
       "genero": "Balada",
       "duracionSeg": 272,
-      "youtubeId": "siUI-chI9TM"
+      "youtubeId": "siUI-chI9TM",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/2bvO1KXbUd4vySCWGNqIIa",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Por+Amarte+As%C3%AD+Cristian+Castro"
+    },
+    {
+      "id": "david-bisbal-digale",
+      "spotifyUri": "spotify:track:5OKrgU6UuGMp4sGRxv1JH2",
+      "titulo": "Dígale",
+      "artista": "David Bisbal",
+      "artistaId": "david-bisbal",
+      "anio": 2002,
+      "genero": "Pop latino",
+      "estilo": "pop",
+      "duracionSeg": 262,
+      "youtubeId": "96UsW-gULuQ",
+      "spotifyUrl": "https://open.spotify.com/track/5OKrgU6UuGMp4sGRxv1JH2",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=D%C3%ADgale+David+Bisbal"
+    },
+    {
+      "id": "david-bisbal-herederos",
+      "spotifyUri": "spotify:track:7oQjhYvoiC6WLdRQmoROss",
+      "titulo": "Herederos",
+      "artista": "David Bisbal",
+      "artistaId": "david-bisbal",
+      "anio": 2010,
+      "genero": "Pop latino",
+      "estilo": "pop",
+      "duracionSeg": 210,
+      "youtubeId": "AuhmDlBBeQ4",
+      "spotifyUrl": "https://open.spotify.com/track/7oQjhYvoiC6WLdRQmoROss",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Herederos+David+Bisbal"
+    },
+    {
+      "id": "enrique-iglesias-donde-estan-corazon",
+      "spotifyUri": "spotify:track:1mkZZjz0X8YexDWXlx7zmX",
+      "titulo": "Dónde Están Corazón",
+      "artista": "Enrique Iglesias",
+      "artistaId": "enrique-iglesias",
+      "anio": 2008,
+      "genero": "Pop latino",
+      "estilo": "pop",
+      "duracionSeg": 260,
+      "youtubeId": "0_q8qkPvlS8",
+      "spotifyUrl": "https://open.spotify.com/track/1mkZZjz0X8YexDWXlx7zmX",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=D%C3%B3nde+Est%C3%A1n+Coraz%C3%B3n+Enrique+Iglesias"
+    },
+    {
+      "id": "enrique-iglesias-experiencia-religiosa",
+      "spotifyUri": "spotify:track:0tgjnOlps2Hc798rOYGpvi",
+      "titulo": "Experiencia Religiosa",
+      "artista": "Enrique Iglesias",
+      "artistaId": "enrique-iglesias",
+      "anio": 1995,
+      "genero": "Pop latino",
+      "estilo": "pop",
+      "duracionSeg": 332,
+      "youtubeId": "zLYswKmFBK0",
+      "spotifyUrl": "https://open.spotify.com/track/0tgjnOlps2Hc798rOYGpvi",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Experiencia+Religiosa+Enrique+Iglesias"
+    },
+    {
+      "id": "enrique-iglesias-heroe",
+      "spotifyUri": "spotify:track:4AkrkORGjiz7c90mwxAvdW",
+      "titulo": "Heroe",
+      "artista": "Enrique Iglesias",
+      "artistaId": "enrique-iglesias",
+      "anio": 2001,
+      "genero": "Pop latino",
+      "estilo": "pop",
+      "duracionSeg": 264,
+      "youtubeId": "a-Bd5PjpeDc",
+      "spotifyUrl": "https://open.spotify.com/track/4AkrkORGjiz7c90mwxAvdW",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Heroe+Enrique+Iglesias"
+    },
+    {
+      "id": "enrique-iglesias-miente",
+      "spotifyUri": "spotify:track:5tupUt9ExblNzWxHkQZkBQ",
+      "titulo": "Miente",
+      "artista": "Enrique Iglesias",
+      "artistaId": "enrique-iglesias",
+      "anio": 1997,
+      "genero": "Pop latino",
+      "estilo": "pop",
+      "duracionSeg": 216,
+      "youtubeId": "CwCeGVGcwd4",
+      "spotifyUrl": "https://open.spotify.com/track/5tupUt9ExblNzWxHkQZkBQ",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Miente+Enrique+Iglesias"
+    },
+    {
+      "id": "enrique-iglesias-muneca-cruel",
+      "spotifyUri": "spotify:track:2HFVGqywESc8EvMx5pXN2d",
+      "titulo": "Muñeca Cruel",
+      "artista": "Enrique Iglesias",
+      "artistaId": "enrique-iglesias",
+      "anio": 1995,
+      "genero": "Pop latino",
+      "estilo": "pop",
+      "duracionSeg": 261,
+      "youtubeId": "KN9eW13JYjk",
+      "spotifyUrl": "https://open.spotify.com/track/2HFVGqywESc8EvMx5pXN2d",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Mu%C3%B1eca+Cruel+Enrique+Iglesias"
+    },
+    {
+      "id": "enrique-iglesias-quizas",
+      "spotifyUri": "spotify:track:1iC6iDolyChCB8wTBujAff",
+      "titulo": "Quizás",
+      "artista": "Enrique Iglesias",
+      "artistaId": "enrique-iglesias",
+      "anio": 2002,
+      "genero": "Pop latino",
+      "estilo": "pop",
+      "duracionSeg": 251,
+      "youtubeId": "-T3BoKe4FdY",
+      "spotifyUrl": "https://open.spotify.com/track/1iC6iDolyChCB8wTBujAff",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Quiz%C3%A1s+Enrique+Iglesias"
+    },
+    {
+      "id": "enrique-iglesias-si-tu-te-vas",
+      "spotifyUri": "spotify:track:7A1V7IEbwn2nuFGreV8DNv",
+      "titulo": "Si Tú Te Vas",
+      "artista": "Enrique Iglesias",
+      "artistaId": "enrique-iglesias",
+      "anio": 1995,
+      "genero": "Pop latino",
+      "estilo": "pop",
+      "duracionSeg": 244,
+      "youtubeId": "8zzke6jpDKs",
+      "spotifyUrl": "https://open.spotify.com/track/7A1V7IEbwn2nuFGreV8DNv",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Si+T%C3%BA+Te+Vas+Enrique+Iglesias"
     },
     {
       "id": "enrique-iglesias-cuando-me-enamoro",
@@ -395,7 +701,66 @@
       "anio": 2010,
       "genero": "Pop latino",
       "duracionSeg": 201,
-      "youtubeId": "-NFyvdJn10o"
+      "youtubeId": "-NFyvdJn10o",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/4PHX6bpHDxiR9RGzAKWcyk",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Cuando+Me+Enamoro+Enrique+Iglesias"
+    },
+    {
+      "id": "enrique-iglesias-asi-es-la-vida",
+      "spotifyUri": "spotify:track:0Me3GyNuLOa1YTIxhJPyCn",
+      "titulo": "ASI ES LA VIDA",
+      "artista": "Enrique Iglesias, Maria Becerra",
+      "artistaId": "enrique-iglesias",
+      "anio": 2023,
+      "genero": "Pop latino",
+      "estilo": "pop",
+      "duracionSeg": 172,
+      "youtubeId": "XUoXE3bmDJY",
+      "spotifyUrl": "https://open.spotify.com/track/0Me3GyNuLOa1YTIxhJPyCn",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=ASI+ES+LA+VIDA+Enrique+Iglesias"
+    },
+    {
+      "id": "eros-ramazzotti-cosas-de-la-vida",
+      "spotifyUri": "spotify:track:0z3Voyxi0FH0SQBc7c4wri",
+      "titulo": "Cosas De La Vida",
+      "artista": "Eros Ramazzotti",
+      "artistaId": "eros-ramazzotti",
+      "anio": 1993,
+      "genero": "Pop latino",
+      "estilo": "pop",
+      "duracionSeg": 289,
+      "youtubeId": "9s-0cbdVLqE",
+      "spotifyUrl": "https://open.spotify.com/track/0z3Voyxi0FH0SQBc7c4wri",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Cosas+De+La+Vida+Eros+Ramazzotti"
+    },
+    {
+      "id": "eros-ramazzotti-la-cosa-mas-bella",
+      "spotifyUri": "spotify:track:1EZypwk0xcj64ZLAglhLs2",
+      "titulo": "La Cosa Mas Bella",
+      "artista": "Eros Ramazzotti",
+      "artistaId": "eros-ramazzotti",
+      "anio": 1996,
+      "genero": "Pop latino",
+      "estilo": "pop",
+      "duracionSeg": 266,
+      "youtubeId": "UojBaKX5Vz4",
+      "spotifyUrl": "https://open.spotify.com/track/1EZypwk0xcj64ZLAglhLs2",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+Cosa+Mas+Bella+Eros+Ramazzotti"
+    },
+    {
+      "id": "eros-ramazzotti-otra-como-tu",
+      "spotifyUri": "spotify:track:2cSXotAohYx0EWCNljCzs7",
+      "titulo": "Otra Como Tu",
+      "artista": "Eros Ramazzotti",
+      "artistaId": "eros-ramazzotti",
+      "anio": 1993,
+      "genero": "Pop latino",
+      "estilo": "pop",
+      "duracionSeg": 281,
+      "youtubeId": "E-u_uSJcWm0",
+      "spotifyUrl": "https://open.spotify.com/track/2cSXotAohYx0EWCNljCzs7",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Otra+Como+Tu+Eros+Ramazzotti"
     },
     {
       "id": "fanny-lu-tu-no-eres-para-mi",
@@ -407,7 +772,10 @@
       "anio": 2008,
       "genero": "Pop latino",
       "duracionSeg": 206,
-      "youtubeId": "iIgx1IILI0Q"
+      "youtubeId": "iIgx1IILI0Q",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/1IypFfPPvlS8CUtaLlv2pI",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=T%C3%BA+No+Eres+Para+Mi+Fanny+Lu"
     },
     {
       "id": "floricienta-flores-amarillas",
@@ -419,7 +787,10 @@
       "anio": 2005,
       "genero": "Pop latino",
       "duracionSeg": 223,
-      "youtubeId": "TZmviIP-pUY"
+      "youtubeId": "TZmviIP-pUY",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/4PUmVspCOFioja8MFM653t",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Flores+Amarillas+Floricienta"
     },
     {
       "id": "gloria-trevi-con-los-ojos-cerrados",
@@ -431,7 +802,10 @@
       "anio": 1992,
       "genero": "Pop latino",
       "duracionSeg": 210,
-      "youtubeId": "96lGLAIs7To"
+      "youtubeId": "96lGLAIs7To",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/6DIt34Pm9LXZUfs4ap67fJ",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Con+los+Ojos+Cerrados+Gloria+Trevi"
     },
     {
       "id": "gloria-trevi-dr-psiquiatra",
@@ -443,7 +817,10 @@
       "anio": 1989,
       "genero": "Pop latino",
       "duracionSeg": 222,
-      "youtubeId": "FciPELr6wP0"
+      "youtubeId": "FciPELr6wP0",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/6FmwfLbteUqHfcz10Ab9yY",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Dr.+Psiquiatra+Gloria+Trevi"
     },
     {
       "id": "gloria-trevi-esa-hembra-es-mala",
@@ -455,7 +832,10 @@
       "anio": 2011,
       "genero": "Pop latino",
       "duracionSeg": 237,
-      "youtubeId": "NQ6zYdYmp34"
+      "youtubeId": "NQ6zYdYmp34",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/3xIyTWewE9LFZwy3HklGwE",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Esa+Hembra+Es+Mala+Gloria+Trevi"
     },
     {
       "id": "gloria-trevi-pelo-suelto",
@@ -467,7 +847,10 @@
       "anio": 1991,
       "genero": "Pop latino",
       "duracionSeg": 207,
-      "youtubeId": "FCpPCMHKvSE"
+      "youtubeId": "FCpPCMHKvSE",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/1H8aAoRO817bygKpgvAcpf",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Pelo+Suelto+Gloria+Trevi"
     },
     {
       "id": "gloria-trevi-zapatos-viejos",
@@ -479,7 +862,10 @@
       "anio": 1992,
       "genero": "Pop latino",
       "duracionSeg": 197,
-      "youtubeId": "9jgm3Icbfk8"
+      "youtubeId": "9jgm3Icbfk8",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/30WDP0lAytO4xJEI014Ers",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Zapatos+Viejos+Gloria+Trevi"
     },
     {
       "id": "gloria-trevi-mas-buena",
@@ -491,7 +877,10 @@
       "anio": 2017,
       "genero": "Pop latino",
       "duracionSeg": 234,
-      "youtubeId": "K1T2Q0kEl9w"
+      "youtubeId": "K1T2Q0kEl9w",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/4Gz4TnkcpYlMWMfqNyfkvC",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=M%C3%A1s+Buena+Gloria+Trevi"
     },
     {
       "id": "ha-ash-odio-amarte",
@@ -503,7 +892,10 @@
       "anio": 2003,
       "genero": "Pop latino",
       "duracionSeg": 211,
-      "youtubeId": "jywwnW2ebdI"
+      "youtubeId": "jywwnW2ebdI",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/0x6kwMLhwr0w4xjdv6tVqG",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Odio+Amarte+Ha%2AAsh"
     },
     {
       "id": "ha-ash-perdon-perdon",
@@ -515,7 +907,10 @@
       "anio": 2014,
       "genero": "Pop latino",
       "duracionSeg": 227,
-      "youtubeId": "8StLBpyuxX0"
+      "youtubeId": "8StLBpyuxX0",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/15Hx1oi6C3AxYhhvolqrJG",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Perd%C3%B3n%2C+Perd%C3%B3n+Ha%2AAsh"
     },
     {
       "id": "il-divo-regresa-a-mi",
@@ -527,7 +922,38 @@
       "anio": 2004,
       "genero": "Balada",
       "duracionSeg": 281,
-      "youtubeId": "DJNzmNB48no"
+      "youtubeId": "DJNzmNB48no",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/3p8szomcjl5ghqOKSH5vZf",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Regresa+a+M%C3%AD+Il+Divo"
+    },
+    {
+      "id": "india-martinez-corazon-hambriento",
+      "spotifyUri": "spotify:track:2O8pjEXQPQne5I2TtHPJJ5",
+      "titulo": "Corazon Hambriento",
+      "artista": "India Martinez, Abel Pintos",
+      "artistaId": "india-martinez",
+      "anio": 2014,
+      "genero": "Pop latino",
+      "estilo": "pop",
+      "duracionSeg": 251,
+      "youtubeId": "nZpDx9dquHY",
+      "spotifyUrl": "https://open.spotify.com/track/2O8pjEXQPQne5I2TtHPJJ5",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Corazon+Hambriento+India+Martinez"
+    },
+    {
+      "id": "isabel-pantoja-marinero-de-luces",
+      "spotifyUri": "spotify:track:24UBqV1xJwNUns7nJVIbDu",
+      "titulo": "Marinero de Luces",
+      "artista": "Isabel Pantoja",
+      "artistaId": "isabel-pantoja",
+      "anio": 1985,
+      "genero": "Balada",
+      "estilo": "baladas",
+      "duracionSeg": 183,
+      "youtubeId": "6RADt3T-jVU",
+      "spotifyUrl": "https://open.spotify.com/track/24UBqV1xJwNUns7nJVIbDu",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Marinero+de+Luces+Isabel+Pantoja"
     },
     {
       "id": "jarabe-de-palo-la-flaca",
@@ -539,7 +965,10 @@
       "anio": 1996,
       "genero": "Pop rock",
       "duracionSeg": 261,
-      "youtubeId": "r2g0pM3PMNQ"
+      "youtubeId": "r2g0pM3PMNQ",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/2LsbizbOeNa4x6qsi2jAMb",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+flaca+Jarabe+De+Palo"
     },
     {
       "id": "jeanette-el-muchacho-de-los-ojos-tristes",
@@ -551,7 +980,10 @@
       "anio": 1981,
       "genero": "Pop latino",
       "duracionSeg": 207,
-      "youtubeId": "jxogxOnvKZM"
+      "youtubeId": "jxogxOnvKZM",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/41JBXtssxYuLMyiBwwlnY6",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=El+Muchacho+de+los+Ojos+Tristes+Jeanette"
     },
     {
       "id": "jesse-joy-dueles",
@@ -563,7 +995,10 @@
       "anio": 2015,
       "genero": "Pop latino",
       "duracionSeg": 248,
-      "youtubeId": "V3R06qkyiUo"
+      "youtubeId": "V3R06qkyiUo",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/1iRvhKiXRElIH2Uf4gd95P",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Dueles+Jesse+%26+Joy"
     },
     {
       "id": "jesse-joy-la-de-la-mala-suerte",
@@ -575,7 +1010,10 @@
       "anio": 2011,
       "genero": "Pop latino",
       "duracionSeg": 251,
-      "youtubeId": "prmzWy98c-I"
+      "youtubeId": "prmzWy98c-I",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/40qGH4aiVeaFW7qIPCyTVa",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+De+La+Mala+Suerte+Jesse+%26+Joy"
     },
     {
       "id": "jesse-joy-me-soltaste",
@@ -587,7 +1025,10 @@
       "anio": 2015,
       "genero": "Pop latino",
       "duracionSeg": 230,
-      "youtubeId": "FZPyPQOvzcM"
+      "youtubeId": "FZPyPQOvzcM",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/02yD6Wmpx5kLAoXLQOnuEb",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Me+Soltaste+Jesse+%26+Joy"
     },
     {
       "id": "jesse-joy-corre",
@@ -599,7 +1040,10 @@
       "anio": 2011,
       "genero": "Pop latino",
       "duracionSeg": 289,
-      "youtubeId": "7m2zyp0vFQc"
+      "youtubeId": "7m2zyp0vFQc",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/5kIcrM3QVD4BQPFMszQnU1",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=%C2%A1Corre%21+Jesse+%26+Joy"
     },
     {
       "id": "jesse-joy-con-quien-se-queda-el-perro",
@@ -611,7 +1055,10 @@
       "anio": 2011,
       "genero": "Pop latino",
       "duracionSeg": 188,
-      "youtubeId": "I78Drk65iSw"
+      "youtubeId": "I78Drk65iSw",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/0czQtlDDtTANqj8YHVzXoN",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=%C2%BFCon+Qui%C3%A9n+Se+Queda+El+Perro%3F+Jesse+%26+Joy"
     },
     {
       "id": "jesse-joy-llorar",
@@ -623,7 +1070,10 @@
       "anio": 2011,
       "genero": "Pop latino",
       "duracionSeg": 226,
-      "youtubeId": "_XK54A9HhDc"
+      "youtubeId": "_XK54A9HhDc",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/7KffKVdLO4P8e4Yx8gDYgw",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Llorar+Jesse+%26+Joy"
     },
     {
       "id": "juanes-a-dios-le-pido",
@@ -635,7 +1085,10 @@
       "anio": 2002,
       "genero": "Pop rock",
       "duracionSeg": 205,
-      "youtubeId": "IC0dGymtQa0"
+      "youtubeId": "IC0dGymtQa0",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/129lYDVKnWtlJc2PZJviuA",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=A+Dios+Le+Pido+Juanes"
     },
     {
       "id": "juanes-es-por-ti",
@@ -647,7 +1100,10 @@
       "anio": 2002,
       "genero": "Pop rock",
       "duracionSeg": 251,
-      "youtubeId": "7sungKrbAFc"
+      "youtubeId": "7sungKrbAFc",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/3b1IQflSLrgzYQPGFzI9cl",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Es+Por+Ti+Juanes"
     },
     {
       "id": "juanes-la-camisa-negra",
@@ -659,7 +1115,10 @@
       "anio": 2004,
       "genero": "Pop rock",
       "duracionSeg": 217,
-      "youtubeId": "pEMD-V32PZA"
+      "youtubeId": "pEMD-V32PZA",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/2EM9zpAc7PVeoAydmbfVIL",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+Camisa+Negra+Juanes"
     },
     {
       "id": "juanes-nada-valgo-sin-tu-amor",
@@ -671,7 +1130,10 @@
       "anio": 2004,
       "genero": "Pop rock",
       "duracionSeg": 196,
-      "youtubeId": "zWjXipKSjdg"
+      "youtubeId": "zWjXipKSjdg",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/6QdwofpqDvvNxX88C9A0iQ",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Nada+Valgo+Sin+Tu+Amor+Juanes"
     },
     {
       "id": "julieta-venegas-andar-conmigo",
@@ -683,7 +1145,10 @@
       "anio": 2003,
       "genero": "Pop latino",
       "duracionSeg": 193,
-      "youtubeId": "wtpTCWF2fjk"
+      "youtubeId": "wtpTCWF2fjk",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/05iMQqncVBIm4AE26EvaTL",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Andar+Conmigo+Julieta+Venegas"
     },
     {
       "id": "julieta-venegas-limon-y-sal",
@@ -695,7 +1160,10 @@
       "anio": 2006,
       "genero": "Pop latino",
       "duracionSeg": 205,
-      "youtubeId": "J8b-o7_vids"
+      "youtubeId": "J8b-o7_vids",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/7dITAq1YP5e0kTcaDq4YWI",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Lim%C3%B3n+y+Sal+Julieta+Venegas"
     },
     {
       "id": "julieta-venegas-me-voy",
@@ -707,7 +1175,38 @@
       "anio": 2006,
       "genero": "Pop latino",
       "duracionSeg": 188,
-      "youtubeId": "y8rBC6GCUjg"
+      "youtubeId": "y8rBC6GCUjg",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/100Tm6z29RfHTdUQ6NIs0s",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Me+Voy+Julieta+Venegas"
+    },
+    {
+      "id": "kudai-dejame-gritar",
+      "spotifyUri": "spotify:track:0HOFE4DDLocCKtR6qTHnyB",
+      "titulo": "Déjame Gritar",
+      "artista": "Kudai",
+      "artistaId": "kudai",
+      "anio": 2006,
+      "genero": "Pop rock",
+      "estilo": "pop",
+      "duracionSeg": 196,
+      "youtubeId": "krdT4D1M6n4",
+      "spotifyUrl": "https://open.spotify.com/track/0HOFE4DDLocCKtR6qTHnyB",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=D%C3%A9jame+Gritar+Kudai"
+    },
+    {
+      "id": "kudai-ya-nada-queda",
+      "spotifyUri": "spotify:track:3zN6kV9JWuQYVqXPtNvZku",
+      "titulo": "Ya Nada Queda",
+      "artista": "Kudai",
+      "artistaId": "kudai",
+      "anio": 2004,
+      "genero": "Pop rock",
+      "estilo": "pop",
+      "duracionSeg": 224,
+      "youtubeId": "wj_8JymovvQ",
+      "spotifyUrl": "https://open.spotify.com/track/3zN6kV9JWuQYVqXPtNvZku",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Ya+Nada+Queda+Kudai"
     },
     {
       "id": "la-oreja-de-van-gogh-rosas",
@@ -719,7 +1218,10 @@
       "anio": 2003,
       "genero": "Pop latino",
       "duracionSeg": 237,
-      "youtubeId": "nYnLVWXmRm8"
+      "youtubeId": "nYnLVWXmRm8",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/4waqcUQWdj0yH26STWl2Rq",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Rosas+La+Oreja+de+Van+Gogh"
     },
     {
       "id": "la-quinta-estacion-algo-mas",
@@ -731,7 +1233,52 @@
       "anio": 2004,
       "genero": "Pop latino",
       "duracionSeg": 269,
-      "youtubeId": "wmUKLcFAlYg"
+      "youtubeId": "wmUKLcFAlYg",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/3bJBWsVNUJ3hOIO6lQUKCj",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Algo+M%C3%A1s+La+Quinta+Estacion"
+    },
+    {
+      "id": "la-quinta-estacion-me-muero",
+      "spotifyUri": "spotify:track:3ri9fLG89OdSpjxheYxU7S",
+      "titulo": "Me Muero",
+      "artista": "La Quinta Estacion",
+      "artistaId": "la-quinta-estacion",
+      "anio": 2006,
+      "genero": "Pop latino",
+      "estilo": "pop",
+      "duracionSeg": 190,
+      "youtubeId": "k5k2XVKxznc",
+      "spotifyUrl": "https://open.spotify.com/track/3ri9fLG89OdSpjxheYxU7S",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Me+Muero+La+Quinta+Estacion"
+    },
+    {
+      "id": "lali-mejor-que-vos",
+      "spotifyUri": "spotify:track:36x1AGih4bK9cnPjbbChgG",
+      "titulo": "MEJOR QUE VOS",
+      "artista": "Lali, Miranda!",
+      "artistaId": "lali",
+      "anio": 2025,
+      "genero": "Pop latino",
+      "estilo": "pop",
+      "duracionSeg": 167,
+      "youtubeId": "BNCRizx9_2c",
+      "spotifyUrl": "https://open.spotify.com/track/36x1AGih4bK9cnPjbbChgG",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=MEJOR+QUE+VOS+Lali"
+    },
+    {
+      "id": "las-ketchup-asereje",
+      "spotifyUri": "spotify:track:0aGKNekx2JAxGzza802fnC",
+      "titulo": "Aserejé",
+      "artista": "Las Ketchup",
+      "artistaId": "las-ketchup",
+      "anio": 2002,
+      "genero": "Pop latino",
+      "estilo": "pop",
+      "duracionSeg": 210,
+      "youtubeId": "CCTZDXQnrm0",
+      "spotifyUrl": "https://open.spotify.com/track/0aGKNekx2JAxGzza802fnC",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Aserej%C3%A9+Las+Ketchup"
     },
     {
       "id": "luis-fonsi-no-me-doy-por-vencido",
@@ -743,7 +1290,10 @@
       "anio": 2008,
       "genero": "Balada",
       "duracionSeg": 239,
-      "youtubeId": "8hRGBcr_gJc"
+      "youtubeId": "8hRGBcr_gJc",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/4lerOTNr2tFWJCAmmhymhi",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=No+Me+Doy+Por+Vencido+Luis+Fonsi"
     },
     {
       "id": "luis-miguel-ahora-te-puedes-marchar",
@@ -755,7 +1305,10 @@
       "anio": 1987,
       "genero": "Balada",
       "duracionSeg": 192,
-      "youtubeId": "pCBfCmHQw58"
+      "youtubeId": "pCBfCmHQw58",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/1uKjQoh8JZj9ryuYRhpd7E",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Ahora+Te+Puedes+Marchar+Luis+Miguel"
     },
     {
       "id": "luis-miguel-amarte-es-un-placer",
@@ -767,7 +1320,24 @@
       "anio": 1999,
       "genero": "Balada",
       "duracionSeg": 212,
-      "youtubeId": "SpYAd7ffEcE"
+      "youtubeId": "SpYAd7ffEcE",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/4lQWZGUrquRfH9se6nlmp3",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Amarte+es+un+placer+Luis+Miguel"
+    },
+    {
+      "id": "luis-miguel-entregate",
+      "spotifyUri": "spotify:track:5fj3zNkXfOlrJGVcZBId6D",
+      "titulo": "Entrégate",
+      "artista": "Luis Miguel",
+      "artistaId": "luis-miguel",
+      "anio": 1990,
+      "genero": "Balada",
+      "estilo": "baladas",
+      "duracionSeg": 264,
+      "youtubeId": "dY8MG-Qf7tk",
+      "spotifyUrl": "https://open.spotify.com/track/5fj3zNkXfOlrJGVcZBId6D",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Entr%C3%A9gate+Luis+Miguel"
     },
     {
       "id": "luis-miguel-la-chica-del-bikini-azul",
@@ -779,7 +1349,10 @@
       "anio": 1984,
       "genero": "Balada",
       "duracionSeg": 180,
-      "youtubeId": "GJDaZawc7_0"
+      "youtubeId": "GJDaZawc7_0",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/6Ucocvd2YaEJRPmbT4SFgu",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+Chica+Del+Bikini+Azul+Luis+Miguel"
     },
     {
       "id": "luis-miguel-la-incondicional",
@@ -791,7 +1364,10 @@
       "anio": 1988,
       "genero": "Balada",
       "duracionSeg": 257,
-      "youtubeId": "wOjzo02Tmck"
+      "youtubeId": "wOjzo02Tmck",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/6F9yAYUaNbUhdlQyt5uZ3b",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+Incondicional+Luis+Miguel"
     },
     {
       "id": "luis-miguel-la-mentira",
@@ -803,7 +1379,10 @@
       "anio": 1991,
       "genero": "Balada",
       "duracionSeg": 226,
-      "youtubeId": "hQif9TyaNDQ"
+      "youtubeId": "hQif9TyaNDQ",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/3wogsSWyEEu5eVgLqUqySF",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+Mentira+Luis+Miguel"
     },
     {
       "id": "luis-miguel-por-debajo-de-la-mesa",
@@ -815,7 +1394,10 @@
       "anio": 1997,
       "genero": "Balada",
       "duracionSeg": 184,
-      "youtubeId": "nYntpR_y62w"
+      "youtubeId": "nYntpR_y62w",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/4FqfHVML025cwjfhAOFbfa",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Por+Debajo+De+La+Mesa+Luis+Miguel"
     },
     {
       "id": "mana-rayando-el-sol",
@@ -827,7 +1409,10 @@
       "anio": 1990,
       "genero": "Pop rock",
       "duracionSeg": 250,
-      "youtubeId": "8lbsQyMhMT8"
+      "youtubeId": "8lbsQyMhMT8",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/4Ofg5uuH7qqDIXpAJMpXZV",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Rayando+el+Sol+Man%C3%A1"
     },
     {
       "id": "marco-antonio-solis-si-no-te-hubieras-ido",
@@ -839,7 +1424,10 @@
       "anio": 1999,
       "genero": "Balada",
       "duracionSeg": 287,
-      "youtubeId": "gH8oCh1nn88"
+      "youtubeId": "gH8oCh1nn88",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/3l1ZanpJ3jFQZMqATizqfE",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Si+No+Te+Hubieras+Ido+Marco+Antonio+Sol%C3%ADs"
     },
     {
       "id": "marisela-enamorada-y-herida",
@@ -851,7 +1439,10 @@
       "anio": 1985,
       "genero": "Balada",
       "duracionSeg": 209,
-      "youtubeId": "PRLQiGukU6s"
+      "youtubeId": "PRLQiGukU6s",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/1YgJCXQjDEHvEh0o1dViOR",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Enamorada+y+Herida+Marisela"
     },
     {
       "id": "marisela-si-no-te-hubieras-ido",
@@ -863,7 +1454,10 @@
       "anio": 1984,
       "genero": "Balada",
       "duracionSeg": 294,
-      "youtubeId": "wcI3qr2Ntow"
+      "youtubeId": "wcI3qr2Ntow",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/0f5OMIp8UPFvStN9bK1lLW",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Si+No+Te+Hubieras+Ido+Marisela"
     },
     {
       "id": "marisela-tu-dama-de-hierro",
@@ -875,7 +1469,10 @@
       "anio": 1986,
       "genero": "Balada",
       "duracionSeg": 198,
-      "youtubeId": "MJ3wlGkyiKU"
+      "youtubeId": "MJ3wlGkyiKU",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/22NRMON2PIK4BI8ezPeCT7",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Tu+Dama+de+Hierro+Marisela"
     },
     {
       "id": "michel-telo-ai-se-eu-te-pego",
@@ -887,7 +1484,10 @@
       "anio": 2011,
       "genero": "Sertanejo",
       "duracionSeg": 171,
-      "youtubeId": "hcm55lU9knw"
+      "youtubeId": "hcm55lU9knw",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/0INaMqjJJe1BZpnWuCxDzt",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Ai+Se+Eu+Te+Pego+Michel+Tel%C3%B3"
     },
     {
       "id": "miranda-don",
@@ -899,7 +1499,10 @@
       "anio": 2004,
       "genero": "Electropop",
       "duracionSeg": 184,
-      "youtubeId": "bnkjvpBigVY"
+      "youtubeId": "bnkjvpBigVY",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/0WajUW5XINeraP2w0F3F8E",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Don+Miranda%21"
     },
     {
       "id": "miranda-hola",
@@ -911,7 +1514,10 @@
       "anio": 2007,
       "genero": "Electropop",
       "duracionSeg": 186,
-      "youtubeId": "2wRjyVenBW4"
+      "youtubeId": "2wRjyVenBW4",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/1nZJhX71HCQuyaCIyojXNG",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Hola+Miranda%21"
     },
     {
       "id": "miranda-mentia",
@@ -923,7 +1529,10 @@
       "anio": 2009,
       "genero": "Electropop",
       "duracionSeg": 215,
-      "youtubeId": "fIhyOeMGQN4"
+      "youtubeId": "fIhyOeMGQN4",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/43YmZ0EmBmqNLTCK8Go1tz",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Ment%C3%ADa+Miranda%21"
     },
     {
       "id": "miranda-perfecta",
@@ -935,7 +1544,10 @@
       "anio": 2008,
       "genero": "Electropop",
       "duracionSeg": 225,
-      "youtubeId": "x432t2voAXw"
+      "youtubeId": "x432t2voAXw",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/09QfIIP4NUx4A3thmovb2o",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Perfecta+Miranda%21"
     },
     {
       "id": "miranda-prisionero",
@@ -947,7 +1559,10 @@
       "anio": 2008,
       "genero": "Electropop",
       "duracionSeg": 208,
-      "youtubeId": "SlCLHax4Y50"
+      "youtubeId": "SlCLHax4Y50",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/4qXdhvf2VrfYZqAaPTnn3m",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Prisionero+Miranda%21"
     },
     {
       "id": "miranda-tu-misterioso-alguien",
@@ -959,7 +1574,10 @@
       "anio": 2009,
       "genero": "Electropop",
       "duracionSeg": 245,
-      "youtubeId": "yfzp3LplRew"
+      "youtubeId": "yfzp3LplRew",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/5BaWu0bYT7XPaIYyXJOZvJ",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Tu+Misterioso+Alguien+Miranda%21"
     },
     {
       "id": "miranda-yo-te-dire",
@@ -971,7 +1589,10 @@
       "anio": 2004,
       "genero": "Electropop",
       "duracionSeg": 206,
-      "youtubeId": "Ks1JPB30hmw"
+      "youtubeId": "Ks1JPB30hmw",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/45dWn7gzWdxNO15dPzWRSV",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Yo+Te+Dir%C3%A9+Miranda%21"
     },
     {
       "id": "mon-laferte-tu-falta-de-querer",
@@ -983,7 +1604,10 @@
       "anio": 2015,
       "genero": "Balada",
       "duracionSeg": 279,
-      "youtubeId": "WT-VE9OyAJk"
+      "youtubeId": "WT-VE9OyAJk",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/4skuEIloXWuxxgekKupkEH",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Tu+Falta+De+Querer+Mon+Laferte"
     },
     {
       "id": "natalia-jimenez-creo-en-mi",
@@ -995,7 +1619,10 @@
       "anio": 2015,
       "genero": "Pop latino",
       "duracionSeg": 229,
-      "youtubeId": "eIq_IVy6Xb8"
+      "youtubeId": "eIq_IVy6Xb8",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/4fSar1liXyxCK3lOcWHUE1",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Creo+en+Mi+Natalia+Jim%C3%A9nez"
     },
     {
       "id": "nek-laura-no-esta",
@@ -1007,7 +1634,10 @@
       "anio": 1997,
       "genero": "Pop latino",
       "duracionSeg": 225,
-      "youtubeId": "DAIxrSvq6bo"
+      "youtubeId": "DAIxrSvq6bo",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/10tzk7ZRjwnLKd3gjKLtTA",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Laura+no+est%C3%A0+Nek"
     },
     {
       "id": "paquita-la-del-barrio-rata-de-dos-patas",
@@ -1019,7 +1649,10 @@
       "anio": 2004,
       "genero": "Ranchera",
       "duracionSeg": 218,
-      "youtubeId": "ld9wCxrbn3w"
+      "youtubeId": "ld9wCxrbn3w",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/2okIVxq5V9JDpATsGA3t36",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Rata+De+Dos+Patas+Paquita+La+Del+Barrio"
     },
     {
       "id": "patito-feo-las-divinas",
@@ -1031,7 +1664,24 @@
       "anio": 2007,
       "genero": "Pop latino",
       "duracionSeg": 112,
-      "youtubeId": "dlbKzQEBILA"
+      "youtubeId": "dlbKzQEBILA",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/5CLOvp3vpHLX929j3omI0G",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Las+Divinas+Patito+Feo"
+    },
+    {
+      "id": "paulina-rubio-ni-una-sola-palabra",
+      "spotifyUri": "spotify:track:1JLB67iNVIOs6NCiMAB1Fo",
+      "titulo": "Ni Una Sola Palabra",
+      "artista": "Paulina Rubio",
+      "artistaId": "paulina-rubio",
+      "anio": 2006,
+      "genero": "Pop latino",
+      "estilo": "pop",
+      "duracionSeg": 225,
+      "youtubeId": "NVAQEMXYHJE",
+      "spotifyUrl": "https://open.spotify.com/track/1JLB67iNVIOs6NCiMAB1Fo",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Ni+Una+Sola+Palabra+Paulina+Rubio"
     },
     {
       "id": "pimpinela-a-esa",
@@ -1043,7 +1693,94 @@
       "anio": 1997,
       "genero": "Balada",
       "duracionSeg": 188,
-      "youtubeId": "KWRF19s_EyQ"
+      "youtubeId": "KWRF19s_EyQ",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/42QWOsW1f9uDu9zsoUAE73",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=A+Esa+Pimpinela"
+    },
+    {
+      "id": "pimpinela-ahora-decide",
+      "spotifyUri": "spotify:track:1iUU0K9bFKJw6dVZp5ZXyY",
+      "titulo": "Ahora Decide",
+      "artista": "Pimpinela",
+      "artistaId": "pimpinela",
+      "anio": 1984,
+      "genero": "Balada",
+      "estilo": "baladas",
+      "duracionSeg": 216,
+      "youtubeId": "NHP15eQO16E",
+      "spotifyUrl": "https://open.spotify.com/track/1iUU0K9bFKJw6dVZp5ZXyY",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Ahora+Decide+Pimpinela"
+    },
+    {
+      "id": "pimpinela-donde-estan-los-hombres-donde-se-han-metido",
+      "spotifyUri": "spotify:track:4BwHJHRcASJifiZEVk5dyL",
+      "titulo": "Donde Estan Los Hombres, Donde Se Han Metido?",
+      "artista": "Pimpinela",
+      "artistaId": "pimpinela",
+      "anio": 2005,
+      "genero": "Balada",
+      "estilo": "baladas",
+      "duracionSeg": 183,
+      "youtubeId": "fTGLzbItGIU",
+      "spotifyUrl": "https://open.spotify.com/track/4BwHJHRcASJifiZEVk5dyL",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Donde+Estan+Los+Hombres%2C+Donde+Se+Han+Metido%3F+Pimpinela"
+    },
+    {
+      "id": "pimpinela-dimelo-delante-de-ella",
+      "spotifyUri": "spotify:track:37amjDwMG9SQQ1xQETzBm9",
+      "titulo": "Dímelo Delante de Ella",
+      "artista": "Pimpinela",
+      "artistaId": "pimpinela",
+      "anio": 1982,
+      "genero": "Balada",
+      "estilo": "baladas",
+      "duracionSeg": 156,
+      "youtubeId": "QQ_V1QYaPLw",
+      "spotifyUrl": "https://open.spotify.com/track/37amjDwMG9SQQ1xQETzBm9",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=D%C3%ADmelo+Delante+de+Ella+Pimpinela"
+    },
+    {
+      "id": "pimpinela-el-amor-no-se-puede-olvidar",
+      "spotifyUri": "spotify:track:5cwSxZHNXjWpR5KnC9S87k",
+      "titulo": "El Amor No Se Puede Olvidar",
+      "artista": "Pimpinela",
+      "artistaId": "pimpinela",
+      "anio": 1993,
+      "genero": "Balada",
+      "estilo": "baladas",
+      "duracionSeg": 294,
+      "youtubeId": "vy2rW_uvro8",
+      "spotifyUrl": "https://open.spotify.com/track/5cwSxZHNXjWpR5KnC9S87k",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=El+Amor+No+Se+Puede+Olvidar+Pimpinela"
+    },
+    {
+      "id": "pimpinela-hay-amores-que-matan",
+      "spotifyUri": "spotify:track:1oVqUGwjHNpGlYlUjpajdz",
+      "titulo": "Hay Amores Que Matan",
+      "artista": "Pimpinela",
+      "artistaId": "pimpinela",
+      "anio": 1993,
+      "genero": "Balada",
+      "estilo": "baladas",
+      "duracionSeg": 226,
+      "youtubeId": "zLQBe9HrHUw",
+      "spotifyUrl": "https://open.spotify.com/track/1oVqUGwjHNpGlYlUjpajdz",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Hay+Amores+Que+Matan+Pimpinela"
+    },
+    {
+      "id": "pimpinela-me-hace-falta-una-flor",
+      "spotifyUri": "spotify:track:3vnXEzumb3SpdunyAZCaoX",
+      "titulo": "Me Hace Falta una Flor",
+      "artista": "Pimpinela",
+      "artistaId": "pimpinela",
+      "anio": 1986,
+      "genero": "Balada",
+      "estilo": "baladas",
+      "duracionSeg": 259,
+      "youtubeId": "OP5YSRL-m6I",
+      "spotifyUrl": "https://open.spotify.com/track/3vnXEzumb3SpdunyAZCaoX",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Me+Hace+Falta+una+Flor+Pimpinela"
     },
     {
       "id": "pimpinela-olvidame-y-pega-la-vuelta",
@@ -1055,7 +1792,52 @@
       "anio": 1982,
       "genero": "Balada",
       "duracionSeg": 186,
-      "youtubeId": "uLvvtQnQw8s"
+      "youtubeId": "uLvvtQnQw8s",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/4FdwRmlzP5KGM7OewGBYiu",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Olv%C3%ADdame+y+Pega+la+Vuelta+Pimpinela"
+    },
+    {
+      "id": "pimpinela-valiente",
+      "spotifyUri": "spotify:track:59tIqPZOJzCUOoeFmaywCl",
+      "titulo": "Valiente",
+      "artista": "Pimpinela",
+      "artistaId": "pimpinela",
+      "anio": 1987,
+      "genero": "Balada",
+      "estilo": "baladas",
+      "duracionSeg": 215,
+      "youtubeId": "ZWpeJQhEmu0",
+      "spotifyUrl": "https://open.spotify.com/track/59tIqPZOJzCUOoeFmaywCl",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Valiente+Pimpinela"
+    },
+    {
+      "id": "pimpinela-yo-que-soy",
+      "spotifyUri": "spotify:track:4AlUcWzKZPDB0iirgzRqmp",
+      "titulo": "Yo Que Soy",
+      "artista": "Pimpinela",
+      "artistaId": "pimpinela",
+      "anio": 2005,
+      "genero": "Balada",
+      "estilo": "baladas",
+      "duracionSeg": 181,
+      "youtubeId": "AfWB_OgDBYw",
+      "spotifyUrl": "https://open.spotify.com/track/4AlUcWzKZPDB0iirgzRqmp",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Yo+Que+Soy+Pimpinela"
+    },
+    {
+      "id": "pimpinela-por-ese-hombre",
+      "spotifyUri": "spotify:track:3jhhYFoj1cwjDplShguHWN",
+      "titulo": "Por Ese Hombre",
+      "artista": "Pimpinela, Dyango",
+      "artistaId": "pimpinela",
+      "anio": 1993,
+      "genero": "Balada",
+      "estilo": "baladas",
+      "duracionSeg": 270,
+      "youtubeId": "iy7M72XVFeo",
+      "spotifyUrl": "https://open.spotify.com/track/3jhhYFoj1cwjDplShguHWN",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Por+Ese+Hombre+Pimpinela"
     },
     {
       "id": "prince-royce-darte-un-beso",
@@ -1067,7 +1849,10 @@
       "anio": 2013,
       "genero": "Bachata",
       "duracionSeg": 207,
-      "youtubeId": "bdOXnTbyk0g"
+      "youtubeId": "bdOXnTbyk0g",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/6cJLfIqwh0tCKRjYM3WpZ5",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Darte+un+Beso+Prince+Royce"
     },
     {
       "id": "reik-creo-en-ti",
@@ -1079,7 +1864,10 @@
       "anio": 2011,
       "genero": "Pop latino",
       "duracionSeg": 163,
-      "youtubeId": "hOj7MnpcqFI"
+      "youtubeId": "hOj7MnpcqFI",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/0xXhgLXfEHnWJHVgRvFvdn",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Creo+en+Ti+Reik"
     },
     {
       "id": "reik-noviembre-sin-ti",
@@ -1091,7 +1879,10 @@
       "anio": 2005,
       "genero": "Pop latino",
       "duracionSeg": 203,
-      "youtubeId": "VEbc845t65s"
+      "youtubeId": "VEbc845t65s",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/2vCHDrXVN0k1GPTjSIZ69E",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Noviembre+Sin+Ti+Reik"
     },
     {
       "id": "reik-ya-me-entere",
@@ -1103,7 +1894,38 @@
       "anio": 2016,
       "genero": "Pop latino",
       "duracionSeg": 204,
-      "youtubeId": "QZ-QwCACZ-A"
+      "youtubeId": "QZ-QwCACZ-A",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/0lPXFrKyl8HkdQ2E6NmNja",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Ya+Me+Enter%C3%A9+Reik"
+    },
+    {
+      "id": "ricardo-arjona-acompaname-a-estar-solo",
+      "spotifyUri": "spotify:track:5rwl9TKyjbAVSCUOBZz77Y",
+      "titulo": "Acompáñame a Estar Solo",
+      "artista": "Ricardo Arjona",
+      "artistaId": "ricardo-arjona",
+      "anio": 2005,
+      "genero": "Balada",
+      "estilo": "baladas",
+      "duracionSeg": 273,
+      "youtubeId": "9ySCkJwrDbU",
+      "spotifyUrl": "https://open.spotify.com/track/5rwl9TKyjbAVSCUOBZz77Y",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Acomp%C3%A1%C3%B1ame+a+Estar+Solo+Ricardo+Arjona"
+    },
+    {
+      "id": "ricardo-arjona-dime-que-no",
+      "spotifyUri": "spotify:track:3uEJFR0oQeBaNMEXs4bTSq",
+      "titulo": "Dime Que No",
+      "artista": "Ricardo Arjona",
+      "artistaId": "ricardo-arjona",
+      "anio": 1992,
+      "genero": "Balada",
+      "estilo": "baladas",
+      "duracionSeg": 265,
+      "youtubeId": "b7_D-sQ9ung",
+      "spotifyUrl": "https://open.spotify.com/track/3uEJFR0oQeBaNMEXs4bTSq",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Dime+Que+No+Ricardo+Arjona"
     },
     {
       "id": "ricardo-arjona-el-problema",
@@ -1115,7 +1937,10 @@
       "anio": 2002,
       "genero": "Balada",
       "duracionSeg": 330,
-      "youtubeId": "zkg9RkC2jhs"
+      "youtubeId": "zkg9RkC2jhs",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/4xOH4JowajfqHegIJ07EJV",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=El+Problema+Ricardo+Arjona"
     },
     {
       "id": "ricardo-arjona-historia-de-taxi",
@@ -1127,7 +1952,24 @@
       "anio": 1992,
       "genero": "Balada",
       "duracionSeg": 402,
-      "youtubeId": "-apU2sviHCM"
+      "youtubeId": "-apU2sviHCM",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/4qmXbnmZxZy9pavpf3YfP5",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Historia+de+Taxi+Ricardo+Arjona"
+    },
+    {
+      "id": "ricardo-arjona-minutos",
+      "spotifyUri": "spotify:track:2vGUmuGUjtUG7iM5yTHKkZ",
+      "titulo": "Minutos",
+      "artista": "Ricardo Arjona",
+      "artistaId": "ricardo-arjona",
+      "anio": 2002,
+      "genero": "Balada",
+      "estilo": "baladas",
+      "duracionSeg": 248,
+      "youtubeId": "FA6_tsYMiDE",
+      "spotifyUrl": "https://open.spotify.com/track/2vGUmuGUjtUG7iM5yTHKkZ",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Minutos+Ricardo+Arjona"
     },
     {
       "id": "ricardo-arjona-mujeres",
@@ -1139,7 +1981,52 @@
       "anio": 1992,
       "genero": "Balada",
       "duracionSeg": 207,
-      "youtubeId": "ucyQM5z2qHQ"
+      "youtubeId": "ucyQM5z2qHQ",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/4TR6e2sBy2PzTnfu6MnLFD",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Mujeres+Ricardo+Arjona"
+    },
+    {
+      "id": "ricardo-arjona-pinguinos-en-la-cama",
+      "spotifyUri": "spotify:track:73X4fA2RX6ycvEsFvDIUs4",
+      "titulo": "Pingüinos en la Cama",
+      "artista": "Ricardo Arjona",
+      "artistaId": "ricardo-arjona",
+      "anio": 2005,
+      "genero": "Balada",
+      "estilo": "baladas",
+      "duracionSeg": 228,
+      "youtubeId": "vEqRfR6TZ5w",
+      "spotifyUrl": "https://open.spotify.com/track/73X4fA2RX6ycvEsFvDIUs4",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Ping%C3%BCinos+en+la+Cama+Ricardo+Arjona"
+    },
+    {
+      "id": "ricardo-arjona-porque-es-tan-cruel-el-amor",
+      "spotifyUri": "spotify:track:5Dw7zNfUfLvTr9e2GC0Vp5",
+      "titulo": "Porque Es Tan Cruel el Amor",
+      "artista": "Ricardo Arjona",
+      "artistaId": "ricardo-arjona",
+      "anio": 1989,
+      "genero": "Balada",
+      "estilo": "baladas",
+      "duracionSeg": 280,
+      "youtubeId": "EpYnkDpqBS0",
+      "spotifyUrl": "https://open.spotify.com/track/5Dw7zNfUfLvTr9e2GC0Vp5",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Porque+Es+Tan+Cruel+el+Amor+Ricardo+Arjona"
+    },
+    {
+      "id": "ricardo-arjona-senora-de-las-cuatro-decadas",
+      "spotifyUri": "spotify:track:2neWsabATpEgR8XBv4Hqwo",
+      "titulo": "Señora de las Cuatro Décadas",
+      "artista": "Ricardo Arjona",
+      "artistaId": "ricardo-arjona",
+      "anio": 1992,
+      "genero": "Balada",
+      "estilo": "baladas",
+      "duracionSeg": 304,
+      "youtubeId": "PikT5nJC5yE",
+      "spotifyUrl": "https://open.spotify.com/track/2neWsabATpEgR8XBv4Hqwo",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Se%C3%B1ora+de+las+Cuatro+D%C3%A9cadas+Ricardo+Arjona"
     },
     {
       "id": "ricardo-arjona-fuiste-tu",
@@ -1151,7 +2038,10 @@
       "anio": 2011,
       "genero": "Balada",
       "duracionSeg": 265,
-      "youtubeId": "OK7HgHRwqag"
+      "youtubeId": "OK7HgHRwqag",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/7J6IYudWsxHy3stN5aMKSN",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Fuiste+T%C3%BA+Ricardo+Arjona"
     },
     {
       "id": "ricardo-montaner-besame",
@@ -1163,7 +2053,10 @@
       "anio": 2001,
       "genero": "Balada",
       "duracionSeg": 236,
-      "youtubeId": "fdIl3iAA-Oc"
+      "youtubeId": "fdIl3iAA-Oc",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/15eXfjBk8M8L0aKJXe5YnG",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=B%C3%A9same+Ricardo+Montaner"
     },
     {
       "id": "ricardo-montaner-castillo-azul",
@@ -1175,7 +2068,10 @@
       "anio": 1990,
       "genero": "Balada",
       "duracionSeg": 240,
-      "youtubeId": "QGQTLN_RCmI"
+      "youtubeId": "QGQTLN_RCmI",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/5Mo67J5ZrSa7f5ASgL58SX",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Castillo+azul+Ricardo+Montaner"
     },
     {
       "id": "ricardo-montaner-dejame-llorar",
@@ -1187,7 +2083,10 @@
       "anio": 1990,
       "genero": "Balada",
       "duracionSeg": 312,
-      "youtubeId": "zhq9NHMsBiY"
+      "youtubeId": "zhq9NHMsBiY",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/3dH0WIQ1noUsRvA4OtHSrl",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Dejame+Llorar+Ricardo+Montaner"
     },
     {
       "id": "ricardo-montaner-el-poder-de-tu-amor",
@@ -1199,7 +2098,10 @@
       "anio": 1990,
       "genero": "Balada",
       "duracionSeg": 271,
-      "youtubeId": "psfZX15YiXo"
+      "youtubeId": "psfZX15YiXo",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/0ZtcWOJ5uiMxQCTP3RovTz",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=El+Poder+De+Tu+Amor+Ricardo+Montaner"
     },
     {
       "id": "ricardo-montaner-la-cima-del-cielo",
@@ -1211,7 +2113,10 @@
       "anio": 1990,
       "genero": "Balada",
       "duracionSeg": 258,
-      "youtubeId": "fBJekU6x92g"
+      "youtubeId": "fBJekU6x92g",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/3C9fAn3IgajBTwR274huch",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+Cima+del+Cielo+Ricardo+Montaner"
     },
     {
       "id": "ricardo-montaner-me-va-a-extranar",
@@ -1223,7 +2128,10 @@
       "anio": 1989,
       "genero": "Balada",
       "duracionSeg": 258,
-      "youtubeId": "AJXGjG9_ENI"
+      "youtubeId": "AJXGjG9_ENI",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/4Jk2iyv9FJcp3E5e50EfD6",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Me+Va+A+Extra%C3%B1ar+Ricardo+Montaner"
     },
     {
       "id": "ricardo-montaner-sera",
@@ -1235,7 +2143,10 @@
       "anio": 1990,
       "genero": "Balada",
       "duracionSeg": 238,
-      "youtubeId": "EZqyHvxYMLs"
+      "youtubeId": "EZqyHvxYMLs",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/1fDRrG6n3LcuzZcsQDEFhW",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Ser%C3%A1+Ricardo+Montaner"
     },
     {
       "id": "ricardo-montaner-tan-enamorados",
@@ -1247,19 +2158,10 @@
       "anio": 1990,
       "genero": "Balada",
       "duracionSeg": 290,
-      "youtubeId": "_eSOk4VLPQQ"
-    },
-    {
-      "id": "ricardo-montaner-tan-enamorados",
-      "spotifyUri": "spotify:track:3w0Py8gBJSU42rtbejwXXv",
-      "archivo": "ricardo-montaner-tan-enamorados.mp3",
-      "titulo": "Tan Enamorados",
-      "artista": "Ricardo Montaner",
-      "artistaId": "ricardo-montaner",
-      "anio": 1988,
-      "genero": "Balada",
-      "duracionSeg": 258,
-      "youtubeId": "_eSOk4VLPQQ"
+      "youtubeId": "_eSOk4VLPQQ",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/5kxol5m6MfiJgahqyzbDRH",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Tan+Enamorados+Ricardo+Montaner"
     },
     {
       "id": "ricky-martin-bella-she-s-all-i-ever-had",
@@ -1271,7 +2173,10 @@
       "anio": 1999,
       "genero": "Pop latino",
       "duracionSeg": 295,
-      "youtubeId": "nHZrqD2W83o"
+      "youtubeId": "nHZrqD2W83o",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/5u1BrOqDnQdguBbgoeeEf1",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Bella+%28She%27s+All+I+Ever+Had%29+Ricky+Martin"
     },
     {
       "id": "ricky-martin-disparo-al-corazon",
@@ -1283,7 +2188,10 @@
       "anio": 2015,
       "genero": "Pop latino",
       "duracionSeg": 230,
-      "youtubeId": "0U3SkZEBGDY"
+      "youtubeId": "0U3SkZEBGDY",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/5828oiHxe6DSSAuIrPSeVT",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Disparo+al+Coraz%C3%B3n+Ricky+Martin"
     },
     {
       "id": "ricky-martin-fuego-contra-fuego",
@@ -1295,7 +2203,10 @@
       "anio": 1991,
       "genero": "Pop latino",
       "duracionSeg": 254,
-      "youtubeId": "cpBPYcEegJo"
+      "youtubeId": "cpBPYcEegJo",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/6Sbzcag4QwyIRhMSpRmlLW",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Fuego+Contra+Fuego+Ricky+Martin"
     },
     {
       "id": "ricky-martin-fuego-de-noche-nieve-de-dia",
@@ -1307,7 +2218,10 @@
       "anio": 1995,
       "genero": "Pop latino",
       "duracionSeg": 336,
-      "youtubeId": "c0Ey7nVhdrU"
+      "youtubeId": "c0Ey7nVhdrU",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/1f6XyjXx6wUb7zdk9JWzl9",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Fuego+de+Noche%2C+Nieve+de+D%C3%ADa+Ricky+Martin"
     },
     {
       "id": "ricky-martin-la-bomba",
@@ -1319,7 +2233,10 @@
       "anio": 1998,
       "genero": "Pop latino",
       "duracionSeg": 275,
-      "youtubeId": "ovgJBHkBDYA"
+      "youtubeId": "ovgJBHkBDYA",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/2IAtnd4UG52HQP9Rwart5h",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+Bomba+Ricky+Martin"
     },
     {
       "id": "ricky-martin-livin-la-vida-loca",
@@ -1331,19 +2248,10 @@
       "anio": 1999,
       "genero": "Pop latino",
       "duracionSeg": 243,
-      "youtubeId": "CN5hQOI__10"
-    },
-    {
-      "id": "ricky-martin-livin-la-vida-loca",
-      "spotifyUri": "spotify:track:4Yq7WIbdjwx4H7JR6Bf3nZ",
-      "archivo": "ricky-martin-livin-la-vida-loca.mp3",
-      "titulo": "Livin' la Vida Loca",
-      "artista": "Ricky Martin",
-      "artistaId": "ricky-martin",
-      "anio": 1999,
-      "genero": "Pop latino",
-      "duracionSeg": 243,
-      "youtubeId": "CN5hQOI__10"
+      "youtubeId": "CN5hQOI__10",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/0Ph6L4l8dYUuXFmb71Ajnd",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Livin%27+la+Vida+Loca+Ricky+Martin"
     },
     {
       "id": "ricky-martin-maria",
@@ -1355,7 +2263,10 @@
       "anio": 1995,
       "genero": "Pop latino",
       "duracionSeg": 263,
-      "youtubeId": "ctQ4zbiF97Y"
+      "youtubeId": "ctQ4zbiF97Y",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/0QQHPRbgLJJ5XNzJV1l9BW",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Mar%C3%ADa+Ricky+Martin"
     },
     {
       "id": "ricky-martin-no-importa-la-distancia-go-the-distance",
@@ -1367,7 +2278,10 @@
       "anio": 1998,
       "genero": "Pop latino",
       "duracionSeg": 291,
-      "youtubeId": "m-xSw_--FBk"
+      "youtubeId": "m-xSw_--FBk",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/4QKkCh2wn5iTdws70W9XaR",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=No+Importa+la+Distancia+%28Go+the+Distance%29+Ricky+Martin"
     },
     {
       "id": "ricky-martin-pegate",
@@ -1379,7 +2293,10 @@
       "anio": 2006,
       "genero": "Pop latino",
       "duracionSeg": 191,
-      "youtubeId": "EntGHLWGpSc"
+      "youtubeId": "EntGHLWGpSc",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/2pq667SGzWpbQ7yzhOHKRL",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=P%C3%A9gate+Ricky+Martin"
     },
     {
       "id": "ricky-martin-she-bangs",
@@ -1391,7 +2308,10 @@
       "anio": 2000,
       "genero": "Pop latino",
       "duracionSeg": 281,
-      "youtubeId": "umz9Ov_Y-3Y"
+      "youtubeId": "umz9Ov_Y-3Y",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/1uPrIHgYztXSkkcts9jet8",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=She+Bangs+Ricky+Martin"
     },
     {
       "id": "ricky-martin-tal-vez",
@@ -1403,7 +2323,10 @@
       "anio": 2003,
       "genero": "Pop latino",
       "duracionSeg": 279,
-      "youtubeId": "FG4LfsL93qw"
+      "youtubeId": "FG4LfsL93qw",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/2VspVkHity8i4H9jammhhR",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Tal+Vez+Ricky+Martin"
     },
     {
       "id": "ricky-martin-te-extrano-te-olvido-te-amo",
@@ -1415,7 +2338,10 @@
       "anio": 1995,
       "genero": "Pop latino",
       "duracionSeg": 279,
-      "youtubeId": "GORzuKJVeas"
+      "youtubeId": "GORzuKJVeas",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/4S1bYWrLOC8smuy8kJzxKQ",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Te+Extra%C3%B1o%2C+Te+Olvido%2C+Te+Amo+Ricky+Martin"
     },
     {
       "id": "ricky-martin-volveras",
@@ -1427,7 +2353,10 @@
       "anio": 1995,
       "genero": "Pop latino",
       "duracionSeg": 290,
-      "youtubeId": "Wyj4ZYFVgrI"
+      "youtubeId": "Wyj4ZYFVgrI",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/0HBBLo3stGC04YBtVb43fG",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Volveras+Ricky+Martin"
     },
     {
       "id": "ricky-martin-vuelve",
@@ -1439,7 +2368,10 @@
       "anio": 1998,
       "genero": "Pop latino",
       "duracionSeg": 308,
-      "youtubeId": "Ff4JCT8sUHI"
+      "youtubeId": "Ff4JCT8sUHI",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/3OK8WgNRmp4F3ahXe6XX6l",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Vuelve+Ricky+Martin"
     },
     {
       "id": "ricky-martin-a-medio-vivir",
@@ -1451,7 +2383,10 @@
       "anio": 1995,
       "genero": "Pop latino",
       "duracionSeg": 232,
-      "youtubeId": "55n93nKRM2A"
+      "youtubeId": "55n93nKRM2A",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/3gJzqwjF3Yjl4OAZJVG0yx",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=A+Medio+Vivir+Ricky+Martin"
     },
     {
       "id": "ricky-martin-tu-recuerdo",
@@ -1463,7 +2398,10 @@
       "anio": 2006,
       "genero": "Pop latino",
       "duracionSeg": 248,
-      "youtubeId": "tTTtGOuGB_g"
+      "youtubeId": "tTTtGOuGB_g",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/61hJK3EfAd1LDk7x5OrCTc",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Tu+Recuerdo+Ricky+Martin"
     },
     {
       "id": "ricky-martin-asignatura-pendiente",
@@ -1475,7 +2413,10 @@
       "anio": 2003,
       "genero": "Pop latino",
       "duracionSeg": 227,
-      "youtubeId": "VLPFpU_8UR8"
+      "youtubeId": "VLPFpU_8UR8",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/3bAzutmPObxOD3n49s1TEj",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Asignatura+Pendiente+Ricky+Martin"
     },
     {
       "id": "ricky-martin-vente-pa-ca",
@@ -1487,7 +2428,10 @@
       "anio": 2016,
       "genero": "Pop latino",
       "duracionSeg": 259,
-      "youtubeId": "iOe6dI2JhgU"
+      "youtubeId": "iOe6dI2JhgU",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/7DM4BPaS7uofFul3ywMe46",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Vente+Pa%27+Ca+Ricky+Martin"
     },
     {
       "id": "ricky-martin-la-mordidita",
@@ -1499,7 +2443,10 @@
       "anio": 2015,
       "genero": "Pop latino",
       "duracionSeg": 212,
-      "youtubeId": "PnyelXDBBnQ"
+      "youtubeId": "PnyelXDBBnQ",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/00i0O74dXdaKKdCrqHnfXm",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+Mordidita+Ricky+Martin"
     },
     {
       "id": "rocio-durcal-la-gata-bajo-la-lluvia",
@@ -1511,7 +2458,10 @@
       "anio": 1981,
       "genero": "Ranchera",
       "duracionSeg": 219,
-      "youtubeId": "A7c3n1uLpoQ"
+      "youtubeId": "A7c3n1uLpoQ",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/2kfSFdq2h0xLXq01em1zc7",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+Gata+Bajo+la+Lluvia+Roc%C3%ADo+D%C3%BArcal"
     },
     {
       "id": "romeo-santos-eres-mia",
@@ -1523,7 +2473,10 @@
       "anio": 2014,
       "genero": "Bachata",
       "duracionSeg": 251,
-      "youtubeId": "vY_3YrKtUUE"
+      "youtubeId": "vY_3YrKtUUE",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/6I86RF3odBlcuZA9Vfjzeq",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Eres+M%C3%ADa+Romeo+Santos"
     },
     {
       "id": "romeo-santos-imitadora",
@@ -1535,7 +2488,10 @@
       "anio": 2017,
       "genero": "Bachata",
       "duracionSeg": 235,
-      "youtubeId": "mhHqonzsuoA"
+      "youtubeId": "mhHqonzsuoA",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/6r46lnXFbE9fr2d3KNaGbe",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Imitadora+Romeo+Santos"
     },
     {
       "id": "romeo-santos-inocente",
@@ -1547,7 +2503,10 @@
       "anio": 2014,
       "genero": "Bachata",
       "duracionSeg": 236,
-      "youtubeId": "mLwwyCKZZdk"
+      "youtubeId": "mLwwyCKZZdk",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/6rXvMpWJbTyhSrVWye7jPE",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Inocente+Romeo+Santos"
     },
     {
       "id": "romeo-santos-propuesta-indecente",
@@ -1559,7 +2518,24 @@
       "anio": 2014,
       "genero": "Bachata",
       "duracionSeg": 235,
-      "youtubeId": "PYDKDbZr4BU"
+      "youtubeId": "PYDKDbZr4BU",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/5PycBIeabfvX3n9ILG7Vrv",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Propuesta+Indecente+Romeo+Santos"
+    },
+    {
+      "id": "rosalia-la-perla",
+      "spotifyUri": "spotify:track:4oVO4fGNRRvEn0CRuFO4qv",
+      "titulo": "La Perla",
+      "artista": "ROSALÍA, Yahritza Y Su Esencia",
+      "artistaId": "rosalia",
+      "anio": 2025,
+      "genero": "Pop latino",
+      "estilo": "pop",
+      "duracionSeg": 196,
+      "youtubeId": "GkTWxDB21cA",
+      "spotifyUrl": "https://open.spotify.com/track/4oVO4fGNRRvEn0CRuFO4qv",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+Perla+ROSAL%C3%8DA"
     },
     {
       "id": "selena-amor-prohibido",
@@ -1571,7 +2547,10 @@
       "anio": 1994,
       "genero": "Tejano",
       "duracionSeg": 173,
-      "youtubeId": "dvfZ95ueOcQ"
+      "youtubeId": "dvfZ95ueOcQ",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/2cjiRQZu9V17rJZkvMuT1J",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Amor+Prohibido+Selena"
     },
     {
       "id": "shakira-antologia",
@@ -1583,7 +2562,10 @@
       "anio": 1995,
       "genero": "Pop latino",
       "duracionSeg": 254,
-      "youtubeId": "jnGVm4h8jQk"
+      "youtubeId": "jnGVm4h8jQk",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/0KAqMRUSZwzG3dZLdDA4eH",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Antolog%C3%ADa+Shakira"
     },
     {
       "id": "shakira-ciega-sordomuda",
@@ -1595,7 +2577,10 @@
       "anio": 1998,
       "genero": "Pop latino",
       "duracionSeg": 268,
-      "youtubeId": "B3gbisdtJnA"
+      "youtubeId": "B3gbisdtJnA",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/7jxHeJLVpnP7S08JFF4GBi",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Ciega%2C+Sordomuda+Shakira"
     },
     {
       "id": "shakira-dia-de-enero",
@@ -1607,7 +2592,38 @@
       "anio": 2005,
       "genero": "Pop latino",
       "duracionSeg": 174,
-      "youtubeId": "BPidLpADlaM"
+      "youtubeId": "BPidLpADlaM",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/2u24GtkbktY3HB3souJdNY",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=D%C3%ADa+de+Enero+Shakira"
+    },
+    {
+      "id": "shakira-donde-estan-los-ladrones",
+      "spotifyUri": "spotify:track:2nSd3kBslXIbBAdrmqvKM6",
+      "titulo": "Dónde Están los Ladrones",
+      "artista": "Shakira",
+      "artistaId": "shakira",
+      "anio": 1998,
+      "genero": "Pop latino",
+      "estilo": "pop",
+      "duracionSeg": 193,
+      "youtubeId": "TX2vFXhFtNY",
+      "spotifyUrl": "https://open.spotify.com/track/2nSd3kBslXIbBAdrmqvKM6",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=D%C3%B3nde+Est%C3%A1n+los+Ladrones+Shakira"
+    },
+    {
+      "id": "shakira-estoy-aqui",
+      "spotifyUri": "spotify:track:4M1lEbqPzlEw1JYWB6aE7K",
+      "titulo": "Estoy Aquí",
+      "artista": "Shakira",
+      "artistaId": "shakira",
+      "anio": 1995,
+      "genero": "Pop latino",
+      "estilo": "pop",
+      "duracionSeg": 232,
+      "youtubeId": "NmJHH026X0c",
+      "spotifyUrl": "https://open.spotify.com/track/4M1lEbqPzlEw1JYWB6aE7K",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Estoy+Aqu%C3%AD+Shakira"
     },
     {
       "id": "shakira-loba",
@@ -1619,7 +2635,10 @@
       "anio": 2009,
       "genero": "Pop latino",
       "duracionSeg": 189,
-      "youtubeId": "IJhNb-7eyZU"
+      "youtubeId": "IJhNb-7eyZU",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/30XvfCUPHSK2rzxmPlJGFf",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Loba+Shakira"
     },
     {
       "id": "shakira-me-enamore",
@@ -1631,7 +2650,10 @@
       "anio": 2017,
       "genero": "Pop latino",
       "duracionSeg": 227,
-      "youtubeId": "sPTn0QEhxds"
+      "youtubeId": "sPTn0QEhxds",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/4qknM1pQz53QOyfDVTjcM9",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Me+Enamor%C3%A9+Shakira"
     },
     {
       "id": "shakira-si-te-vas",
@@ -1643,7 +2665,10 @@
       "anio": 1998,
       "genero": "Pop latino",
       "duracionSeg": 210,
-      "youtubeId": "Ea655Ji3kKE"
+      "youtubeId": "Ea655Ji3kKE",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/7Apo6o7oxgFyXaSmdx6NHN",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Si+Te+Vas+Shakira"
     },
     {
       "id": "shakira-la-tortura",
@@ -1655,7 +2680,10 @@
       "anio": 2005,
       "genero": "Pop latino",
       "duracionSeg": 216,
-      "youtubeId": "Dsp_8Lm1eSk"
+      "youtubeId": "Dsp_8Lm1eSk",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/53AafWSzYsiJKnAtJTUB5f",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+Tortura+Shakira"
     },
     {
       "id": "shakira-chantaje",
@@ -1667,7 +2695,38 @@
       "anio": 2017,
       "genero": "Pop latino",
       "duracionSeg": 196,
-      "youtubeId": "6Mgqbai3fKo"
+      "youtubeId": "6Mgqbai3fKo",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/6mICuAdrwEjh6Y6lroV2Kg",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Chantaje+Shakira"
+    },
+    {
+      "id": "sin-bandera-entra-en-mi-vida",
+      "spotifyUri": "spotify:track:2h0iSG7htO0V4IvuwbTBf3",
+      "titulo": "Entra en Mi Vida",
+      "artista": "Sin Bandera",
+      "artistaId": "sin-bandera",
+      "anio": 2001,
+      "genero": "Balada",
+      "estilo": "baladas",
+      "duracionSeg": 249,
+      "youtubeId": "-hoZpSoKAYE",
+      "spotifyUrl": "https://open.spotify.com/track/2h0iSG7htO0V4IvuwbTBf3",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Entra+en+Mi+Vida+Sin+Bandera"
+    },
+    {
+      "id": "sin-bandera-mientes-tan-bien",
+      "spotifyUri": "spotify:track:072YgF7J2clpY8DsWOpEri",
+      "titulo": "Mientes Tan Bien",
+      "artista": "Sin Bandera",
+      "artistaId": "sin-bandera",
+      "anio": 2003,
+      "genero": "Balada",
+      "estilo": "baladas",
+      "duracionSeg": 228,
+      "youtubeId": "tg7QRlINFgQ",
+      "spotifyUrl": "https://open.spotify.com/track/072YgF7J2clpY8DsWOpEri",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Mientes+Tan+Bien+Sin+Bandera"
     },
     {
       "id": "sin-bandera-un-buen-perdedor",
@@ -1679,7 +2738,10 @@
       "anio": 2006,
       "genero": "Balada",
       "duracionSeg": 285,
-      "youtubeId": "FwUQXuUDJwY"
+      "youtubeId": "FwUQXuUDJwY",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/71jY5MXZdNEubg8NLfml6i",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Un+Buen+Perdedor+Sin+Bandera"
     },
     {
       "id": "sin-bandera-y-llegaste-tu",
@@ -1691,7 +2753,10 @@
       "anio": 2007,
       "genero": "Balada",
       "duracionSeg": 232,
-      "youtubeId": "4pTZZNHbTt8"
+      "youtubeId": "4pTZZNHbTt8",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/3q3IPoBuJs4d6iz70qvzT4",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Y+Llegaste+T%C3%BA+Sin+Bandera"
     },
     {
       "id": "thalia-a-quien-le-importa",
@@ -1703,7 +2768,10 @@
       "anio": 2002,
       "genero": "Pop latino",
       "duracionSeg": 226,
-      "youtubeId": "s0MG5mdwweU"
+      "youtubeId": "s0MG5mdwweU",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/375m9HRyizKh54o7ounCtW",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=A+Quien+Le+Importa+Thalia"
     },
     {
       "id": "thalia-no-me-acuerdo",
@@ -1715,7 +2783,24 @@
       "anio": 2018,
       "genero": "Pop latino",
       "duracionSeg": 218,
-      "youtubeId": "iQEVguV71sI"
+      "youtubeId": "iQEVguV71sI",
+      "estilo": "pop",
+      "spotifyUrl": "https://open.spotify.com/track/1G586ld1gbaECg4Bc6w40O",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=No+Me+Acuerdo+Thalia"
+    },
+    {
+      "id": "xuxa-ilarie",
+      "spotifyUri": "spotify:track:4P1mfEe5CVBz5htKz8okjo",
+      "titulo": "Ilarié",
+      "artista": "Xuxa",
+      "artistaId": "xuxa",
+      "anio": 1990,
+      "genero": "Pop latino",
+      "estilo": "pop",
+      "duracionSeg": 299,
+      "youtubeId": "KxbjOuRJeWc",
+      "spotifyUrl": "https://open.spotify.com/track/4P1mfEe5CVBz5htKz8okjo",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Ilari%C3%A9+Xuxa"
     },
     {
       "id": "yuridia-ya-te-olvide",
@@ -1727,7 +2812,10 @@
       "anio": 2011,
       "genero": "Balada",
       "duracionSeg": 211,
-      "youtubeId": "uMLuLLCXXx4"
+      "youtubeId": "uMLuLLCXXx4",
+      "estilo": "baladas",
+      "spotifyUrl": "https://open.spotify.com/track/4FsVB8msXzmemjJdTKUoal",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Ya+Te+Olvid%C3%A9+Yuridia"
     }
   ]
 }

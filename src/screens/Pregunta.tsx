@@ -3,7 +3,7 @@ import type { Config, Turno } from '../types'
 import { Cabecera } from '../components/Cabecera'
 import { Cruz, Tilde } from '../components/Iconos'
 
-const NOMBRE_CATEGORIA = { anio: 'historia', artista: 'la banda', genero: 'género' }
+const NOMBRE_CATEGORIA = { anio: 'Del año del tema', artista: 'Sobre quien canta', geografia: 'Geografía', genero: 'Género' }
 
 interface Props {
   config: Config

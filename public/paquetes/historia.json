@@ -44,6 +44,50 @@
           "San Lorenzo",
           "Rosario Central"
         ]
+      },
+      {
+        "id": "1973-chile",
+        "dificultad": 2,
+        "pregunta": "¿Qué presidente fue derrocado en Chile en septiembre?",
+        "correcta": "Salvador Allende",
+        "incorrectas": [
+          "Eduardo Frei",
+          "Jorge Alessandri",
+          "Ricardo Lagos"
+        ]
+      },
+      {
+        "id": "1973-peron-asume",
+        "dificultad": 3,
+        "pregunta": "¿Qué día asumió Perón su tercera presidencia?",
+        "correcta": "12 de octubre",
+        "incorrectas": [
+          "25 de mayo",
+          "1 de julio",
+          "17 de octubre"
+        ]
+      },
+      {
+        "id": "1973-dark-side",
+        "dificultad": 2,
+        "pregunta": "¿Qué banda lanzó \"The Dark Side of the Moon\"?",
+        "correcta": "Pink Floyd",
+        "incorrectas": [
+          "Led Zeppelin",
+          "The Who",
+          "Genesis"
+        ]
+      },
+      {
+        "id": "1973-sui-generis",
+        "dificultad": 3,
+        "pregunta": "¿Qué disco de Sui Generis salió ese año?",
+        "correcta": "Confesiones de invierno",
+        "incorrectas": [
+          "Vida",
+          "Pequeñas anécdotas sobre las instituciones",
+          "Adiós Sui Generis"
+        ]
       }
     ],
     "1978": [
@@ -100,6 +144,39 @@
           "Lorenzo Sigaut",
           "Roberto Alemann",
           "Celestino Rodrigo"
+        ]
+      },
+      {
+        "id": "1978-juan-pablo",
+        "dificultad": 2,
+        "pregunta": "¿Qué Papa polaco fue elegido en octubre?",
+        "correcta": "Juan Pablo II",
+        "incorrectas": [
+          "Juan Pablo I",
+          "Pablo VI",
+          "Benedicto XVI"
+        ]
+      },
+      {
+        "id": "1978-seru",
+        "dificultad": 2,
+        "pregunta": "¿Qué banda formaron Charly García y David Lebón?",
+        "correcta": "Serú Girán",
+        "incorrectas": [
+          "La Máquina de Hacer Pájaros",
+          "Sui Generis",
+          "Polifemo"
+        ]
+      },
+      {
+        "id": "1978-probeta",
+        "dificultad": 3,
+        "pregunta": "¿En qué país nació el primer bebé de probeta?",
+        "correcta": "Inglaterra",
+        "incorrectas": [
+          "Estados Unidos",
+          "Francia",
+          "Suecia"
         ]
       }
     ],
@@ -168,6 +245,28 @@
           "Teatro x la Identidad",
           "Teatro de la Libertad",
           "Teatro del Pueblo Joven"
+        ]
+      },
+      {
+        "id": "1981-diana",
+        "dificultad": 2,
+        "pregunta": "¿Con quién se casó el príncipe Carlos en julio?",
+        "correcta": "Diana Spencer",
+        "incorrectas": [
+          "Camilla Parker Bowles",
+          "Sarah Ferguson",
+          "Grace Kelly"
+        ]
+      },
+      {
+        "id": "1981-mtv",
+        "dificultad": 2,
+        "pregunta": "¿Qué canal de videos musicales empezó a transmitir en Estados Unidos?",
+        "correcta": "MTV",
+        "incorrectas": [
+          "VH1",
+          "MuchMusic",
+          "HBO"
         ]
       }
     ],
@@ -248,6 +347,17 @@
           "Bélgica",
           "Hungría"
         ]
+      },
+      {
+        "id": "1982-thriller",
+        "dificultad": 2,
+        "pregunta": "¿Qué disco, el más vendido de la historia, salió en noviembre?",
+        "correcta": "Thriller",
+        "incorrectas": [
+          "Bad",
+          "Like a Virgin",
+          "Purple Rain"
+        ]
       }
     ],
     "1983": [
@@ -326,6 +436,17 @@
           "River Plate",
           "San Lorenzo",
           "Independiente"
+        ]
+      },
+      {
+        "id": "1983-madonna",
+        "dificultad": 2,
+        "pregunta": "¿Qué cantante lanzó su primer disco, con su propio nombre?",
+        "correcta": "Madonna",
+        "incorrectas": [
+          "Cyndi Lauper",
+          "Whitney Houston",
+          "Janet Jackson"
         ]
       }
     ],
@@ -406,6 +527,17 @@
           "Manuel Puig",
           "Ernesto Sabato"
         ]
+      },
+      {
+        "id": "1984-los-angeles",
+        "dificultad": 2,
+        "pregunta": "¿En qué ciudad fueron los Juegos Olímpicos boicoteados por la Unión Soviética?",
+        "correcta": "Los Ángeles",
+        "incorrectas": [
+          "Moscú",
+          "Seúl",
+          "Barcelona"
+        ]
       }
     ],
     "1985": [
@@ -473,6 +605,28 @@
           "Bernardo Grinspun",
           "Domingo Cavallo",
           "Juan Carlos Pugliese"
+        ]
+      },
+      {
+        "id": "1985-live-aid",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llamó el gran recital benéfico de julio en Londres y Filadelfia?",
+        "correcta": "Live Aid",
+        "incorrectas": [
+          "Woodstock",
+          "Band Aid",
+          "Concierto para Bangladés"
+        ]
+      },
+      {
+        "id": "1985-terremoto",
+        "dificultad": 2,
+        "pregunta": "¿Qué capital sufrió un gran terremoto en septiembre?",
+        "correcta": "Ciudad de México",
+        "incorrectas": [
+          "Santiago de Chile",
+          "Lima",
+          "Bogotá"
         ]
       }
     ],
@@ -845,6 +999,17 @@
           "Cerca del 100%",
           "Cerca del 500%"
         ]
+      },
+      {
+        "id": "1989-muro",
+        "dificultad": 2,
+        "pregunta": "¿En qué ciudad cayó el muro en noviembre?",
+        "correcta": "Berlín",
+        "incorrectas": [
+          "Moscú",
+          "Varsovia",
+          "Praga"
+        ]
       }
     ],
     "1990": [
@@ -1036,6 +1201,17 @@
           "Juan Manuel Casella",
           "Carlos Ruckauf"
         ]
+      },
+      {
+        "id": "1991-urss",
+        "dificultad": 2,
+        "pregunta": "¿Qué país dejó de existir en diciembre?",
+        "correcta": "La Unión Soviética",
+        "incorrectas": [
+          "Checoslovaquia",
+          "Alemania Oriental",
+          "Rodesia"
+        ]
       }
     ],
     "1992": [
@@ -1205,6 +1381,17 @@
           "Erman González",
           "José Luis Machinea"
         ]
+      },
+      {
+        "id": "1993-maastricht",
+        "dificultad": 3,
+        "pregunta": "¿Qué bloque nació formalmente en noviembre con el Tratado de Maastricht?",
+        "correcta": "La Unión Europea",
+        "incorrectas": [
+          "La OTAN",
+          "El Mercosur",
+          "La ASEAN"
+        ]
       }
     ],
     "1994": [
@@ -1283,6 +1470,17 @@
           "Primer Ministro",
           "Ministro Coordinador",
           "Secretario General de la Presidencia"
+        ]
+      },
+      {
+        "id": "1994-mandela",
+        "dificultad": 2,
+        "pregunta": "¿Quién asumió como primer presidente negro de Sudáfrica?",
+        "correcta": "Nelson Mandela",
+        "incorrectas": [
+          "Desmond Tutu",
+          "Thabo Mbeki",
+          "Jacob Zuma"
         ]
       }
     ],
@@ -1453,6 +1651,17 @@
           "Ráfaga Rocío",
           "Karina"
         ]
+      },
+      {
+        "id": "1996-dolly",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llamó la oveja que fue el primer mamífero clonado?",
+        "correcta": "Dolly",
+        "incorrectas": [
+          "Molly",
+          "Polly",
+          "Lassie"
+        ]
       }
     ],
     "1997": [
@@ -1531,6 +1740,17 @@
           "Eduardo Bauzá",
           "Carlos Corach",
           "Alberto Kohan"
+        ]
+      },
+      {
+        "id": "1997-lady-di",
+        "dificultad": 2,
+        "pregunta": "¿En qué ciudad murió Lady Di en agosto?",
+        "correcta": "París",
+        "incorrectas": [
+          "Londres",
+          "Roma",
+          "Mónaco"
         ]
       }
     ],
@@ -3610,6 +3830,17 @@
           "Arsenal",
           "Vélez Sarsfield"
         ]
+      },
+      {
+        "id": "2013-mandela-muere",
+        "dificultad": 2,
+        "pregunta": "¿Qué ex presidente de Sudáfrica murió en diciembre?",
+        "correcta": "Nelson Mandela",
+        "incorrectas": [
+          "Desmond Tutu",
+          "F. W. de Klerk",
+          "Thabo Mbeki"
+        ]
       }
     ],
     "2014": [
@@ -4227,6 +4458,17 @@
           "Cuarto",
           "Campeón"
         ]
+      },
+      {
+        "id": "2019-notre-dame",
+        "dificultad": 2,
+        "pregunta": "¿Qué catedral famosa se incendió en abril?",
+        "correcta": "Notre Dame de París",
+        "incorrectas": [
+          "La Sagrada Familia",
+          "San Pablo de Londres",
+          "La Catedral de Colonia"
+        ]
       }
     ],
     "2020": [
@@ -4295,6 +4537,28 @@
           "Agustín Rossi",
           "Marcos Peña"
         ]
+      },
+      {
+        "id": "2020-kobe",
+        "dificultad": 2,
+        "pregunta": "¿Qué estrella de la NBA murió en un accidente de helicóptero en enero?",
+        "correcta": "Kobe Bryant",
+        "incorrectas": [
+          "Michael Jordan",
+          "Shaquille O'Neal",
+          "LeBron James"
+        ]
+      },
+      {
+        "id": "2020-tokio",
+        "dificultad": 2,
+        "pregunta": "¿Qué Juegos Olímpicos se postergaron un año por la pandemia?",
+        "correcta": "Tokio",
+        "incorrectas": [
+          "París",
+          "Río de Janeiro",
+          "Pekín"
+        ]
       }
     ],
     "2021": [
@@ -4362,6 +4626,28 @@
           "Franco Armani",
           "Sergio Romero",
           "Juan Musso"
+        ]
+      },
+      {
+        "id": "2021-maracana",
+        "dificultad": 2,
+        "pregunta": "¿En qué estadio ganó Argentina la final de la Copa América?",
+        "correcta": "Maracaná",
+        "incorrectas": [
+          "Morumbí",
+          "Monumental",
+          "Mineirão"
+        ]
+      },
+      {
+        "id": "2021-psg",
+        "dificultad": 2,
+        "pregunta": "¿A qué club pasó Messi en agosto?",
+        "correcta": "Paris Saint-Germain",
+        "incorrectas": [
+          "Manchester City",
+          "Inter Miami",
+          "Juventus"
         ]
       }
     ],
@@ -4442,6 +4728,17 @@
           "Nicolás Otamendi",
           "Rodrigo De Paul"
         ]
+      },
+      {
+        "id": "2024-paris",
+        "dificultad": 2,
+        "pregunta": "¿En qué ciudad se hicieron los Juegos Olímpicos?",
+        "correcta": "París",
+        "incorrectas": [
+          "Los Ángeles",
+          "Tokio",
+          "Madrid"
+        ]
       }
     ],
     "2026": [
@@ -4487,6 +4784,1400 @@
           "Pekín",
           "Sochi",
           "Salt Lake City"
+        ]
+      },
+      {
+        "id": "2026-bad-bunny",
+        "dificultad": 2,
+        "pregunta": "¿Qué cantante hizo el show del entretiempo del Super Bowl en febrero?",
+        "correcta": "Bad Bunny",
+        "incorrectas": [
+          "Daddy Yankee",
+          "Ozuna",
+          "Ricky Martin"
+        ]
+      },
+      {
+        "id": "2026-azteca",
+        "dificultad": 2,
+        "pregunta": "¿En qué estadio se jugó el partido inaugural del Mundial?",
+        "correcta": "Estadio Azteca",
+        "incorrectas": [
+          "MetLife Stadium",
+          "SoFi Stadium",
+          "BC Place"
+        ]
+      },
+      {
+        "id": "2026-metlife",
+        "dificultad": 3,
+        "pregunta": "¿En qué estadio se jugó la final del Mundial?",
+        "correcta": "MetLife Stadium",
+        "incorrectas": [
+          "Estadio Azteca",
+          "SoFi Stadium",
+          "AT&T Stadium"
+        ]
+      },
+      {
+        "id": "2026-anfitrion-final",
+        "dificultad": 3,
+        "pregunta": "¿En qué país de los tres organizadores se jugó la mayoría de los partidos del Mundial?",
+        "correcta": "Estados Unidos",
+        "incorrectas": [
+          "México",
+          "Canadá",
+          "Se repartieron en partes iguales"
+        ]
+      }
+    ],
+    "1963": [
+      {
+        "id": "1963-illia",
+        "dificultad": 2,
+        "pregunta": "¿Quién ganó las elecciones presidenciales de julio?",
+        "correcta": "Arturo Illia",
+        "incorrectas": [
+          "Arturo Frondizi",
+          "José María Guido",
+          "Ricardo Balbín"
+        ]
+      },
+      {
+        "id": "1963-kennedy",
+        "dificultad": 1,
+        "pregunta": "¿Qué presidente de Estados Unidos fue asesinado en Dallas en noviembre?",
+        "correcta": "John F. Kennedy",
+        "incorrectas": [
+          "Dwight Eisenhower",
+          "Lyndon Johnson",
+          "Richard Nixon"
+        ]
+      },
+      {
+        "id": "1963-libertadores",
+        "dificultad": 3,
+        "pregunta": "¿Contra qué equipo perdió Boca la final de la Copa Libertadores?",
+        "correcta": "Santos",
+        "incorrectas": [
+          "Peñarol",
+          "Nacional",
+          "Palmeiras"
+        ]
+      },
+      {
+        "id": "1963-beatles",
+        "dificultad": 2,
+        "pregunta": "¿Qué banda inglesa sacó su primer disco, \"Please Please Me\"?",
+        "correcta": "The Beatles",
+        "incorrectas": [
+          "The Rolling Stones",
+          "The Who",
+          "The Kinks"
+        ]
+      },
+      {
+        "id": "1963-pablo-vi",
+        "dificultad": 2,
+        "pregunta": "¿Qué Papa fue elegido en junio?",
+        "correcta": "Pablo VI",
+        "incorrectas": [
+          "Juan XXIII",
+          "Juan Pablo I",
+          "Pío XII"
+        ]
+      },
+      {
+        "id": "1963-sueno",
+        "dificultad": 2,
+        "pregunta": "¿Quién dio el discurso \"Tengo un sueño\" en Washington?",
+        "correcta": "Martin Luther King",
+        "incorrectas": [
+          "Malcolm X",
+          "John F. Kennedy",
+          "Nelson Mandela"
+        ]
+      },
+      {
+        "id": "1963-tereshkova",
+        "dificultad": 3,
+        "pregunta": "¿De qué país era la primera mujer que viajó al espacio?",
+        "correcta": "Unión Soviética",
+        "incorrectas": [
+          "Estados Unidos",
+          "Francia",
+          "China"
+        ]
+      },
+      {
+        "id": "1963-asuncion-illia",
+        "dificultad": 3,
+        "pregunta": "¿Qué día asumió Illia la presidencia?",
+        "correcta": "12 de octubre",
+        "incorrectas": [
+          "25 de mayo",
+          "9 de julio",
+          "10 de diciembre"
+        ]
+      }
+    ],
+    "1966": [
+      {
+        "id": "1966-ongania",
+        "dificultad": 2,
+        "pregunta": "¿Quién encabezó el golpe que derrocó a Illia en junio?",
+        "correcta": "Juan Carlos Onganía",
+        "incorrectas": [
+          "Alejandro Lanusse",
+          "Roberto Levingston",
+          "Pedro Aramburu"
+        ]
+      },
+      {
+        "id": "1966-bastones",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se conoce el desalojo violento de facultades de la UBA en julio?",
+        "correcta": "La Noche de los Bastones Largos",
+        "incorrectas": [
+          "La Noche de los Lápices",
+          "El Cordobazo",
+          "La Semana Trágica"
+        ]
+      },
+      {
+        "id": "1966-rattin",
+        "dificultad": 3,
+        "pregunta": "¿Qué capitán argentino fue expulsado ante Inglaterra en el Mundial?",
+        "correcta": "Antonio Rattín",
+        "incorrectas": [
+          "Silvio Marzolini",
+          "Ermindo Onega",
+          "Roberto Perfumo"
+        ]
+      },
+      {
+        "id": "1966-mundial",
+        "dificultad": 2,
+        "pregunta": "¿Qué selección ganó el Mundial?",
+        "correcta": "Inglaterra",
+        "incorrectas": [
+          "Alemania Federal",
+          "Portugal",
+          "Brasil"
+        ]
+      },
+      {
+        "id": "1966-beatles-ultimo",
+        "dificultad": 3,
+        "pregunta": "¿En qué ciudad dieron los Beatles su último concierto con entradas pagas?",
+        "correcta": "San Francisco",
+        "incorrectas": [
+          "Londres",
+          "Nueva York",
+          "Liverpool"
+        ]
+      },
+      {
+        "id": "1966-condor",
+        "dificultad": 3,
+        "pregunta": "¿Dónde aterrizó el avión desviado en el Operativo Cóndor de septiembre?",
+        "correcta": "Islas Malvinas",
+        "incorrectas": [
+          "Montevideo",
+          "Tierra del Fuego",
+          "Islas Georgias"
+        ]
+      },
+      {
+        "id": "1966-wembley",
+        "dificultad": 2,
+        "pregunta": "¿En qué estadio se jugó la final del Mundial?",
+        "correcta": "Wembley",
+        "incorrectas": [
+          "Old Trafford",
+          "Anfield",
+          "Highbury"
+        ]
+      },
+      {
+        "id": "1966-mao",
+        "dificultad": 2,
+        "pregunta": "¿Qué líder lanzó la Revolución Cultural?",
+        "correcta": "Mao Zedong",
+        "incorrectas": [
+          "Deng Xiaoping",
+          "Zhou Enlai",
+          "Chiang Kai-shek"
+        ]
+      }
+    ],
+    "1969": [
+      {
+        "id": "1969-cordobazo",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llamó la gran protesta obrera y estudiantil de mayo en Córdoba?",
+        "correcta": "El Cordobazo",
+        "incorrectas": [
+          "El Rosariazo",
+          "El Viborazo",
+          "El Mendozazo"
+        ]
+      },
+      {
+        "id": "1969-luna",
+        "dificultad": 1,
+        "pregunta": "¿Qué misión llevó por primera vez a seres humanos a la Luna?",
+        "correcta": "Apolo 11",
+        "incorrectas": [
+          "Apolo 13",
+          "Géminis 4",
+          "Vostok 1"
+        ]
+      },
+      {
+        "id": "1969-woodstock",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llamó el famoso festival de rock de agosto en Estados Unidos?",
+        "correcta": "Woodstock",
+        "incorrectas": [
+          "Monterey Pop",
+          "Isla de Wight",
+          "Altamont"
+        ]
+      },
+      {
+        "id": "1969-vandor",
+        "dificultad": 3,
+        "pregunta": "¿Qué dirigente sindical de la UOM fue asesinado en junio?",
+        "correcta": "Augusto Vandor",
+        "incorrectas": [
+          "José Ignacio Rucci",
+          "Saúl Ubaldini",
+          "Lorenzo Miguel"
+        ]
+      },
+      {
+        "id": "1969-estudiantes",
+        "dificultad": 2,
+        "pregunta": "¿Qué club argentino ganó la Copa Libertadores?",
+        "correcta": "Estudiantes de La Plata",
+        "incorrectas": [
+          "Independiente",
+          "Racing Club",
+          "Boca Juniors"
+        ]
+      },
+      {
+        "id": "1969-armstrong",
+        "dificultad": 2,
+        "pregunta": "¿Quién fue el primero en pisar la Luna?",
+        "correcta": "Neil Armstrong",
+        "incorrectas": [
+          "Buzz Aldrin",
+          "Michael Collins",
+          "Yuri Gagarin"
+        ]
+      },
+      {
+        "id": "1969-rosariazo",
+        "dificultad": 3,
+        "pregunta": "Además de Córdoba, ¿qué ciudad tuvo su gran pueblada ese año?",
+        "correcta": "Rosario",
+        "incorrectas": [
+          "Mendoza",
+          "Tucumán",
+          "La Plata"
+        ]
+      },
+      {
+        "id": "1969-abbey-road",
+        "dificultad": 2,
+        "pregunta": "¿Qué disco de los Beatles tiene en la tapa a la banda cruzando una calle?",
+        "correcta": "Abbey Road",
+        "incorrectas": [
+          "Let It Be",
+          "Help!",
+          "Revolver"
+        ]
+      }
+    ],
+    "1970": [
+      {
+        "id": "1970-aramburu",
+        "dificultad": 2,
+        "pregunta": "¿Qué ex presidente secuestró Montoneros en mayo?",
+        "correcta": "Pedro Eugenio Aramburu",
+        "incorrectas": [
+          "Arturo Frondizi",
+          "Arturo Illia",
+          "Juan Carlos Onganía"
+        ]
+      },
+      {
+        "id": "1970-levingston",
+        "dificultad": 3,
+        "pregunta": "¿Quién reemplazó a Onganía como presidente de facto en junio?",
+        "correcta": "Roberto Levingston",
+        "incorrectas": [
+          "Alejandro Lanusse",
+          "Jorge Rafael Videla",
+          "Héctor Cámpora"
+        ]
+      },
+      {
+        "id": "1970-mundial",
+        "dificultad": 1,
+        "pregunta": "¿Qué selección ganó el Mundial de México?",
+        "correcta": "Brasil",
+        "incorrectas": [
+          "Italia",
+          "Alemania Federal",
+          "Uruguay"
+        ]
+      },
+      {
+        "id": "1970-beatles",
+        "dificultad": 2,
+        "pregunta": "¿Qué banda anunció su separación en abril?",
+        "correcta": "The Beatles",
+        "incorrectas": [
+          "The Rolling Stones",
+          "The Doors",
+          "Pink Floyd"
+        ]
+      },
+      {
+        "id": "1970-pele",
+        "dificultad": 2,
+        "pregunta": "¿Qué jugador ganó su tercer Mundial con Brasil?",
+        "correcta": "Pelé",
+        "incorrectas": [
+          "Garrincha",
+          "Jairzinho",
+          "Rivelino"
+        ]
+      },
+      {
+        "id": "1970-allende",
+        "dificultad": 2,
+        "pregunta": "¿Quién ganó las elecciones presidenciales de Chile?",
+        "correcta": "Salvador Allende",
+        "incorrectas": [
+          "Augusto Pinochet",
+          "Eduardo Frei",
+          "Jorge Alessandri"
+        ]
+      },
+      {
+        "id": "1970-hendrix",
+        "dificultad": 2,
+        "pregunta": "¿Qué guitarrista legendario murió en Londres en septiembre?",
+        "correcta": "Jimi Hendrix",
+        "incorrectas": [
+          "Eric Clapton",
+          "Jimmy Page",
+          "Brian Jones"
+        ]
+      },
+      {
+        "id": "1970-let-it-be",
+        "dificultad": 3,
+        "pregunta": "¿Cuál fue el último disco que publicaron los Beatles?",
+        "correcta": "Let It Be",
+        "incorrectas": [
+          "Abbey Road",
+          "Revolver",
+          "Sgt. Pepper's"
+        ]
+      }
+    ],
+    "1971": [
+      {
+        "id": "1971-lanusse",
+        "dificultad": 2,
+        "pregunta": "¿Quién asumió como presidente de facto en marzo?",
+        "correcta": "Alejandro Lanusse",
+        "incorrectas": [
+          "Roberto Levingston",
+          "Juan Carlos Onganía",
+          "Reynaldo Bignone"
+        ]
+      },
+      {
+        "id": "1971-viborazo",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llamó la segunda gran pueblada de Córdoba, en marzo?",
+        "correcta": "El Viborazo",
+        "incorrectas": [
+          "El Cordobazo",
+          "El Rosariazo",
+          "El Tucumanazo"
+        ]
+      },
+      {
+        "id": "1971-gan",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llamó el plan de Lanusse para una salida electoral?",
+        "correcta": "Gran Acuerdo Nacional",
+        "incorrectas": [
+          "Pacto Social",
+          "Plan de Lucha",
+          "Revolución Argentina"
+        ]
+      },
+      {
+        "id": "1971-disney",
+        "dificultad": 2,
+        "pregunta": "¿Qué parque abrió en Florida en octubre?",
+        "correcta": "Walt Disney World",
+        "incorrectas": [
+          "Disneyland",
+          "Universal Studios",
+          "SeaWorld"
+        ]
+      },
+      {
+        "id": "1971-pescado",
+        "dificultad": 2,
+        "pregunta": "¿Qué banda formó Spinetta después de Almendra?",
+        "correcta": "Pescado Rabioso",
+        "incorrectas": [
+          "Invisible",
+          "Serú Girán",
+          "Sui Generis"
+        ]
+      },
+      {
+        "id": "1971-morrison",
+        "dificultad": 2,
+        "pregunta": "¿Qué cantante de The Doors murió en París?",
+        "correcta": "Jim Morrison",
+        "incorrectas": [
+          "Ray Manzarek",
+          "Robby Krieger",
+          "John Densmore"
+        ]
+      },
+      {
+        "id": "1971-imagine",
+        "dificultad": 2,
+        "pregunta": "¿Qué canción famosa lanzó John Lennon?",
+        "correcta": "Imagine",
+        "incorrectas": [
+          "Yesterday",
+          "Let It Be",
+          "Hey Jude"
+        ]
+      },
+      {
+        "id": "1971-bangladesh",
+        "dificultad": 3,
+        "pregunta": "¿Qué país se independizó de Pakistán?",
+        "correcta": "Bangladés",
+        "incorrectas": [
+          "Nepal",
+          "Sri Lanka",
+          "Bután"
+        ]
+      }
+    ],
+    "1979": [
+      {
+        "id": "1979-juvenil",
+        "dificultad": 2,
+        "pregunta": "¿Qué Mundial ganó Argentina con Maradona en Japón?",
+        "correcta": "El Mundial juvenil",
+        "incorrectas": [
+          "La Copa América",
+          "La Copa Intercontinental",
+          "El Mundial de mayores"
+        ]
+      },
+      {
+        "id": "1979-cidh",
+        "dificultad": 3,
+        "pregunta": "¿Qué organismo visitó el país en septiembre para investigar denuncias?",
+        "correcta": "La CIDH",
+        "incorrectas": [
+          "La ONU",
+          "La Cruz Roja",
+          "UNICEF"
+        ]
+      },
+      {
+        "id": "1979-thatcher",
+        "dificultad": 2,
+        "pregunta": "¿Quién asumió como primera ministra del Reino Unido en mayo?",
+        "correcta": "Margaret Thatcher",
+        "incorrectas": [
+          "Theresa May",
+          "Indira Gandhi",
+          "Golda Meir"
+        ]
+      },
+      {
+        "id": "1979-iran",
+        "dificultad": 2,
+        "pregunta": "¿En qué país triunfó la revolución del ayatolá Jomeini?",
+        "correcta": "Irán",
+        "incorrectas": [
+          "Irak",
+          "Afganistán",
+          "Arabia Saudita"
+        ]
+      },
+      {
+        "id": "1979-nicaragua",
+        "dificultad": 2,
+        "pregunta": "¿En qué país triunfó la revolución sandinista?",
+        "correcta": "Nicaragua",
+        "incorrectas": [
+          "El Salvador",
+          "Honduras",
+          "Cuba"
+        ]
+      },
+      {
+        "id": "1979-walkman",
+        "dificultad": 2,
+        "pregunta": "¿Qué aparato para escuchar casetes lanzó Sony?",
+        "correcta": "El Walkman",
+        "incorrectas": [
+          "El Discman",
+          "El iPod",
+          "El MiniDisc"
+        ]
+      },
+      {
+        "id": "1979-teresa",
+        "dificultad": 2,
+        "pregunta": "¿Quién ganó el Premio Nobel de la Paz?",
+        "correcta": "Madre Teresa de Calcuta",
+        "incorrectas": [
+          "Martin Luther King",
+          "El Dalái Lama",
+          "Lech Wałęsa"
+        ]
+      },
+      {
+        "id": "1979-the-wall",
+        "dificultad": 2,
+        "pregunta": "¿Qué banda lanzó el disco doble \"The Wall\"?",
+        "correcta": "Pink Floyd",
+        "incorrectas": [
+          "Queen",
+          "The Rolling Stones",
+          "Deep Purple"
+        ]
+      }
+    ],
+    "1980": [
+      {
+        "id": "1980-nobel",
+        "dificultad": 2,
+        "pregunta": "¿Qué argentino ganó el Premio Nobel de la Paz?",
+        "correcta": "Adolfo Pérez Esquivel",
+        "incorrectas": [
+          "Luis Federico Leloir",
+          "César Milstein",
+          "Bernardo Houssay"
+        ]
+      },
+      {
+        "id": "1980-lennon",
+        "dificultad": 1,
+        "pregunta": "¿Qué ex Beatle fue asesinado en Nueva York en diciembre?",
+        "correcta": "John Lennon",
+        "incorrectas": [
+          "George Harrison",
+          "Paul McCartney",
+          "Ringo Starr"
+        ]
+      },
+      {
+        "id": "1980-mundialito",
+        "dificultad": 3,
+        "pregunta": "¿Qué país organizó el \"Mundialito\" de campeones del mundo?",
+        "correcta": "Uruguay",
+        "incorrectas": [
+          "Argentina",
+          "Brasil",
+          "España"
+        ]
+      },
+      {
+        "id": "1980-bir",
+        "dificultad": 3,
+        "pregunta": "¿Qué banco quebró en marzo y desató una crisis financiera?",
+        "correcta": "Banco de Intercambio Regional",
+        "incorrectas": [
+          "Banco de Galicia",
+          "Banco Nación",
+          "Banco Francés"
+        ]
+      },
+      {
+        "id": "1980-bicicleta",
+        "dificultad": 3,
+        "pregunta": "¿Qué disco de Serú Girán incluye \"Canción de Alicia en el país\"?",
+        "correcta": "Bicicleta",
+        "incorrectas": [
+          "La grasa de las capitales",
+          "Peperina",
+          "No llores por mí, Argentina"
+        ]
+      },
+      {
+        "id": "1980-moscu",
+        "dificultad": 2,
+        "pregunta": "¿En qué ciudad fueron los Juegos Olímpicos que boicoteó Estados Unidos?",
+        "correcta": "Moscú",
+        "incorrectas": [
+          "Los Ángeles",
+          "Montreal",
+          "Seúl"
+        ]
+      },
+      {
+        "id": "1980-pacman",
+        "dificultad": 2,
+        "pregunta": "¿Qué videojuego de una bolita amarilla que come puntos salió ese año?",
+        "correcta": "Pac-Man",
+        "incorrectas": [
+          "Tetris",
+          "Space Invaders",
+          "Donkey Kong"
+        ]
+      },
+      {
+        "id": "1980-solidaridad",
+        "dificultad": 3,
+        "pregunta": "¿En qué país nació el sindicato Solidaridad?",
+        "correcta": "Polonia",
+        "incorrectas": [
+          "Hungría",
+          "Checoslovaquia",
+          "Alemania Oriental"
+        ]
+      }
+    ],
+    "2022": [
+      {
+        "id": "2022-qatar",
+        "dificultad": 1,
+        "pregunta": "¿Contra qué selección ganó Argentina la final del Mundial de Qatar?",
+        "correcta": "Francia",
+        "incorrectas": [
+          "Croacia",
+          "Brasil",
+          "Países Bajos"
+        ]
+      },
+      {
+        "id": "2022-lusail",
+        "dificultad": 3,
+        "pregunta": "¿En qué estadio se jugó esa final?",
+        "correcta": "Estadio de Lusail",
+        "incorrectas": [
+          "Estadio Al Bayt",
+          "Estadio Khalifa",
+          "Estadio 974"
+        ]
+      },
+      {
+        "id": "2022-ucrania",
+        "dificultad": 1,
+        "pregunta": "¿Qué país invadió Rusia en febrero?",
+        "correcta": "Ucrania",
+        "incorrectas": [
+          "Georgia",
+          "Polonia",
+          "Bielorrusia"
+        ]
+      },
+      {
+        "id": "2022-isabel",
+        "dificultad": 2,
+        "pregunta": "¿Qué reina murió en septiembre tras 70 años en el trono?",
+        "correcta": "Isabel II",
+        "incorrectas": [
+          "Margarita II",
+          "Beatriz",
+          "Sofía"
+        ]
+      },
+      {
+        "id": "2022-finalissima",
+        "dificultad": 3,
+        "pregunta": "¿A qué selección le ganó Argentina la Finalissima en Wembley?",
+        "correcta": "Italia",
+        "incorrectas": [
+          "Inglaterra",
+          "España",
+          "Francia"
+        ]
+      },
+      {
+        "id": "2022-estrellas",
+        "dificultad": 2,
+        "pregunta": "¿Cuántas estrellas tiene Argentina en la camiseta tras ganar en Qatar?",
+        "correcta": "Tres",
+        "incorrectas": [
+          "Dos",
+          "Cuatro",
+          "Cinco"
+        ]
+      },
+      {
+        "id": "2022-mbappe",
+        "dificultad": 2,
+        "pregunta": "¿Qué francés hizo tres goles en la final del Mundial?",
+        "correcta": "Kylian Mbappé",
+        "incorrectas": [
+          "Antoine Griezmann",
+          "Olivier Giroud",
+          "Karim Benzema"
+        ]
+      },
+      {
+        "id": "2022-massa",
+        "dificultad": 3,
+        "pregunta": "¿Quién asumió como ministro de Economía en agosto?",
+        "correcta": "Sergio Massa",
+        "incorrectas": [
+          "Martín Guzmán",
+          "Silvina Batakis",
+          "Luis Caputo"
+        ]
+      }
+    ],
+    "2023": [
+      {
+        "id": "2023-milei",
+        "dificultad": 1,
+        "pregunta": "¿Quién ganó el balotaje presidencial de noviembre?",
+        "correcta": "Javier Milei",
+        "incorrectas": [
+          "Sergio Massa",
+          "Patricia Bullrich",
+          "Horacio Rodríguez Larreta"
+        ]
+      },
+      {
+        "id": "2023-sub20",
+        "dificultad": 3,
+        "pregunta": "¿Qué país organizó el Mundial Sub-20 de mayo?",
+        "correcta": "Argentina",
+        "incorrectas": [
+          "Indonesia",
+          "Uruguay",
+          "Brasil"
+        ]
+      },
+      {
+        "id": "2023-inter-miami",
+        "dificultad": 1,
+        "pregunta": "¿A qué club se fue Messi a mediados de año?",
+        "correcta": "Inter Miami",
+        "incorrectas": [
+          "Al Hilal",
+          "Barcelona",
+          "Newell's"
+        ]
+      },
+      {
+        "id": "2023-balon",
+        "dificultad": 2,
+        "pregunta": "¿Cuántos Balones de Oro sumó Messi con el ganado en octubre?",
+        "correcta": "Ocho",
+        "incorrectas": [
+          "Siete",
+          "Seis",
+          "Nueve"
+        ]
+      },
+      {
+        "id": "2023-villarruel",
+        "dificultad": 2,
+        "pregunta": "¿Quién asumió como vicepresidenta en diciembre?",
+        "correcta": "Victoria Villarruel",
+        "incorrectas": [
+          "Patricia Bullrich",
+          "Karina Milei",
+          "Cristina Kirchner"
+        ]
+      },
+      {
+        "id": "2023-asuncion-milei",
+        "dificultad": 2,
+        "pregunta": "¿Qué día asumió Milei la presidencia?",
+        "correcta": "10 de diciembre",
+        "incorrectas": [
+          "25 de mayo",
+          "1 de diciembre",
+          "20 de diciembre"
+        ]
+      },
+      {
+        "id": "2023-taylor",
+        "dificultad": 2,
+        "pregunta": "¿Qué cantante tocó en River en noviembre con \"The Eras Tour\"?",
+        "correcta": "Taylor Swift",
+        "incorrectas": [
+          "Beyoncé",
+          "Lady Gaga",
+          "Rihanna"
+        ]
+      },
+      {
+        "id": "2023-leagues-cup",
+        "dificultad": 3,
+        "pregunta": "¿Qué torneo ganó Messi con Inter Miami en agosto?",
+        "correcta": "Leagues Cup",
+        "incorrectas": [
+          "MLS Cup",
+          "Concachampions",
+          "US Open Cup"
+        ]
+      }
+    ],
+    "2025": [
+      {
+        "id": "2025-papa",
+        "dificultad": 1,
+        "pregunta": "¿Qué Papa argentino murió en abril?",
+        "correcta": "Francisco",
+        "incorrectas": [
+          "Benedicto XVI",
+          "Juan Pablo II",
+          "Pío XII"
+        ]
+      },
+      {
+        "id": "2025-leon",
+        "dificultad": 2,
+        "pregunta": "¿Qué nombre eligió el nuevo Papa en mayo?",
+        "correcta": "León XIV",
+        "incorrectas": [
+          "Juan Pablo III",
+          "Pío XIII",
+          "Francisco II"
+        ]
+      },
+      {
+        "id": "2025-clubes",
+        "dificultad": 3,
+        "pregunta": "¿Qué equipo ganó el Mundial de Clubes en Estados Unidos?",
+        "correcta": "Chelsea",
+        "incorrectas": [
+          "Paris Saint-Germain",
+          "Real Madrid",
+          "Palmeiras"
+        ]
+      },
+      {
+        "id": "2025-colapinto",
+        "dificultad": 2,
+        "pregunta": "¿Para qué escudería corrió Franco Colapinto en la Fórmula 1?",
+        "correcta": "Alpine",
+        "incorrectas": [
+          "Williams",
+          "Red Bull",
+          "Haas"
+        ]
+      },
+      {
+        "id": "2025-clubes-arg",
+        "dificultad": 2,
+        "pregunta": "¿Qué dos clubes argentinos jugaron el Mundial de Clubes en Estados Unidos?",
+        "correcta": "Boca y River",
+        "incorrectas": [
+          "Boca y Racing",
+          "River y Estudiantes",
+          "Racing e Independiente"
+        ]
+      },
+      {
+        "id": "2025-oasis",
+        "dificultad": 2,
+        "pregunta": "¿Qué banda de los hermanos Gallagher volvió a juntarse para una gira?",
+        "correcta": "Oasis",
+        "incorrectas": [
+          "Blur",
+          "Coldplay",
+          "The Verve"
+        ]
+      },
+      {
+        "id": "2025-legislativas",
+        "dificultad": 2,
+        "pregunta": "¿Qué fuerza ganó a nivel nacional las elecciones legislativas de octubre?",
+        "correcta": "La Libertad Avanza",
+        "incorrectas": [
+          "Fuerza Patria",
+          "PRO",
+          "Provincias Unidas"
+        ]
+      },
+      {
+        "id": "2025-recopa",
+        "dificultad": 3,
+        "pregunta": "¿Qué club argentino ganó la Recopa Sudamericana en febrero?",
+        "correcta": "Racing Club",
+        "incorrectas": [
+          "River Plate",
+          "Boca Juniors",
+          "Estudiantes de La Plata"
+        ]
+      }
+    ],
+    "1972": [
+      {
+        "id": "1972-munich",
+        "dificultad": 2,
+        "pregunta": "¿En qué ciudad fueron los Juegos Olímpicos?",
+        "correcta": "Múnich",
+        "incorrectas": [
+          "Montreal",
+          "Ciudad de México",
+          "Moscú"
+        ]
+      },
+      {
+        "id": "1972-peron-vuelve",
+        "dificultad": 3,
+        "pregunta": "¿En qué mes volvió Perón al país por primera vez desde 1955?",
+        "correcta": "Noviembre",
+        "incorrectas": [
+          "Junio",
+          "Octubre",
+          "Marzo"
+        ]
+      },
+      {
+        "id": "1972-trelew",
+        "dificultad": 3,
+        "pregunta": "¿En qué ciudad fue la masacre de presos políticos de agosto?",
+        "correcta": "Trelew",
+        "incorrectas": [
+          "Rawson",
+          "Ezeiza",
+          "Córdoba"
+        ]
+      },
+      {
+        "id": "1972-watergate",
+        "dificultad": 2,
+        "pregunta": "¿Qué escándalo empezó con un robo en junio y terminó con la renuncia de Nixon?",
+        "correcta": "Watergate",
+        "incorrectas": [
+          "Irán-Contra",
+          "Lewinsky",
+          "Pentagon Papers"
+        ]
+      },
+      {
+        "id": "1972-vida",
+        "dificultad": 3,
+        "pregunta": "¿Cuál fue el primer disco de Sui Generis?",
+        "correcta": "Vida",
+        "incorrectas": [
+          "Confesiones de invierno",
+          "Pequeñas anécdotas sobre las instituciones",
+          "Adiós Sui Generis"
+        ]
+      },
+      {
+        "id": "1972-padrino",
+        "dificultad": 2,
+        "pregunta": "¿Qué película de Francis Ford Coppola se estrenó?",
+        "correcta": "El Padrino",
+        "incorrectas": [
+          "Apocalypse Now",
+          "Taxi Driver",
+          "Tiburón"
+        ]
+      },
+      {
+        "id": "1972-fischer",
+        "dificultad": 3,
+        "pregunta": "¿En qué ciudad Bobby Fischer le ganó el título mundial de ajedrez a Spassky?",
+        "correcta": "Reikiavik",
+        "incorrectas": [
+          "Moscú",
+          "Nueva York",
+          "Buenos Aires"
+        ]
+      },
+      {
+        "id": "1972-independiente",
+        "dificultad": 3,
+        "pregunta": "¿Qué club argentino empezó ese año su racha de cuatro Libertadores seguidas?",
+        "correcta": "Independiente",
+        "incorrectas": [
+          "Estudiantes de La Plata",
+          "River Plate",
+          "Boca Juniors"
+        ]
+      }
+    ],
+    "1974": [
+      {
+        "id": "1974-isabel",
+        "dificultad": 2,
+        "pregunta": "¿Quién asumió la presidencia tras la muerte de Perón?",
+        "correcta": "Isabel Perón",
+        "incorrectas": [
+          "Raúl Lastiri",
+          "Héctor Cámpora",
+          "Ítalo Luder"
+        ]
+      },
+      {
+        "id": "1974-nixon",
+        "dificultad": 2,
+        "pregunta": "¿Qué presidente de Estados Unidos renunció en agosto?",
+        "correcta": "Richard Nixon",
+        "incorrectas": [
+          "Gerald Ford",
+          "Jimmy Carter",
+          "Lyndon Johnson"
+        ]
+      },
+      {
+        "id": "1974-mundial",
+        "dificultad": 2,
+        "pregunta": "¿Qué selección ganó el Mundial?",
+        "correcta": "Alemania Federal",
+        "incorrectas": [
+          "Países Bajos",
+          "Polonia",
+          "Brasil"
+        ]
+      },
+      {
+        "id": "1974-claveles",
+        "dificultad": 2,
+        "pregunta": "¿En qué país fue la Revolución de los Claveles?",
+        "correcta": "Portugal",
+        "incorrectas": [
+          "España",
+          "Italia",
+          "Grecia"
+        ]
+      },
+      {
+        "id": "1974-waterloo",
+        "dificultad": 2,
+        "pregunta": "¿Con qué canción ganó ABBA el festival de Eurovisión?",
+        "correcta": "Waterloo",
+        "incorrectas": [
+          "Dancing Queen",
+          "Mamma Mia",
+          "SOS"
+        ]
+      },
+      {
+        "id": "1974-rubik",
+        "dificultad": 2,
+        "pregunta": "¿Qué rompecabezas inventó Ernő Rubik?",
+        "correcta": "El cubo de Rubik",
+        "incorrectas": [
+          "El Tetris",
+          "El tangram",
+          "El sudoku"
+        ]
+      },
+      {
+        "id": "1974-lucy",
+        "dificultad": 3,
+        "pregunta": "¿En qué país se encontró el fósil \"Lucy\"?",
+        "correcta": "Etiopía",
+        "incorrectas": [
+          "Kenia",
+          "Tanzania",
+          "Sudáfrica"
+        ]
+      },
+      {
+        "id": "1974-instituciones",
+        "dificultad": 3,
+        "pregunta": "¿Qué disco sacó Sui Generis ese año?",
+        "correcta": "Pequeñas anécdotas sobre las instituciones",
+        "incorrectas": [
+          "Vida",
+          "Confesiones de invierno",
+          "Adiós Sui Generis"
+        ]
+      }
+    ],
+    "1975": [
+      {
+        "id": "1975-rodrigazo",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llamó el ajuste económico de junio que disparó los precios?",
+        "correcta": "Rodrigazo",
+        "incorrectas": [
+          "La Tablita",
+          "Plan Austral",
+          "Corralito"
+        ]
+      },
+      {
+        "id": "1975-celestino",
+        "dificultad": 3,
+        "pregunta": "¿Qué ministro de Economía le dio nombre a ese ajuste?",
+        "correcta": "Celestino Rodrigo",
+        "incorrectas": [
+          "José Ber Gelbard",
+          "Alfredo Gómez Morales",
+          "Antonio Cafiero"
+        ]
+      },
+      {
+        "id": "1975-franco",
+        "dificultad": 2,
+        "pregunta": "¿Qué dictador español murió en noviembre?",
+        "correcta": "Francisco Franco",
+        "incorrectas": [
+          "Antonio de Oliveira Salazar",
+          "Augusto Pinochet",
+          "Benito Mussolini"
+        ]
+      },
+      {
+        "id": "1975-saigon",
+        "dificultad": 2,
+        "pregunta": "¿Qué ciudad cayó en abril y marcó el fin de la Guerra de Vietnam?",
+        "correcta": "Saigón",
+        "incorrectas": [
+          "Hanói",
+          "Hue",
+          "Phnom Penh"
+        ]
+      },
+      {
+        "id": "1975-microsoft",
+        "dificultad": 2,
+        "pregunta": "¿Qué empresa fundaron Bill Gates y Paul Allen?",
+        "correcta": "Microsoft",
+        "incorrectas": [
+          "Apple",
+          "IBM",
+          "Intel"
+        ]
+      },
+      {
+        "id": "1975-tiburon",
+        "dificultad": 2,
+        "pregunta": "¿Qué película de Steven Spielberg se estrenó en junio?",
+        "correcta": "Tiburón",
+        "incorrectas": [
+          "E.T.",
+          "Encuentros cercanos del tercer tipo",
+          "Indiana Jones"
+        ]
+      },
+      {
+        "id": "1975-luna-park",
+        "dificultad": 2,
+        "pregunta": "¿Dónde fue el recital de despedida de Sui Generis?",
+        "correcta": "Luna Park",
+        "incorrectas": [
+          "Estadio Obras",
+          "Estadio Monumental",
+          "Estadio de Atlanta"
+        ]
+      },
+      {
+        "id": "1975-luder",
+        "dificultad": 3,
+        "pregunta": "¿Quién ejerció la presidencia mientras Isabel Perón estuvo de licencia?",
+        "correcta": "Ítalo Luder",
+        "incorrectas": [
+          "Raúl Lastiri",
+          "José López Rega",
+          "Ricardo Balbín"
+        ]
+      }
+    ],
+    "1976": [
+      {
+        "id": "1976-golpe",
+        "dificultad": 2,
+        "pregunta": "¿Qué día fue el golpe de Estado?",
+        "correcta": "24 de marzo",
+        "incorrectas": [
+          "25 de mayo",
+          "2 de abril",
+          "16 de septiembre"
+        ]
+      },
+      {
+        "id": "1976-videla",
+        "dificultad": 2,
+        "pregunta": "¿Quién encabezó la Junta Militar que tomó el poder?",
+        "correcta": "Jorge Rafael Videla",
+        "incorrectas": [
+          "Leopoldo Galtieri",
+          "Reynaldo Bignone",
+          "Alejandro Lanusse"
+        ]
+      },
+      {
+        "id": "1976-comaneci",
+        "dificultad": 2,
+        "pregunta": "¿Qué gimnasta logró el primer 10 perfecto en Montreal?",
+        "correcta": "Nadia Comăneci",
+        "incorrectas": [
+          "Olga Korbut",
+          "Simone Biles",
+          "Mary Lou Retton"
+        ]
+      },
+      {
+        "id": "1976-apple",
+        "dificultad": 2,
+        "pregunta": "¿Qué empresa fundaron Steve Jobs y Steve Wozniak?",
+        "correcta": "Apple",
+        "incorrectas": [
+          "Microsoft",
+          "IBM",
+          "Atari"
+        ]
+      },
+      {
+        "id": "1976-lapices",
+        "dificultad": 3,
+        "pregunta": "¿En qué ciudad ocurrió la Noche de los Lápices?",
+        "correcta": "La Plata",
+        "incorrectas": [
+          "Córdoba",
+          "Rosario",
+          "Buenos Aires"
+        ]
+      },
+      {
+        "id": "1976-viking",
+        "dificultad": 3,
+        "pregunta": "¿En qué planeta se posó la sonda Viking 1?",
+        "correcta": "Marte",
+        "incorrectas": [
+          "Venus",
+          "Júpiter",
+          "Mercurio"
+        ]
+      },
+      {
+        "id": "1976-ramones",
+        "dificultad": 2,
+        "pregunta": "¿Qué banda punk de Nueva York sacó su primer disco?",
+        "correcta": "Ramones",
+        "incorrectas": [
+          "Sex Pistols",
+          "The Clash",
+          "Green Day"
+        ]
+      },
+      {
+        "id": "1976-carter",
+        "dificultad": 2,
+        "pregunta": "¿Quién ganó las elecciones presidenciales de Estados Unidos?",
+        "correcta": "Jimmy Carter",
+        "incorrectas": [
+          "Gerald Ford",
+          "Ronald Reagan",
+          "Richard Nixon"
+        ]
+      }
+    ],
+    "1977": [
+      {
+        "id": "1977-madres",
+        "dificultad": 2,
+        "pregunta": "¿Quiénes empezaron a reunirse en abril frente a la Casa Rosada?",
+        "correcta": "Las Madres de Plaza de Mayo",
+        "incorrectas": [
+          "La CONADEP",
+          "La Multipartidaria",
+          "La CGT"
+        ]
+      },
+      {
+        "id": "1977-elvis",
+        "dificultad": 2,
+        "pregunta": "¿Qué cantante, \"el Rey del rock\", murió en agosto?",
+        "correcta": "Elvis Presley",
+        "incorrectas": [
+          "Chuck Berry",
+          "Buddy Holly",
+          "Little Richard"
+        ]
+      },
+      {
+        "id": "1977-star-wars",
+        "dificultad": 2,
+        "pregunta": "¿Qué saga de ciencia ficción estrenó su primera película?",
+        "correcta": "Star Wars",
+        "incorrectas": [
+          "Star Trek",
+          "Alien",
+          "Terminator"
+        ]
+      },
+      {
+        "id": "1977-boca",
+        "dificultad": 2,
+        "pregunta": "¿Qué club argentino ganó su primera Copa Libertadores?",
+        "correcta": "Boca Juniors",
+        "incorrectas": [
+          "River Plate",
+          "Racing Club",
+          "Vélez Sarsfield"
+        ]
+      },
+      {
+        "id": "1977-voyager",
+        "dificultad": 3,
+        "pregunta": "¿Qué sondas lanzó la NASA llevando un disco de oro con sonidos de la Tierra?",
+        "correcta": "Voyager 1 y 2",
+        "incorrectas": [
+          "Apolo 11 y 12",
+          "Viking 1 y 2",
+          "Gemini 3 y 4"
+        ]
+      },
+      {
+        "id": "1977-sex-pistols",
+        "dificultad": 2,
+        "pregunta": "¿Qué banda punk inglesa sacó \"Never Mind the Bollocks\"?",
+        "correcta": "Sex Pistols",
+        "incorrectas": [
+          "The Clash",
+          "Ramones",
+          "The Damned"
+        ]
+      },
+      {
+        "id": "1977-fiebre",
+        "dificultad": 2,
+        "pregunta": "¿Qué película con John Travolta y música de los Bee Gees se estrenó?",
+        "correcta": "Fiebre de sábado por la noche",
+        "incorrectas": [
+          "Grease",
+          "Pulp Fiction",
+          "Flashdance"
+        ]
+      },
+      {
+        "id": "1977-vilas",
+        "dificultad": 2,
+        "pregunta": "¿Qué tenista argentino ganó Roland Garros y el US Open?",
+        "correcta": "Guillermo Vilas",
+        "incorrectas": [
+          "José Luis Clerc",
+          "Gabriela Sabatini",
+          "Juan Martín del Potro"
         ]
       }
     ]
@@ -4539,6 +6230,17 @@
           "Sevilla",
           "Barcelona",
           "Cádiz"
+        ]
+      },
+      {
+        "id": "alejandro-sanz-mas",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llama su disco de 1997 que incluye \"Corazón partío\"?",
+        "correcta": "Más",
+        "incorrectas": [
+          "El alma al aire",
+          "3",
+          "Si tú me miras"
         ]
       }
     ],
@@ -4682,6 +6384,28 @@
           "Colombia",
           "Panamá"
         ]
+      },
+      {
+        "id": "bad-bunny-disco-2025",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llama su disco de 2025 que homenajea a Puerto Rico?",
+        "correcta": "Debí tirar más fotos",
+        "incorrectas": [
+          "Un verano sin ti",
+          "YHLQMDLG",
+          "El último tour del mundo"
+        ]
+      },
+      {
+        "id": "bad-bunny-nombre",
+        "dificultad": 3,
+        "pregunta": "¿Cuál es su nombre real?",
+        "correcta": "Benito Antonio Martínez Ocasio",
+        "incorrectas": [
+          "Juan Luis Morera Luna",
+          "Ramón Luis Ayala Rodríguez",
+          "José Álvaro Osorio Balvín"
+        ]
       }
     ],
     "bersuit-vergarabat": [
@@ -4729,6 +6453,17 @@
           "Colombia",
           "España",
           "Argentina"
+        ]
+      },
+      {
+        "id": "camila-lider",
+        "dificultad": 2,
+        "pregunta": "¿Quién es el líder y compositor de Camila?",
+        "correcta": "Mario Domm",
+        "incorrectas": [
+          "Noel Schajris",
+          "Jesse Huerta",
+          "Pablo Alborán"
         ]
       }
     ],
@@ -4902,6 +6637,17 @@
           "Mil horas",
           "Persiana americana"
         ]
+      },
+      {
+        "id": "coti-ciudad",
+        "dificultad": 3,
+        "pregunta": "¿De qué ciudad es Coti?",
+        "correcta": "Rosario",
+        "incorrectas": [
+          "Córdoba",
+          "Mendoza",
+          "La Plata"
+        ]
       }
     ],
     "cristian-castro": [
@@ -4915,6 +6661,17 @@
           "Silvia Pinal",
           "Thalía"
         ]
+      },
+      {
+        "id": "cristian-castro-apodo",
+        "dificultad": 3,
+        "pregunta": "¿Cuál es el apodo de Cristian Castro?",
+        "correcta": "El Gallito Feliz",
+        "incorrectas": [
+          "El Sol de México",
+          "El Príncipe",
+          "El Potrillo"
+        ]
       }
     ],
     "daddy-yankee": [
@@ -4927,6 +6684,17 @@
           "Despacito",
           "Dile",
           "Pobre diabla"
+        ]
+      },
+      {
+        "id": "daddy-yankee-gira",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llamó su gira de despedida de 2022?",
+        "correcta": "La Última Vuelta",
+        "incorrectas": [
+          "El Último Tour",
+          "Legendaddy Tour",
+          "Barrio Fino Tour"
         ]
       }
     ],
@@ -4978,6 +6746,17 @@
           "Taxi",
           "Cars"
         ]
+      },
+      {
+        "id": "don-omar-kuduro",
+        "dificultad": 2,
+        "pregunta": "¿Con quién grabó \"Danza Kuduro\"?",
+        "correcta": "Lucenzo",
+        "incorrectas": [
+          "Pitbull",
+          "Daddy Yankee",
+          "Tego Calderón"
+        ]
       }
     ],
     "dread-mar-i": [
@@ -5004,6 +6783,17 @@
           "Camilo Sesto",
           "José Luis Perales"
         ]
+      },
+      {
+        "id": "enrique-iglesias-pareja",
+        "dificultad": 2,
+        "pregunta": "¿Qué ex tenista rusa es su pareja?",
+        "correcta": "Anna Kournikova",
+        "incorrectas": [
+          "María Sharapova",
+          "Elena Dementieva",
+          "Svetlana Kuznetsova"
+        ]
       }
     ],
     "estelares": [
@@ -5016,6 +6806,17 @@
           "Joaquín Levinton",
           "Ale Sergi",
           "Piti Fernández"
+        ]
+      },
+      {
+        "id": "estelares-ciudad",
+        "dificultad": 3,
+        "pregunta": "¿De qué ciudad es Estelares?",
+        "correcta": "Mendoza",
+        "incorrectas": [
+          "Córdoba",
+          "Rosario",
+          "La Plata"
         ]
       }
     ],
@@ -5104,6 +6905,17 @@
           "Estados Unidos",
           "España"
         ]
+      },
+      {
+        "id": "gloria-trevi-pais",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es Gloria Trevi?",
+        "correcta": "México",
+        "incorrectas": [
+          "Colombia",
+          "Venezuela",
+          "España"
+        ]
       }
     ],
     "guasones": [
@@ -5190,6 +7002,17 @@
           "Los Ministros del Ruido",
           "Los Socios del Desierto",
           "Los Profetas del Ventilador"
+        ]
+      },
+      {
+        "id": "indio-solari-redondos",
+        "dificultad": 2,
+        "pregunta": "¿En qué banda cantó antes de ser solista?",
+        "correcta": "Patricio Rey y sus Redonditos de Ricota",
+        "incorrectas": [
+          "Sumo",
+          "Virus",
+          "Los Abuelos de la Nada"
         ]
       }
     ],
@@ -5352,6 +7175,17 @@
           "Escobar",
           "San Nicolás"
         ]
+      },
+      {
+        "id": "la-mosca-muchachos",
+        "dificultad": 2,
+        "pregunta": "¿Qué canción de La Mosca se volvió el himno de la hinchada en Qatar 2022?",
+        "correcta": "Muchachos",
+        "incorrectas": [
+          "Yo te quiero dar",
+          "Para no verte más",
+          "Cha cha cha"
+        ]
       }
     ],
     "la-oreja-de-van-gogh": [
@@ -5364,6 +7198,17 @@
           "Bilbao",
           "Madrid",
           "Valencia"
+        ]
+      },
+      {
+        "id": "la-oreja-de-van-gogh-amaia",
+        "dificultad": 2,
+        "pregunta": "¿Quién fue su cantante original?",
+        "correcta": "Amaia Montero",
+        "incorrectas": [
+          "Leire Martínez",
+          "Natalia Jiménez",
+          "Belinda"
         ]
       }
     ],
@@ -5427,6 +7272,17 @@
           "Divididos",
           "Riff",
           "Los Violadores"
+        ]
+      },
+      {
+        "id": "las-pelotas-daffunchio",
+        "dificultad": 3,
+        "pregunta": "¿Quién es uno de los fundadores y cantantes de Las Pelotas?",
+        "correcta": "Germán Daffunchio",
+        "incorrectas": [
+          "Ricardo Mollo",
+          "Diego Arnedo",
+          "Luca Prodan"
         ]
       }
     ],
@@ -5539,6 +7395,17 @@
           "Mario Siperman",
           "Fernando Ricciardi"
         ]
+      },
+      {
+        "id": "los-fabulosos-cadillacs-voz",
+        "dificultad": 2,
+        "pregunta": "¿Quién es el cantante de Los Fabulosos Cadillacs?",
+        "correcta": "Vicentico",
+        "incorrectas": [
+          "Andrés Ciro Martínez",
+          "Pity Álvarez",
+          "Gustavo Cordera"
+        ]
       }
     ],
     "los-pericos": [
@@ -5551,6 +7418,17 @@
           "Pity Álvarez",
           "Cucho Parisi",
           "Fidel Nadal"
+        ]
+      },
+      {
+        "id": "los-pericos-genero",
+        "dificultad": 2,
+        "pregunta": "¿Qué género tocan Los Pericos?",
+        "correcta": "Reggae",
+        "incorrectas": [
+          "Ska punk",
+          "Cumbia",
+          "Heavy metal"
         ]
       }
     ],
@@ -5637,6 +7515,17 @@
           "Échame la culpa",
           "Vente pa' ca"
         ]
+      },
+      {
+        "id": "luis-fonsi-pais",
+        "dificultad": 2,
+        "pregunta": "¿De dónde es Luis Fonsi?",
+        "correcta": "Puerto Rico",
+        "incorrectas": [
+          "Panamá",
+          "Colombia",
+          "Venezuela"
+        ]
       }
     ],
     "luis-miguel": [
@@ -5686,6 +7575,17 @@
           "Monterrey",
           "Ciudad de México",
           "Tijuana"
+        ]
+      },
+      {
+        "id": "mana-voz",
+        "dificultad": 2,
+        "pregunta": "¿Quién es el cantante de Maná?",
+        "correcta": "Fher Olvera",
+        "incorrectas": [
+          "Alex González",
+          "Rubén Albarrán",
+          "Saúl Hernández"
         ]
       }
     ],
@@ -5909,6 +7809,17 @@
           "Son primos",
           "Son padre e hija"
         ]
+      },
+      {
+        "id": "pimpinela-primer-exito",
+        "dificultad": 3,
+        "pregunta": "¿Cuál fue su primer gran éxito, de 1981?",
+        "correcta": "Olvídame y pega la vuelta",
+        "incorrectas": [
+          "A esa",
+          "Valiente",
+          "Una estúpida más"
+        ]
       }
     ],
     "rata-blanca": [
@@ -5946,6 +7857,17 @@
           "Brian Epstein",
           "Mick Taylor"
         ]
+      },
+      {
+        "id": "ratones-paranoicos-voz",
+        "dificultad": 2,
+        "pregunta": "¿Quién es el cantante de Ratones Paranoicos?",
+        "correcta": "Juanse",
+        "incorrectas": [
+          "Pity Álvarez",
+          "Ricardo Iorio",
+          "Pappo"
+        ]
       }
     ],
     "reik": [
@@ -5958,6 +7880,17 @@
           "Colombia",
           "Venezuela",
           "España"
+        ]
+      },
+      {
+        "id": "reik-voz",
+        "dificultad": 3,
+        "pregunta": "¿Quién es el cantante de Reik?",
+        "correcta": "Jesús Navarro",
+        "incorrectas": [
+          "Mario Domm",
+          "Leonel García",
+          "Jesse Huerta"
         ]
       }
     ],
@@ -6114,6 +8047,17 @@
           "Bachata",
           "Reggaetón"
         ]
+      },
+      {
+        "id": "selena-texas",
+        "dificultad": 2,
+        "pregunta": "¿De qué estado de Estados Unidos era Selena?",
+        "correcta": "Texas",
+        "incorrectas": [
+          "California",
+          "Florida",
+          "Arizona"
+        ]
       }
     ],
     "seru-giran": [
@@ -6185,6 +8129,17 @@
           "México",
           "Uruguay",
           "Chile"
+        ]
+      },
+      {
+        "id": "sin-bandera-leonel",
+        "dificultad": 2,
+        "pregunta": "¿Quién forma Sin Bandera junto a Noel Schajris?",
+        "correcta": "Leonel García",
+        "incorrectas": [
+          "Mario Domm",
+          "Jesse Huerta",
+          "Pablo Hurtado"
         ]
       }
     ],
@@ -6269,6 +8224,17 @@
           "Rudy Pérez",
           "Clive Davis"
         ]
+      },
+      {
+        "id": "thalia-marimar",
+        "dificultad": 2,
+        "pregunta": "¿Qué telenovela protagonizó en 1994?",
+        "correcta": "Marimar",
+        "incorrectas": [
+          "Rubí",
+          "Café con aroma de mujer",
+          "Betty la fea"
+        ]
       }
     ],
     "turf": [
@@ -6281,6 +8247,17 @@
           "Leandro Lopatín",
           "Manuel Moretti",
           "Ale Sergi"
+        ]
+      },
+      {
+        "id": "turf-hit",
+        "dificultad": 2,
+        "pregunta": "¿Cuál de estos es un hit de Turf?",
+        "correcta": "Loco un poco",
+        "incorrectas": [
+          "Mi enfermedad",
+          "Hacelo por mí",
+          "Muchachos"
         ]
       }
     ],
@@ -6369,6 +8346,17 @@
           "Cuba",
           "República Dominicana"
         ]
+      },
+      {
+        "id": "wisin-yandel-apodo",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se hacen llamar Wisin y Yandel?",
+        "correcta": "El Dúo de la Historia",
+        "incorrectas": [
+          "Los Reyes del Perreo",
+          "Los Extraterrestres",
+          "Los Bandoleros"
+        ]
       }
     ],
     "wos": [
@@ -6405,6 +8393,1363 @@
           "Operación Triunfo",
           "La Voz",
           "Factor X"
+        ]
+      }
+    ],
+    "heroes-del-silencio": [
+      {
+        "id": "heroes-del-silencio-ciudad",
+        "dificultad": 2,
+        "pregunta": "¿De qué ciudad española es la banda?",
+        "correcta": "Zaragoza",
+        "incorrectas": [
+          "Madrid",
+          "Barcelona",
+          "Sevilla"
+        ]
+      },
+      {
+        "id": "heroes-del-silencio-voz",
+        "dificultad": 1,
+        "pregunta": "¿Quién era el cantante?",
+        "correcta": "Enrique Bunbury",
+        "incorrectas": [
+          "Joaquín Sabina",
+          "Fito Cabrales",
+          "Miguel Ríos"
+        ]
+      }
+    ],
+    "molotov": [
+      {
+        "id": "molotov-pais",
+        "dificultad": 1,
+        "pregunta": "¿De qué país es Molotov?",
+        "correcta": "México",
+        "incorrectas": [
+          "España",
+          "Argentina",
+          "Colombia"
+        ]
+      }
+    ],
+    "sumo": [
+      {
+        "id": "sumo-luca",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llamaba el cantante italiano de Sumo?",
+        "correcta": "Luca Prodan",
+        "incorrectas": [
+          "Ricardo Mollo",
+          "Diego Arnedo",
+          "Germán Daffunchio"
+        ]
+      }
+    ],
+    "memphis-la-blusera": [
+      {
+        "id": "memphis-la-blusera-voz",
+        "dificultad": 3,
+        "pregunta": "¿Quién fue la voz histórica de Memphis La Blusera?",
+        "correcta": "Adrián Otero",
+        "incorrectas": [
+          "Pappo",
+          "Ricardo Iorio",
+          "Javier Calamaro"
+        ]
+      }
+    ],
+    "miguel-mateos-zas": [
+      {
+        "id": "miguel-mateos-zas-banda",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llamaba la banda de Miguel Mateos?",
+        "correcta": "Zas",
+        "incorrectas": [
+          "Virus",
+          "Soda Stereo",
+          "Los Abuelos de la Nada"
+        ]
+      }
+    ],
+    "attaque-77": [
+      {
+        "id": "attaque-77-voz",
+        "dificultad": 2,
+        "pregunta": "¿Quién fue la voz de Attaque 77 hasta 2009?",
+        "correcta": "Ciro Pertusi",
+        "incorrectas": [
+          "Mariano Martínez",
+          "Pil Trafa",
+          "Gustavo Cordera"
+        ]
+      },
+      {
+        "id": "attaque-77-hit",
+        "dificultad": 2,
+        "pregunta": "¿Cuál de estos es un tema de Attaque 77?",
+        "correcta": "Hacelo por mí",
+        "incorrectas": [
+          "Mi enfermedad",
+          "Loco un poco",
+          "Muchachos"
+        ]
+      }
+    ],
+    "callejeros": [
+      {
+        "id": "callejeros-voz",
+        "dificultad": 2,
+        "pregunta": "¿Quién era el cantante de Callejeros?",
+        "correcta": "Patricio Santos Fontanet",
+        "incorrectas": [
+          "Pity Álvarez",
+          "Pablo Lescano",
+          "Ciro Martínez"
+        ]
+      },
+      {
+        "id": "callejeros-celina",
+        "dificultad": 3,
+        "pregunta": "¿De qué localidad es Callejeros?",
+        "correcta": "Villa Celina",
+        "incorrectas": [
+          "Villa Lugano",
+          "Ramos Mejía",
+          "Morón"
+        ]
+      }
+    ],
+    "ac-dc": [
+      {
+        "id": "ac-dc-pais",
+        "dificultad": 2,
+        "pregunta": "¿En qué país se formó AC/DC?",
+        "correcta": "Australia",
+        "incorrectas": [
+          "Inglaterra",
+          "Estados Unidos",
+          "Escocia"
+        ]
+      },
+      {
+        "id": "ac-dc-angus",
+        "dificultad": 2,
+        "pregunta": "¿Qué guitarrista toca vestido de colegial?",
+        "correcta": "Angus Young",
+        "incorrectas": [
+          "Malcolm Young",
+          "Brian Johnson",
+          "Bon Scott"
+        ]
+      }
+    ],
+    "arctic-monkeys": [
+      {
+        "id": "arctic-monkeys-ciudad",
+        "dificultad": 3,
+        "pregunta": "¿De qué ciudad inglesa son?",
+        "correcta": "Sheffield",
+        "incorrectas": [
+          "Manchester",
+          "Liverpool",
+          "Londres"
+        ]
+      }
+    ],
+    "daft-punk": [
+      {
+        "id": "daft-punk-pais",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es Daft Punk?",
+        "correcta": "Francia",
+        "incorrectas": [
+          "Alemania",
+          "Bélgica",
+          "Inglaterra"
+        ]
+      },
+      {
+        "id": "daft-punk-cascos",
+        "dificultad": 1,
+        "pregunta": "¿Qué usaban siempre en público?",
+        "correcta": "Cascos de robot",
+        "incorrectas": [
+          "Máscaras de gato",
+          "Pelucas blancas",
+          "Anteojos de sol"
+        ]
+      }
+    ],
+    "david-bowie": [
+      {
+        "id": "david-bowie-ziggy",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llamaba el personaje glam de Bowie?",
+        "correcta": "Ziggy Stardust",
+        "incorrectas": [
+          "Major Tom",
+          "Starman",
+          "Space Oddity"
+        ]
+      }
+    ],
+    "dire-straits": [
+      {
+        "id": "dire-straits-voz",
+        "dificultad": 2,
+        "pregunta": "¿Quién era el cantante y guitarrista?",
+        "correcta": "Mark Knopfler",
+        "incorrectas": [
+          "Eric Clapton",
+          "Sting",
+          "Phil Collins"
+        ]
+      }
+    ],
+    "eminem": [
+      {
+        "id": "eminem-ciudad",
+        "dificultad": 2,
+        "pregunta": "¿De qué ciudad es Eminem?",
+        "correcta": "Detroit",
+        "incorrectas": [
+          "Chicago",
+          "Nueva York",
+          "Los Ángeles"
+        ]
+      },
+      {
+        "id": "eminem-pelicula",
+        "dificultad": 2,
+        "pregunta": "¿En qué película actuó contando su historia?",
+        "correcta": "8 Mile",
+        "incorrectas": [
+          "Get Rich or Die Tryin",
+          "Straight Outta Compton",
+          "Hustle & Flow"
+        ]
+      }
+    ],
+    "gnarls-barkley": [
+      {
+        "id": "gnarls-barkley-voz",
+        "dificultad": 3,
+        "pregunta": "¿Qué cantante formaba el dúo con Danger Mouse?",
+        "correcta": "CeeLo Green",
+        "incorrectas": [
+          "Pharrell Williams",
+          "Kanye West",
+          "John Legend"
+        ]
+      }
+    ],
+    "hozier": [
+      {
+        "id": "hozier-pais",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es Hozier?",
+        "correcta": "Irlanda",
+        "incorrectas": [
+          "Escocia",
+          "Inglaterra",
+          "Canadá"
+        ]
+      }
+    ],
+    "inxs": [
+      {
+        "id": "inxs-voz",
+        "dificultad": 2,
+        "pregunta": "¿Quién era el cantante de INXS?",
+        "correcta": "Michael Hutchence",
+        "incorrectas": [
+          "Bono",
+          "Jim Kerr",
+          "Simon Le Bon"
+        ]
+      }
+    ],
+    "keane": [
+      {
+        "id": "keane-sin-guitarra",
+        "dificultad": 3,
+        "pregunta": "¿Qué instrumento faltaba en los primeros discos de Keane?",
+        "correcta": "La guitarra",
+        "incorrectas": [
+          "El piano",
+          "La batería",
+          "El bajo"
+        ]
+      }
+    ],
+    "led-zeppelin": [
+      {
+        "id": "led-zeppelin-voz",
+        "dificultad": 2,
+        "pregunta": "¿Quién era el cantante de Led Zeppelin?",
+        "correcta": "Robert Plant",
+        "incorrectas": [
+          "Ozzy Osbourne",
+          "Roger Daltrey",
+          "Mick Jagger"
+        ]
+      }
+    ],
+    "linkin-park": [
+      {
+        "id": "linkin-park-voz",
+        "dificultad": 2,
+        "pregunta": "¿Quién era la voz principal de Linkin Park?",
+        "correcta": "Chester Bennington",
+        "incorrectas": [
+          "Chris Cornell",
+          "Scott Weiland",
+          "Serj Tankian"
+        ]
+      }
+    ],
+    "mark-ronson": [
+      {
+        "id": "mark-ronson-uptown",
+        "dificultad": 2,
+        "pregunta": "¿Con quién grabó Mark Ronson \"Uptown Funk\"?",
+        "correcta": "Bruno Mars",
+        "incorrectas": [
+          "Pharrell Williams",
+          "Justin Timberlake",
+          "The Weeknd"
+        ]
+      }
+    ],
+    "milky-chance": [
+      {
+        "id": "milky-chance-pais",
+        "dificultad": 3,
+        "pregunta": "¿De qué país es Milky Chance?",
+        "correcta": "Alemania",
+        "incorrectas": [
+          "Países Bajos",
+          "Suecia",
+          "Austria"
+        ]
+      }
+    ],
+    "muse": [
+      {
+        "id": "muse-voz",
+        "dificultad": 3,
+        "pregunta": "¿Quién es el cantante de Muse?",
+        "correcta": "Matt Bellamy",
+        "incorrectas": [
+          "Chris Martin",
+          "Tom Chaplin",
+          "Thom Yorke"
+        ]
+      }
+    ],
+    "nirvana": [
+      {
+        "id": "nirvana-ciudad",
+        "dificultad": 2,
+        "pregunta": "¿De qué zona de Estados Unidos salió Nirvana?",
+        "correcta": "Seattle",
+        "incorrectas": [
+          "Nueva York",
+          "Los Ángeles",
+          "Chicago"
+        ]
+      },
+      {
+        "id": "nirvana-voz",
+        "dificultad": 1,
+        "pregunta": "¿Quién era el cantante de Nirvana?",
+        "correcta": "Kurt Cobain",
+        "incorrectas": [
+          "Eddie Vedder",
+          "Dave Grohl",
+          "Layne Staley"
+        ]
+      }
+    ],
+    "rag-n-bone-man": [
+      {
+        "id": "rag-n-bone-man-nombre",
+        "dificultad": 3,
+        "pregunta": "¿Cuál es el nombre real de Rag'n'Bone Man?",
+        "correcta": "Rory Graham",
+        "incorrectas": [
+          "Ed Sheeran",
+          "Tom Walker",
+          "James Arthur"
+        ]
+      }
+    ],
+    "simple-minds": [
+      {
+        "id": "simple-minds-pelicula",
+        "dificultad": 3,
+        "pregunta": "¿En qué película sonó \"Don't You (Forget About Me)\"?",
+        "correcta": "El club de los cinco",
+        "incorrectas": [
+          "Volver al futuro",
+          "Top Gun",
+          "Footloose"
+        ]
+      },
+      {
+        "id": "simple-minds-pais",
+        "dificultad": 3,
+        "pregunta": "¿De dónde es Simple Minds?",
+        "correcta": "Escocia",
+        "incorrectas": [
+          "Irlanda",
+          "Gales",
+          "Australia"
+        ]
+      }
+    ],
+    "slash": [
+      {
+        "id": "slash-banda",
+        "dificultad": 1,
+        "pregunta": "¿En qué banda fue guitarrista Slash?",
+        "correcta": "Guns N' Roses",
+        "incorrectas": [
+          "Metallica",
+          "Bon Jovi",
+          "Aerosmith"
+        ]
+      }
+    ],
+    "stevie-nicks": [
+      {
+        "id": "stevie-nicks-banda",
+        "dificultad": 2,
+        "pregunta": "¿En qué banda cantaba Stevie Nicks?",
+        "correcta": "Fleetwood Mac",
+        "incorrectas": [
+          "The Eagles",
+          "The Pretenders",
+          "Heart"
+        ]
+      }
+    ],
+    "the-human-league": [
+      {
+        "id": "the-human-league-ciudad",
+        "dificultad": 3,
+        "pregunta": "¿De qué ciudad inglesa es The Human League?",
+        "correcta": "Sheffield",
+        "incorrectas": [
+          "Birmingham",
+          "Leeds",
+          "Bristol"
+        ]
+      }
+    ],
+    "the-rasmus": [
+      {
+        "id": "the-rasmus-pais",
+        "dificultad": 3,
+        "pregunta": "¿De qué país es The Rasmus?",
+        "correcta": "Finlandia",
+        "incorrectas": [
+          "Suecia",
+          "Noruega",
+          "Dinamarca"
+        ]
+      }
+    ],
+    "the-rolling-stones": [
+      {
+        "id": "the-rolling-stones-voz",
+        "dificultad": 1,
+        "pregunta": "¿Quién es el cantante de los Rolling Stones?",
+        "correcta": "Mick Jagger",
+        "incorrectas": [
+          "Keith Richards",
+          "Ron Wood",
+          "Charlie Watts"
+        ]
+      }
+    ],
+    "abel-pintos": [
+      {
+        "id": "abel-pintos-ciudad",
+        "dificultad": 2,
+        "pregunta": "¿De qué ciudad es Abel Pintos?",
+        "correcta": "Bahía Blanca",
+        "incorrectas": [
+          "Tandil",
+          "Mar del Plata",
+          "Santa Rosa"
+        ]
+      }
+    ],
+    "leon-gieco": [
+      {
+        "id": "leon-gieco-provincia",
+        "dificultad": 2,
+        "pregunta": "¿De qué provincia es León Gieco?",
+        "correcta": "Santa Fe",
+        "incorrectas": [
+          "Córdoba",
+          "Buenos Aires",
+          "Entre Ríos"
+        ]
+      },
+      {
+        "id": "leon-gieco-ushuaia",
+        "dificultad": 2,
+        "pregunta": "¿Cómo se llamó su proyecto recorriendo el país con músicos de cada región?",
+        "correcta": "De Ushuaia a La Quiaca",
+        "incorrectas": [
+          "Mundo Alas",
+          "Bandidos Rurales",
+          "Por favor, perdón y gracias"
+        ]
+      }
+    ],
+    "luciano-pereyra": [
+      {
+        "id": "luciano-pereyra-ciudad",
+        "dificultad": 3,
+        "pregunta": "¿De qué ciudad es Luciano Pereyra?",
+        "correcta": "Luján",
+        "incorrectas": [
+          "Pergamino",
+          "Junín",
+          "Chivilcoy"
+        ]
+      }
+    ],
+    "mercedes-sosa": [
+      {
+        "id": "mercedes-sosa-apodo",
+        "dificultad": 1,
+        "pregunta": "¿Cuál era el apodo de Mercedes Sosa?",
+        "correcta": "La Negra",
+        "incorrectas": [
+          "La Tana",
+          "La Gringa",
+          "La Morocha"
+        ]
+      },
+      {
+        "id": "mercedes-sosa-provincia",
+        "dificultad": 2,
+        "pregunta": "¿De qué provincia era?",
+        "correcta": "Tucumán",
+        "incorrectas": [
+          "Salta",
+          "Santiago del Estero",
+          "Jujuy"
+        ]
+      }
+    ],
+    "palito-ortega": [
+      {
+        "id": "palito-ortega-provincia",
+        "dificultad": 2,
+        "pregunta": "¿De qué provincia es Palito Ortega, que llegó a ser su gobernador?",
+        "correcta": "Tucumán",
+        "incorrectas": [
+          "Catamarca",
+          "La Rioja",
+          "Salta"
+        ]
+      }
+    ],
+    "patricia-sosa": [
+      {
+        "id": "patricia-sosa-banda",
+        "dificultad": 3,
+        "pregunta": "¿En qué banda de rock cantó antes de ser solista?",
+        "correcta": "La Torre",
+        "incorrectas": [
+          "Virus",
+          "Viuda e Hijas de Roque Enroll",
+          "Los Twist"
+        ]
+      }
+    ],
+    "sergio-denis": [
+      {
+        "id": "sergio-denis-canchas",
+        "dificultad": 2,
+        "pregunta": "¿Qué canción de Sergio Denis se canta en las canchas?",
+        "correcta": "Te quiero tanto",
+        "incorrectas": [
+          "Un poco loco",
+          "Cómo estás, querida",
+          "Gigante chiquito"
+        ]
+      }
+    ],
+    "valeria-lynch": [
+      {
+        "id": "valeria-lynch-tema",
+        "dificultad": 2,
+        "pregunta": "¿Cuál es uno de sus mayores éxitos?",
+        "correcta": "Me das cada día más",
+        "incorrectas": [
+          "Aprender a volar",
+          "Endúlzame los oídos",
+          "Lo quiero a morir"
+        ]
+      }
+    ],
+    "gilda": [
+      {
+        "id": "gilda-nombre",
+        "dificultad": 3,
+        "pregunta": "¿Cuál era el nombre real de Gilda?",
+        "correcta": "Miriam Alejandra Bianchi",
+        "incorrectas": [
+          "Marcela Morelo",
+          "Karina Jesica Tejeda",
+          "Lía Crucet"
+        ]
+      },
+      {
+        "id": "gilda-oficio",
+        "dificultad": 2,
+        "pregunta": "¿De qué trabajaba Gilda antes de cantar?",
+        "correcta": "Maestra jardinera",
+        "incorrectas": [
+          "Enfermera",
+          "Peluquera",
+          "Secretaria"
+        ]
+      },
+      {
+        "id": "gilda-disco",
+        "dificultad": 2,
+        "pregunta": "¿Cuál fue su último disco de estudio, el más exitoso?",
+        "correcta": "Corazón valiente",
+        "incorrectas": [
+          "Pasito a pasito",
+          "La única",
+          "Entre el cielo y la tierra"
+        ]
+      }
+    ],
+    "rafaga": [
+      {
+        "id": "rafaga-debut",
+        "dificultad": 3,
+        "pregunta": "¿Cómo se llamó el primer disco de Ráfaga?",
+        "correcta": "Soplando fuerte",
+        "incorrectas": [
+          "Imparables",
+          "Marca registrada",
+          "Vuela"
+        ]
+      }
+    ],
+    "karina": [
+      {
+        "id": "karina-apodo",
+        "dificultad": 1,
+        "pregunta": "¿Cómo le dicen a Karina?",
+        "correcta": "La Princesita",
+        "incorrectas": [
+          "La Reina",
+          "La Bandida",
+          "La Sole"
+        ]
+      }
+    ],
+    "los-palmeras": [
+      {
+        "id": "los-palmeras-provincia",
+        "dificultad": 2,
+        "pregunta": "¿De qué provincia son Los Palmeras?",
+        "correcta": "Santa Fe",
+        "incorrectas": [
+          "Córdoba",
+          "Corrientes",
+          "Entre Ríos"
+        ]
+      }
+    ],
+    "rodrigo": [
+      {
+        "id": "rodrigo-apodo",
+        "dificultad": 1,
+        "pregunta": "¿Cuál era el apodo de Rodrigo?",
+        "correcta": "El Potro",
+        "incorrectas": [
+          "El Mono",
+          "La Mona",
+          "El Pibe"
+        ]
+      },
+      {
+        "id": "rodrigo-cordobes",
+        "dificultad": 2,
+        "pregunta": "¿Qué canción de Rodrigo habla de su provincia?",
+        "correcta": "Soy cordobés",
+        "incorrectas": [
+          "Fue lo mejor del amor",
+          "Lo mejor del amor",
+          "Ocho cuarenta"
+        ]
+      }
+    ],
+    "luck-ra": [
+      {
+        "id": "luck-ra-provincia",
+        "dificultad": 2,
+        "pregunta": "¿De qué provincia es Luck Ra?",
+        "correcta": "Córdoba",
+        "incorrectas": [
+          "Santa Fe",
+          "Mendoza",
+          "Buenos Aires"
+        ]
+      }
+    ],
+    "banda-xxi": [
+      {
+        "id": "banda-xxi-provincia",
+        "dificultad": 2,
+        "pregunta": "¿De qué provincia es Banda XXI?",
+        "correcta": "Córdoba",
+        "incorrectas": [
+          "Tucumán",
+          "Santa Fe",
+          "San Luis"
+        ]
+      }
+    ],
+    "el-polaco": [
+      {
+        "id": "el-polaco-nombre",
+        "dificultad": 3,
+        "pregunta": "¿Cuál es el nombre real de El Polaco?",
+        "correcta": "Ezequiel Cwirkaluk",
+        "incorrectas": [
+          "Ezequiel Lavezzi",
+          "Damián Córdoba",
+          "Pablo Lescano"
+        ]
+      }
+    ],
+    "lali": [
+      {
+        "id": "lali-tira",
+        "dificultad": 2,
+        "pregunta": "¿En qué tira juvenil se hizo conocida Lali?",
+        "correcta": "Casi Ángeles",
+        "incorrectas": [
+          "Patito Feo",
+          "Floricienta",
+          "Chiquititas"
+        ]
+      }
+    ],
+    "rosalia": [
+      {
+        "id": "rosalia-disco",
+        "dificultad": 2,
+        "pregunta": "¿Qué disco de Rosalía incluye \"Malamente\"?",
+        "correcta": "El mal querer",
+        "incorrectas": [
+          "Motomami",
+          "Los Ángeles",
+          "Lux"
+        ]
+      },
+      {
+        "id": "rosalia-ciudad",
+        "dificultad": 3,
+        "pregunta": "¿De dónde es Rosalía?",
+        "correcta": "Cerca de Barcelona",
+        "incorrectas": [
+          "Sevilla",
+          "Madrid",
+          "Valencia"
+        ]
+      }
+    ],
+    "david-bisbal": [
+      {
+        "id": "david-bisbal-programa",
+        "dificultad": 2,
+        "pregunta": "¿En qué programa de TV se hizo conocido David Bisbal?",
+        "correcta": "Operación Triunfo",
+        "incorrectas": [
+          "La Voz",
+          "Factor X",
+          "Got Talent"
+        ]
+      }
+    ],
+    "paulina-rubio": [
+      {
+        "id": "paulina-rubio-grupo",
+        "dificultad": 2,
+        "pregunta": "¿En qué grupo infantil empezó Paulina Rubio?",
+        "correcta": "Timbiriche",
+        "incorrectas": [
+          "Menudo",
+          "Parchís",
+          "Onda Vaselina"
+        ]
+      }
+    ],
+    "belinda": [
+      {
+        "id": "belinda-novela",
+        "dificultad": 3,
+        "pregunta": "¿En qué novela infantil se hizo conocida Belinda?",
+        "correcta": "Cómplices al rescate",
+        "incorrectas": [
+          "Carrusel",
+          "Chiquititas",
+          "Amigos x siempre"
+        ]
+      }
+    ],
+    "kudai": [
+      {
+        "id": "kudai-pais",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es Kudai?",
+        "correcta": "Chile",
+        "incorrectas": [
+          "México",
+          "Uruguay",
+          "Perú"
+        ]
+      }
+    ],
+    "xuxa": [
+      {
+        "id": "xuxa-pais",
+        "dificultad": 1,
+        "pregunta": "¿De qué país es Xuxa?",
+        "correcta": "Brasil",
+        "incorrectas": [
+          "Portugal",
+          "Argentina",
+          "Uruguay"
+        ]
+      }
+    ],
+    "isabel-pantoja": [
+      {
+        "id": "isabel-pantoja-ciudad",
+        "dificultad": 3,
+        "pregunta": "¿De qué ciudad es Isabel Pantoja?",
+        "correcta": "Sevilla",
+        "incorrectas": [
+          "Madrid",
+          "Málaga",
+          "Cádiz"
+        ]
+      }
+    ],
+    "christina-aguilera": [
+      {
+        "id": "christina-aguilera-programa",
+        "dificultad": 3,
+        "pregunta": "¿En qué programa infantil de Disney empezó Christina Aguilera?",
+        "correcta": "The Mickey Mouse Club",
+        "incorrectas": [
+          "Hannah Montana",
+          "Barney",
+          "Plaza Sésamo"
+        ]
+      }
+    ],
+    "eros-ramazzotti": [
+      {
+        "id": "eros-ramazzotti-pais",
+        "dificultad": 1,
+        "pregunta": "¿De qué país es Eros Ramazzotti?",
+        "correcta": "Italia",
+        "incorrectas": [
+          "España",
+          "Francia",
+          "Argentina"
+        ]
+      }
+    ],
+    "alex-ubago": [
+      {
+        "id": "alex-ubago-pais",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es Alex Ubago?",
+        "correcta": "España",
+        "incorrectas": [
+          "México",
+          "Argentina",
+          "Colombia"
+        ]
+      }
+    ],
+    "azucar-moreno": [
+      {
+        "id": "azucar-moreno-eurovision",
+        "dificultad": 3,
+        "pregunta": "¿En qué concurso representaron a España en 1990?",
+        "correcta": "Eurovisión",
+        "incorrectas": [
+          "Festival de Viña del Mar",
+          "Festival OTI",
+          "Sanremo"
+        ]
+      }
+    ],
+    "india-martinez": [
+      {
+        "id": "india-martinez-pais",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es India Martínez?",
+        "correcta": "España",
+        "incorrectas": [
+          "India",
+          "México",
+          "Colombia"
+        ]
+      }
+    ],
+    "alexis-y-fido": [
+      {
+        "id": "alexis-y-fido-pais",
+        "dificultad": 2,
+        "pregunta": "¿De dónde es el dúo Alexis y Fido?",
+        "correcta": "Puerto Rico",
+        "incorrectas": [
+          "Panamá",
+          "República Dominicana",
+          "Colombia"
+        ]
+      }
+    ],
+    "angel-y-khriz": [
+      {
+        "id": "angel-y-khriz-pais",
+        "dificultad": 2,
+        "pregunta": "¿De dónde es el dúo Ángel y Khriz?",
+        "correcta": "Puerto Rico",
+        "incorrectas": [
+          "Panamá",
+          "Cuba",
+          "Venezuela"
+        ]
+      }
+    ],
+    "hector-el-father": [
+      {
+        "id": "hector-el-father-retiro",
+        "dificultad": 3,
+        "pregunta": "¿A qué se dedicó Héctor \"El Father\" tras dejar el reggaetón en 2008?",
+        "correcta": "A la religión, como pastor",
+        "incorrectas": [
+          "Al boxeo",
+          "A la política",
+          "A la actuación"
+        ]
+      }
+    ],
+    "la-factoria": [
+      {
+        "id": "la-factoria-pais",
+        "dificultad": 3,
+        "pregunta": "¿De qué país es La Factoría?",
+        "correcta": "Panamá",
+        "incorrectas": [
+          "Puerto Rico",
+          "Colombia",
+          "Venezuela"
+        ]
+      }
+    ],
+    "makano": [
+      {
+        "id": "makano-pais",
+        "dificultad": 3,
+        "pregunta": "¿De qué país es Makano?",
+        "correcta": "Panamá",
+        "incorrectas": [
+          "Costa Rica",
+          "Puerto Rico",
+          "Honduras"
+        ]
+      }
+    ],
+    "plan-b": [
+      {
+        "id": "plan-b-integrantes",
+        "dificultad": 3,
+        "pregunta": "¿Quiénes forman Plan B?",
+        "correcta": "Chencho y Maldy",
+        "incorrectas": [
+          "Wisin y Yandel",
+          "Zion y Lennox",
+          "Ángel y Khriz"
+        ]
+      },
+      {
+        "id": "plan-b-pais",
+        "dificultad": 2,
+        "pregunta": "¿De dónde es el dúo Plan B?",
+        "correcta": "Puerto Rico",
+        "incorrectas": [
+          "Panamá",
+          "República Dominicana",
+          "Colombia"
+        ]
+      }
+    ],
+    "tiago-pzk": [
+      {
+        "id": "tiago-pzk-pais",
+        "dificultad": 1,
+        "pregunta": "¿De qué país es Tiago PZK?",
+        "correcta": "Argentina",
+        "incorrectas": [
+          "Uruguay",
+          "Chile",
+          "México"
+        ]
+      }
+    ],
+    "j-alvarez": [
+      {
+        "id": "j-alvarez-pais",
+        "dificultad": 3,
+        "pregunta": "¿De dónde es J Álvarez?",
+        "correcta": "Puerto Rico",
+        "incorrectas": [
+          "Panamá",
+          "Colombia",
+          "República Dominicana"
+        ]
+      }
+    ],
+    "las-ketchup": [
+      {
+        "id": "las-ketchup-pais",
+        "dificultad": 1,
+        "pregunta": "¿De qué país son Las Ketchup?",
+        "correcta": "España",
+        "incorrectas": [
+          "México",
+          "Argentina",
+          "Cuba"
+        ]
+      },
+      {
+        "id": "las-ketchup-hermanas",
+        "dificultad": 2,
+        "pregunta": "¿Qué tienen en común las integrantes de Las Ketchup?",
+        "correcta": "Son hermanas",
+        "incorrectas": [
+          "Son primas",
+          "Son compañeras de colegio",
+          "Son madre e hijas"
+        ]
+      }
+    ],
+    "nicky-jam": [
+      {
+        "id": "nicky-jam-equis",
+        "dificultad": 2,
+        "pregunta": "¿Con quién grabó \"X (Equis)\"?",
+        "correcta": "J Balvin",
+        "incorrectas": [
+          "Maluma",
+          "Ozuna",
+          "Daddy Yankee"
+        ]
+      }
+    ],
+    "ozuna": [
+      {
+        "id": "ozuna-pais",
+        "dificultad": 2,
+        "pregunta": "¿De dónde es Ozuna?",
+        "correcta": "Puerto Rico",
+        "incorrectas": [
+          "Colombia",
+          "Panamá",
+          "República Dominicana"
+        ]
+      }
+    ],
+    "zion-lennox": [
+      {
+        "id": "zion-lennox-pais",
+        "dificultad": 2,
+        "pregunta": "¿De dónde es el dúo Zion & Lennox?",
+        "correcta": "Puerto Rico",
+        "incorrectas": [
+          "Panamá",
+          "Cuba",
+          "Venezuela"
+        ]
+      }
+    ],
+    "pitbull": [
+      {
+        "id": "pitbull-apodo",
+        "dificultad": 2,
+        "pregunta": "¿Cuál es el apodo de Pitbull?",
+        "correcta": "Mr. Worldwide",
+        "incorrectas": [
+          "El Jefe",
+          "The Big Boss",
+          "El Mago"
+        ]
+      }
+    ],
+    "aventura": [
+      {
+        "id": "aventura-voz",
+        "dificultad": 2,
+        "pregunta": "¿Quién era la voz de Aventura?",
+        "correcta": "Romeo Santos",
+        "incorrectas": [
+          "Prince Royce",
+          "Marc Anthony",
+          "Juan Luis Guerra"
+        ]
+      },
+      {
+        "id": "aventura-genero",
+        "dificultad": 2,
+        "pregunta": "¿Qué género tocaba Aventura?",
+        "correcta": "Bachata",
+        "incorrectas": [
+          "Salsa",
+          "Merengue",
+          "Vallenato"
+        ]
+      }
+    ],
+    "cafe-tacvba": [
+      {
+        "id": "cafe-tacvba-pais",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es Café Tacvba?",
+        "correcta": "México",
+        "incorrectas": [
+          "Colombia",
+          "Chile",
+          "España"
+        ]
+      }
+    ],
+    "tego-calderon": [
+      {
+        "id": "tego-calderon-pais",
+        "dificultad": 2,
+        "pregunta": "¿De dónde es Tego Calderón?",
+        "correcta": "Puerto Rico",
+        "incorrectas": [
+          "Panamá",
+          "Cuba",
+          "República Dominicana"
+        ]
+      }
+    ],
+    "cnco": [
+      {
+        "id": "cnco-reality",
+        "dificultad": 3,
+        "pregunta": "¿En qué programa de TV se formó CNCO?",
+        "correcta": "La Banda",
+        "incorrectas": [
+          "La Voz",
+          "Operación Triunfo",
+          "Factor X"
+        ]
+      }
+    ],
+    "prince-royce": [
+      {
+        "id": "prince-royce-genero",
+        "dificultad": 2,
+        "pregunta": "¿Qué género hizo famoso a Prince Royce?",
+        "correcta": "Bachata",
+        "incorrectas": [
+          "Reggaetón",
+          "Salsa",
+          "Cumbia"
+        ]
+      }
+    ],
+    "natti-natasha": [
+      {
+        "id": "natti-natasha-pais",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es Natti Natasha?",
+        "correcta": "República Dominicana",
+        "incorrectas": [
+          "Puerto Rico",
+          "Venezuela",
+          "Colombia"
+        ]
+      }
+    ],
+    "ana-gabriel": [
+      {
+        "id": "ana-gabriel-pais",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es Ana Gabriel?",
+        "correcta": "México",
+        "incorrectas": [
+          "España",
+          "Venezuela",
+          "Chile"
+        ]
+      }
+    ],
+    "paquita-la-del-barrio": [
+      {
+        "id": "paquita-la-del-barrio-rata",
+        "dificultad": 2,
+        "pregunta": "¿Qué canción de Paquita la del Barrio insulta a una \"rata de dos patas\"?",
+        "correcta": "Rata de dos patas",
+        "incorrectas": [
+          "Tres veces te engañé",
+          "Me saludas a la tuya",
+          "Cheque en blanco"
+        ]
+      }
+    ],
+    "natalia-jimenez": [
+      {
+        "id": "natalia-jimenez-banda",
+        "dificultad": 2,
+        "pregunta": "¿En qué banda cantaba Natalia Jiménez?",
+        "correcta": "La Quinta Estación",
+        "incorrectas": [
+          "La Oreja de Van Gogh",
+          "Jarabe de Palo",
+          "Camila"
+        ]
+      }
+    ],
+    "los-pibes-chorros": [
+      {
+        "id": "los-pibes-chorros-genero",
+        "dificultad": 2,
+        "pregunta": "¿Qué género tocan Los Pibes Chorros?",
+        "correcta": "Cumbia villera",
+        "incorrectas": [
+          "Cuarteto",
+          "Reggaetón",
+          "Cumbia santafesina"
+        ]
+      }
+    ],
+    "yerba-brava": [
+      {
+        "id": "yerba-brava-genero",
+        "dificultad": 2,
+        "pregunta": "¿Qué género toca Yerba Brava?",
+        "correcta": "Cumbia villera",
+        "incorrectas": [
+          "Cuarteto",
+          "Rock barrial",
+          "Reggae"
+        ]
+      }
+    ],
+    "amar-azul": [
+      {
+        "id": "amar-azul-ciudad",
+        "dificultad": 3,
+        "pregunta": "¿En qué localidad se formó Amar Azul?",
+        "correcta": "Tigre",
+        "incorrectas": [
+          "San Martín",
+          "Quilmes",
+          "Lanús"
+        ]
+      }
+    ],
+    "joey-montana": [
+      {
+        "id": "joey-montana-pais",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es Joey Montana?",
+        "correcta": "Panamá",
+        "incorrectas": [
+          "Puerto Rico",
+          "Colombia",
+          "Venezuela"
+        ]
+      }
+    ],
+    "tito-el-bambino": [
+      {
+        "id": "tito-el-bambino-pais",
+        "dificultad": 2,
+        "pregunta": "¿De dónde es Tito \"El Bambino\"?",
+        "correcta": "Puerto Rico",
+        "incorrectas": [
+          "Panamá",
+          "Cuba",
+          "Venezuela"
+        ]
+      }
+    ],
+    "nacho": [
+      {
+        "id": "nacho-pais",
+        "dificultad": 2,
+        "pregunta": "¿De qué país es Nacho, ex Chino y Nacho?",
+        "correcta": "Venezuela",
+        "incorrectas": [
+          "Colombia",
+          "Panamá",
+          "Puerto Rico"
+        ]
+      }
+    ],
+    "nejo-dalmata": [
+      {
+        "id": "nejo-dalmata-pais",
+        "dificultad": 2,
+        "pregunta": "¿De dónde es el dúo Ñejo y Dálmata?",
+        "correcta": "Puerto Rico",
+        "incorrectas": [
+          "Panamá",
+          "Colombia",
+          "República Dominicana"
+        ]
+      }
+    ],
+    "r-k-m-ken-y": [
+      {
+        "id": "r-k-m-ken-y-pais",
+        "dificultad": 2,
+        "pregunta": "¿De dónde es el dúo R.K.M & Ken-Y?",
+        "correcta": "Puerto Rico",
+        "incorrectas": [
+          "Panamá",
+          "Venezuela",
+          "Cuba"
+        ]
+      }
+    ],
+    "dj-goja": [
+      {
+        "id": "dj-goja-pais",
+        "dificultad": 3,
+        "pregunta": "¿De qué país es DJ Goja?",
+        "correcta": "Rumania",
+        "incorrectas": [
+          "Alemania",
+          "Suecia",
+          "Polonia"
         ]
       }
     ],
@@ -7890,5 +11235,909 @@
         ]
       }
     ]
-  }
+  },
+  "geografia": [
+    {
+      "id": "geo-canberra",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es la capital de Australia?",
+      "correcta": "Canberra",
+      "incorrectas": [
+        "Sídney",
+        "Melbourne",
+        "Perth"
+      ]
+    },
+    {
+      "id": "geo-ottawa",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es la capital de Canadá?",
+      "correcta": "Ottawa",
+      "incorrectas": [
+        "Toronto",
+        "Montreal",
+        "Vancouver"
+      ]
+    },
+    {
+      "id": "geo-brasilia",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es la capital de Brasil?",
+      "correcta": "Brasilia",
+      "incorrectas": [
+        "Río de Janeiro",
+        "San Pablo",
+        "Salvador"
+      ]
+    },
+    {
+      "id": "geo-ankara",
+      "dificultad": 3,
+      "pregunta": "¿Cuál es la capital de Turquía?",
+      "correcta": "Ankara",
+      "incorrectas": [
+        "Estambul",
+        "Esmirna",
+        "Antalya"
+      ]
+    },
+    {
+      "id": "geo-wellington",
+      "dificultad": 3,
+      "pregunta": "¿Cuál es la capital de Nueva Zelanda?",
+      "correcta": "Wellington",
+      "incorrectas": [
+        "Auckland",
+        "Christchurch",
+        "Queenstown"
+      ]
+    },
+    {
+      "id": "geo-rabat",
+      "dificultad": 3,
+      "pregunta": "¿Cuál es la capital de Marruecos?",
+      "correcta": "Rabat",
+      "incorrectas": [
+        "Casablanca",
+        "Marrakech",
+        "Fez"
+      ]
+    },
+    {
+      "id": "geo-berna",
+      "dificultad": 3,
+      "pregunta": "¿Cuál es la capital de Suiza?",
+      "correcta": "Berna",
+      "incorrectas": [
+        "Zúrich",
+        "Ginebra",
+        "Basilea"
+      ]
+    },
+    {
+      "id": "geo-sucre",
+      "dificultad": 3,
+      "pregunta": "¿Cuál es la capital constitucional de Bolivia?",
+      "correcta": "Sucre",
+      "incorrectas": [
+        "La Paz",
+        "Cochabamba",
+        "Santa Cruz de la Sierra"
+      ]
+    },
+    {
+      "id": "geo-quito",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es la capital de Ecuador?",
+      "correcta": "Quito",
+      "incorrectas": [
+        "Guayaquil",
+        "Cuenca",
+        "Loja"
+      ]
+    },
+    {
+      "id": "geo-hanoi",
+      "dificultad": 3,
+      "pregunta": "¿Cuál es la capital de Vietnam?",
+      "correcta": "Hanói",
+      "incorrectas": [
+        "Ho Chi Minh",
+        "Da Nang",
+        "Hue"
+      ]
+    },
+    {
+      "id": "geo-cairo",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es la capital de Egipto?",
+      "correcta": "El Cairo",
+      "incorrectas": [
+        "Alejandría",
+        "Luxor",
+        "Guiza"
+      ]
+    },
+    {
+      "id": "geo-pretoria",
+      "dificultad": 3,
+      "pregunta": "¿Qué ciudad es la capital administrativa de Sudáfrica?",
+      "correcta": "Pretoria",
+      "incorrectas": [
+        "Johannesburgo",
+        "Ciudad del Cabo",
+        "Durban"
+      ]
+    },
+    {
+      "id": "geo-abuya",
+      "dificultad": 3,
+      "pregunta": "¿Cuál es la capital de Nigeria?",
+      "correcta": "Abuya",
+      "incorrectas": [
+        "Lagos",
+        "Kano",
+        "Ibadán"
+      ]
+    },
+    {
+      "id": "geo-delhi",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es la capital de la India?",
+      "correcta": "Nueva Delhi",
+      "incorrectas": [
+        "Bombay",
+        "Calcuta",
+        "Bangalore"
+      ]
+    },
+    {
+      "id": "geo-seul",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es la capital de Corea del Sur?",
+      "correcta": "Seúl",
+      "incorrectas": [
+        "Busan",
+        "Incheon",
+        "Pionyang"
+      ]
+    },
+    {
+      "id": "geo-reikiavik",
+      "dificultad": 3,
+      "pregunta": "¿Cuál es la capital de Islandia?",
+      "correcta": "Reikiavik",
+      "incorrectas": [
+        "Oslo",
+        "Helsinki",
+        "Copenhague"
+      ]
+    },
+    {
+      "id": "geo-oslo",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es la capital de Noruega?",
+      "correcta": "Oslo",
+      "incorrectas": [
+        "Estocolmo",
+        "Copenhague",
+        "Helsinki"
+      ]
+    },
+    {
+      "id": "geo-dublin",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es la capital de Irlanda?",
+      "correcta": "Dublín",
+      "incorrectas": [
+        "Belfast",
+        "Cork",
+        "Edimburgo"
+      ]
+    },
+    {
+      "id": "geo-lisboa",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es la capital de Portugal?",
+      "correcta": "Lisboa",
+      "incorrectas": [
+        "Oporto",
+        "Coímbra",
+        "Faro"
+      ]
+    },
+    {
+      "id": "geo-amazonas",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es el río más caudaloso del mundo?",
+      "correcta": "Amazonas",
+      "incorrectas": [
+        "Nilo",
+        "Misisipi",
+        "Yangtsé"
+      ]
+    },
+    {
+      "id": "geo-aconcagua",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es la montaña más alta de América?",
+      "correcta": "Aconcagua",
+      "incorrectas": [
+        "Ojos del Salado",
+        "Chimborazo",
+        "Huascarán"
+      ]
+    },
+    {
+      "id": "geo-everest",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es la montaña más alta del mundo?",
+      "correcta": "Everest",
+      "incorrectas": [
+        "K2",
+        "Kilimanjaro",
+        "Mont Blanc"
+      ]
+    },
+    {
+      "id": "geo-atacama",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es el desierto más árido del mundo?",
+      "correcta": "Atacama",
+      "incorrectas": [
+        "Sahara",
+        "Gobi",
+        "Kalahari"
+      ]
+    },
+    {
+      "id": "geo-titicaca",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es el lago navegable más alto del mundo?",
+      "correcta": "Titicaca",
+      "incorrectas": [
+        "Nahuel Huapi",
+        "Poopó",
+        "Maracaibo"
+      ]
+    },
+    {
+      "id": "geo-iguazu",
+      "dificultad": 2,
+      "pregunta": "¿En qué provincia están las Cataratas del Iguazú?",
+      "correcta": "Misiones",
+      "incorrectas": [
+        "Corrientes",
+        "Salta",
+        "Chaco"
+      ]
+    },
+    {
+      "id": "geo-perito-moreno",
+      "dificultad": 2,
+      "pregunta": "¿En qué provincia está el glaciar Perito Moreno?",
+      "correcta": "Santa Cruz",
+      "incorrectas": [
+        "Chubut",
+        "Tierra del Fuego",
+        "Neuquén"
+      ]
+    },
+    {
+      "id": "geo-provincia-grande",
+      "dificultad": 3,
+      "pregunta": "¿Cuál es la provincia argentina más grande?",
+      "correcta": "Buenos Aires",
+      "incorrectas": [
+        "Santa Cruz",
+        "Chubut",
+        "Córdoba"
+      ]
+    },
+    {
+      "id": "geo-provincia-chica",
+      "dificultad": 3,
+      "pregunta": "¿Cuál es la provincia argentina más chica?",
+      "correcta": "Tucumán",
+      "incorrectas": [
+        "Jujuy",
+        "Misiones",
+        "Catamarca"
+      ]
+    },
+    {
+      "id": "geo-drake",
+      "dificultad": 3,
+      "pregunta": "¿Qué paso separa Sudamérica de la Antártida?",
+      "correcta": "Pasaje de Drake",
+      "incorrectas": [
+        "Canal de Beagle",
+        "Estrecho de Magallanes",
+        "Canal de Panamá"
+      ]
+    },
+    {
+      "id": "geo-gibraltar",
+      "dificultad": 2,
+      "pregunta": "¿Qué estrecho separa España de Marruecos?",
+      "correcta": "Gibraltar",
+      "incorrectas": [
+        "Bósforo",
+        "Magallanes",
+        "Ormuz"
+      ]
+    },
+    {
+      "id": "geo-pacifico",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es el océano más grande?",
+      "correcta": "Pacífico",
+      "incorrectas": [
+        "Atlántico",
+        "Índico",
+        "Ártico"
+      ]
+    },
+    {
+      "id": "geo-india",
+      "dificultad": 2,
+      "pregunta": "¿Qué país tiene más habitantes del mundo?",
+      "correcta": "India",
+      "incorrectas": [
+        "China",
+        "Estados Unidos",
+        "Indonesia"
+      ]
+    },
+    {
+      "id": "geo-rusia",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es el país más grande del mundo?",
+      "correcta": "Rusia",
+      "incorrectas": [
+        "Canadá",
+        "China",
+        "Estados Unidos"
+      ]
+    },
+    {
+      "id": "geo-vaticano",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es el país más chico del mundo?",
+      "correcta": "Ciudad del Vaticano",
+      "incorrectas": [
+        "Mónaco",
+        "San Marino",
+        "Liechtenstein"
+      ]
+    },
+    {
+      "id": "geo-petra",
+      "dificultad": 3,
+      "pregunta": "¿En qué país está la ciudad de Petra?",
+      "correcta": "Jordania",
+      "incorrectas": [
+        "Egipto",
+        "Israel",
+        "Siria"
+      ]
+    },
+    {
+      "id": "geo-pisa",
+      "dificultad": 2,
+      "pregunta": "¿En qué ciudad está la famosa torre inclinada?",
+      "correcta": "Pisa",
+      "incorrectas": [
+        "Florencia",
+        "Venecia",
+        "Milán"
+      ]
+    },
+    {
+      "id": "geo-angkor",
+      "dificultad": 3,
+      "pregunta": "¿En qué país está el templo de Angkor Wat?",
+      "correcta": "Camboya",
+      "incorrectas": [
+        "Tailandia",
+        "Vietnam",
+        "Laos"
+      ]
+    },
+    {
+      "id": "geo-limitrofes",
+      "dificultad": 2,
+      "pregunta": "¿Con cuántos países limita Argentina?",
+      "correcta": "5",
+      "incorrectas": [
+        "4",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "id": "geo-frontera-chile",
+      "dificultad": 2,
+      "pregunta": "¿Con qué país tiene Argentina su frontera más larga?",
+      "correcta": "Chile",
+      "incorrectas": [
+        "Bolivia",
+        "Brasil",
+        "Paraguay"
+      ]
+    },
+    {
+      "id": "geo-rio-uruguay",
+      "dificultad": 2,
+      "pregunta": "¿Qué río marca el límite entre Entre Ríos y Uruguay?",
+      "correcta": "Río Uruguay",
+      "incorrectas": [
+        "Río Paraná",
+        "Río Pilcomayo",
+        "Río Bermejo"
+      ]
+    },
+    {
+      "id": "geo-docta",
+      "dificultad": 2,
+      "pregunta": "¿Qué ciudad argentina es conocida como \"La Docta\"?",
+      "correcta": "Córdoba",
+      "incorrectas": [
+        "Salta",
+        "Mendoza",
+        "Rosario"
+      ]
+    },
+    {
+      "id": "geo-linda",
+      "dificultad": 2,
+      "pregunta": "¿Qué ciudad es conocida como \"La Linda\"?",
+      "correcta": "Salta",
+      "incorrectas": [
+        "San Salvador de Jujuy",
+        "San Miguel de Tucumán",
+        "Catamarca"
+      ]
+    },
+    {
+      "id": "geo-jardin",
+      "dificultad": 2,
+      "pregunta": "¿Qué provincia es conocida como \"el Jardín de la República\"?",
+      "correcta": "Tucumán",
+      "incorrectas": [
+        "Mendoza",
+        "Misiones",
+        "Entre Ríos"
+      ]
+    },
+    {
+      "id": "geo-talampaya",
+      "dificultad": 3,
+      "pregunta": "¿En qué provincia está el Parque Nacional Talampaya?",
+      "correcta": "La Rioja",
+      "incorrectas": [
+        "San Juan",
+        "Catamarca",
+        "Mendoza"
+      ]
+    },
+    {
+      "id": "geo-siete-colores",
+      "dificultad": 2,
+      "pregunta": "¿En qué provincia está el Cerro de los Siete Colores?",
+      "correcta": "Jujuy",
+      "incorrectas": [
+        "Salta",
+        "Catamarca",
+        "La Rioja"
+      ]
+    },
+    {
+      "id": "geo-rawson",
+      "dificultad": 3,
+      "pregunta": "¿Cuál es la capital de Chubut?",
+      "correcta": "Rawson",
+      "incorrectas": [
+        "Comodoro Rivadavia",
+        "Trelew",
+        "Puerto Madryn"
+      ]
+    },
+    {
+      "id": "geo-viedma",
+      "dificultad": 3,
+      "pregunta": "¿Cuál es la capital de Río Negro?",
+      "correcta": "Viedma",
+      "incorrectas": [
+        "San Carlos de Bariloche",
+        "General Roca",
+        "Cipolletti"
+      ]
+    },
+    {
+      "id": "geo-santa-rosa",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es la capital de La Pampa?",
+      "correcta": "Santa Rosa",
+      "incorrectas": [
+        "General Pico",
+        "Toay",
+        "Realicó"
+      ]
+    },
+    {
+      "id": "geo-parana",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es la capital de Entre Ríos?",
+      "correcta": "Paraná",
+      "incorrectas": [
+        "Concordia",
+        "Gualeguaychú",
+        "Concepción del Uruguay"
+      ]
+    },
+    {
+      "id": "geo-rio-gallegos",
+      "dificultad": 3,
+      "pregunta": "¿Cuál es la capital de Santa Cruz?",
+      "correcta": "Río Gallegos",
+      "incorrectas": [
+        "El Calafate",
+        "Caleta Olivia",
+        "Puerto Deseado"
+      ]
+    },
+    {
+      "id": "geo-ushuaia",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es la capital de Tierra del Fuego?",
+      "correcta": "Ushuaia",
+      "incorrectas": [
+        "Río Grande",
+        "Tolhuin",
+        "Río Gallegos"
+      ]
+    },
+    {
+      "id": "geo-mar-muerto",
+      "dificultad": 2,
+      "pregunta": "¿En qué mar se flota fácilmente por la cantidad de sal?",
+      "correcta": "Mar Muerto",
+      "incorrectas": [
+        "Mar Rojo",
+        "Mar Caspio",
+        "Mar Negro"
+      ]
+    },
+    {
+      "id": "geo-tamesis",
+      "dificultad": 2,
+      "pregunta": "¿Qué río atraviesa Londres?",
+      "correcta": "Támesis",
+      "incorrectas": [
+        "Sena",
+        "Danubio",
+        "Rin"
+      ]
+    },
+    {
+      "id": "geo-sena",
+      "dificultad": 2,
+      "pregunta": "¿Qué río atraviesa París?",
+      "correcta": "Sena",
+      "incorrectas": [
+        "Támesis",
+        "Loira",
+        "Ródano"
+      ]
+    },
+    {
+      "id": "geo-danubio",
+      "dificultad": 3,
+      "pregunta": "¿Qué río pasa por Viena, Budapest y Belgrado?",
+      "correcta": "Danubio",
+      "incorrectas": [
+        "Rin",
+        "Elba",
+        "Volga"
+      ]
+    },
+    {
+      "id": "geo-teotihuacan",
+      "dificultad": 2,
+      "pregunta": "¿En qué país están las pirámides de Teotihuacán?",
+      "correcta": "México",
+      "incorrectas": [
+        "Guatemala",
+        "Perú",
+        "Honduras"
+      ]
+    },
+    {
+      "id": "geo-carbon",
+      "dificultad": 3,
+      "pregunta": "¿Cuál es el punto más bajo de América?",
+      "correcta": "Laguna del Carbón",
+      "incorrectas": [
+        "Valle de la Muerte",
+        "Salinas Grandes",
+        "Lago Titicaca"
+      ]
+    },
+    {
+      "id": "geo-uyuni",
+      "dificultad": 2,
+      "pregunta": "¿En qué país está el Salar de Uyuni?",
+      "correcta": "Bolivia",
+      "incorrectas": [
+        "Chile",
+        "Perú",
+        "Argentina"
+      ]
+    },
+    {
+      "id": "geo-pascua",
+      "dificultad": 2,
+      "pregunta": "¿A qué país pertenece la Isla de Pascua?",
+      "correcta": "Chile",
+      "incorrectas": [
+        "Perú",
+        "Ecuador",
+        "Francia"
+      ]
+    },
+    {
+      "id": "geo-galapagos",
+      "dificultad": 2,
+      "pregunta": "¿A qué país pertenecen las Islas Galápagos?",
+      "correcta": "Ecuador",
+      "incorrectas": [
+        "Perú",
+        "Colombia",
+        "Chile"
+      ]
+    },
+    {
+      "id": "geo-fuji",
+      "dificultad": 2,
+      "pregunta": "¿En qué país está el Monte Fuji?",
+      "correcta": "Japón",
+      "incorrectas": [
+        "China",
+        "Corea del Sur",
+        "Filipinas"
+      ]
+    },
+    {
+      "id": "geo-panama",
+      "dificultad": 2,
+      "pregunta": "¿Qué canal une el océano Atlántico con el Pacífico?",
+      "correcta": "Canal de Panamá",
+      "incorrectas": [
+        "Canal de Suez",
+        "Canal de Beagle",
+        "Canal de la Mancha"
+      ]
+    },
+    {
+      "id": "geo-suez",
+      "dificultad": 2,
+      "pregunta": "¿Qué canal une el Mediterráneo con el Mar Rojo?",
+      "correcta": "Canal de Suez",
+      "incorrectas": [
+        "Canal de Panamá",
+        "Canal de Corinto",
+        "Canal de Kiel"
+      ]
+    },
+    {
+      "id": "geo-argelia",
+      "dificultad": 3,
+      "pregunta": "¿Cuál es el país más grande de África?",
+      "correcta": "Argelia",
+      "incorrectas": [
+        "Sudán",
+        "República Democrática del Congo",
+        "Libia"
+      ]
+    },
+    {
+      "id": "geo-segundo-sudamerica",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es el segundo país más grande de Sudamérica?",
+      "correcta": "Argentina",
+      "incorrectas": [
+        "Perú",
+        "Colombia",
+        "Bolivia"
+      ]
+    },
+    {
+      "id": "geo-espanola",
+      "dificultad": 3,
+      "pregunta": "¿Qué dos países comparten la isla La Española?",
+      "correcta": "Haití y República Dominicana",
+      "incorrectas": [
+        "Cuba y Haití",
+        "Puerto Rico y República Dominicana",
+        "Jamaica y Haití"
+      ]
+    },
+    {
+      "id": "geo-chernobil",
+      "dificultad": 2,
+      "pregunta": "¿En qué país está Chernóbil?",
+      "correcta": "Ucrania",
+      "incorrectas": [
+        "Rusia",
+        "Bielorrusia",
+        "Polonia"
+      ]
+    },
+    {
+      "id": "geo-amsterdam",
+      "dificultad": 2,
+      "pregunta": "¿Qué capital es famosa por sus canales y sus bicicletas?",
+      "correcta": "Ámsterdam",
+      "incorrectas": [
+        "Copenhague",
+        "Bruselas",
+        "Viena"
+      ]
+    },
+    {
+      "id": "geo-guarani",
+      "dificultad": 2,
+      "pregunta": "¿Qué idioma es oficial en Paraguay junto al español?",
+      "correcta": "Guaraní",
+      "incorrectas": [
+        "Quechua",
+        "Aimara",
+        "Portugués"
+      ]
+    },
+    {
+      "id": "geo-yen",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es la moneda de Japón?",
+      "correcta": "Yen",
+      "incorrectas": [
+        "Yuan",
+        "Won",
+        "Rupia"
+      ]
+    },
+    {
+      "id": "geo-libra",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es la moneda del Reino Unido?",
+      "correcta": "Libra esterlina",
+      "incorrectas": [
+        "Euro",
+        "Corona",
+        "Dólar"
+      ]
+    },
+    {
+      "id": "geo-real",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es la moneda de Brasil?",
+      "correcta": "Real",
+      "incorrectas": [
+        "Cruzeiro",
+        "Peso",
+        "Escudo"
+      ]
+    },
+    {
+      "id": "geo-franco",
+      "dificultad": 3,
+      "pregunta": "¿Cuál es la moneda de Suiza?",
+      "correcta": "Franco suizo",
+      "incorrectas": [
+        "Euro",
+        "Corona suiza",
+        "Libra suiza"
+      ]
+    },
+    {
+      "id": "geo-parana-rio",
+      "dificultad": 2,
+      "pregunta": "¿Cuál es el río más largo que recorre Argentina?",
+      "correcta": "Paraná",
+      "incorrectas": [
+        "Colorado",
+        "Salado",
+        "Negro"
+      ]
+    },
+    {
+      "id": "geo-valdes",
+      "dificultad": 2,
+      "pregunta": "¿En qué provincia está la Península Valdés?",
+      "correcta": "Chubut",
+      "incorrectas": [
+        "Río Negro",
+        "Santa Cruz",
+        "Buenos Aires"
+      ]
+    },
+    {
+      "id": "geo-ibera",
+      "dificultad": 2,
+      "pregunta": "¿En qué provincia están los Esteros del Iberá?",
+      "correcta": "Corrientes",
+      "incorrectas": [
+        "Misiones",
+        "Chaco",
+        "Formosa"
+      ]
+    },
+    {
+      "id": "geo-humahuaca",
+      "dificultad": 2,
+      "pregunta": "¿En qué provincia está la Quebrada de Humahuaca?",
+      "correcta": "Jujuy",
+      "incorrectas": [
+        "Salta",
+        "Tucumán",
+        "Catamarca"
+      ]
+    },
+    {
+      "id": "geo-vino",
+      "dificultad": 2,
+      "pregunta": "¿Qué provincia es la mayor productora de vino del país?",
+      "correcta": "Mendoza",
+      "incorrectas": [
+        "San Juan",
+        "La Rioja",
+        "Salta"
+      ]
+    },
+    {
+      "id": "geo-finlandia",
+      "dificultad": 3,
+      "pregunta": "¿Qué país es conocido como \"el país de los mil lagos\"?",
+      "correcta": "Finlandia",
+      "incorrectas": [
+        "Canadá",
+        "Suecia",
+        "Noruega"
+      ]
+    },
+    {
+      "id": "geo-cristo",
+      "dificultad": 2,
+      "pregunta": "¿En qué ciudad está el Cristo Redentor?",
+      "correcta": "Río de Janeiro",
+      "incorrectas": [
+        "San Pablo",
+        "Salvador",
+        "Brasilia"
+      ]
+    },
+    {
+      "id": "geo-dubai",
+      "dificultad": 2,
+      "pregunta": "¿En qué país está Dubái?",
+      "correcta": "Emiratos Árabes Unidos",
+      "incorrectas": [
+        "Qatar",
+        "Arabia Saudita",
+        "Omán"
+      ]
+    },
+    {
+      "id": "geo-sudan",
+      "dificultad": 3,
+      "pregunta": "¿Qué país tiene más pirámides que Egipto?",
+      "correcta": "Sudán",
+      "incorrectas": [
+        "México",
+        "Perú",
+        "Etiopía"
+      ]
+    }
+  ]
 }

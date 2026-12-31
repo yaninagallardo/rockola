@@ -10,7 +10,10 @@
       "anio": 2020,
       "genero": "K-Pop",
       "duracionSeg": 199,
-      "youtubeId": "eOGHYnhEABA"
+      "youtubeId": "eOGHYnhEABA",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/5QDLhrAOJJdNAmCTJ8xMyW",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Dynamite+BTS"
     },
     {
       "id": "bts-butter",
@@ -21,7 +24,10 @@
       "anio": 2021,
       "genero": "K-Pop",
       "duracionSeg": 165,
-      "youtubeId": "o9mLyHtSLjk"
+      "youtubeId": "o9mLyHtSLjk",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/6jjYDGxVJsWS0a5wlVF5vS",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Butter+BTS"
     },
     {
       "id": "bts-boy-with-luv",
@@ -32,7 +38,10 @@
       "anio": 2019,
       "genero": "K-Pop",
       "duracionSeg": 230,
-      "youtubeId": "3J7rt7bkDCY"
+      "youtubeId": "3J7rt7bkDCY",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/4a9tbd947vo9K8Vti9JwcI",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Boy+With+Luv+BTS"
     },
     {
       "id": "bts-fake-love",
@@ -43,7 +52,10 @@
       "anio": 2018,
       "genero": "K-Pop",
       "duracionSeg": 242,
-      "youtubeId": "egXyhLObcwU"
+      "youtubeId": "egXyhLObcwU",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/6m1TWFMeon7ai9XLOzdbiR",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Fake+Love+BTS"
     },
     {
       "id": "bts-mic-drop",
@@ -54,7 +66,10 @@
       "anio": 2017,
       "genero": "K-Pop",
       "duracionSeg": 238,
-      "youtubeId": "WEkt5v666yU"
+      "youtubeId": "WEkt5v666yU",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/4gZGAVECoiutzp64KSHNjE",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=MIC+Drop+BTS"
     },
     {
       "id": "stray-kids-god-s-menu",
@@ -65,7 +80,10 @@
       "anio": 2020,
       "genero": "K-Pop",
       "duracionSeg": 168,
-      "youtubeId": "QiinjaY1NRM"
+      "youtubeId": "QiinjaY1NRM",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/4XPXrcpyNr30Km6aPiflJy",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=God%27s+Menu+Stray+Kids"
     },
     {
       "id": "stray-kids-maniac",
@@ -76,7 +94,10 @@
       "anio": 2022,
       "genero": "K-Pop",
       "duracionSeg": 183,
-      "youtubeId": "eQktbxFJvhM"
+      "youtubeId": "eQktbxFJvhM",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/63irPUP3xB74fHdw1Aw9zR",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=MANIAC+Stray+Kids"
     },
     {
       "id": "stray-kids-s-class",
@@ -87,7 +108,10 @@
       "anio": 2023,
       "genero": "K-Pop",
       "duracionSeg": 196,
-      "youtubeId": "FIlZFEsHn0Q"
+      "youtubeId": "FIlZFEsHn0Q",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/3gTQwwDNJ42CCLo3Sf4JDd",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=S-Class+Stray+Kids"
     },
     {
       "id": "stray-kids-chk-chk-boom",
@@ -98,7 +122,10 @@
       "anio": 2024,
       "genero": "K-Pop",
       "duracionSeg": 148,
-      "youtubeId": "vhZb_t4PgPE"
+      "youtubeId": "vhZb_t4PgPE",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/09keT5ocFhEd5W5HidiUNq",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Chk+Chk+Boom+Stray+Kids"
     },
     {
       "id": "seventeen-super",
@@ -109,7 +136,10 @@
       "anio": 2023,
       "genero": "K-Pop",
       "duracionSeg": 200,
-      "youtubeId": "GBlF6RcckQY"
+      "youtubeId": "GBlF6RcckQY",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/3ZpfXyQgcqdSA1TGNc7Ret",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Super+SEVENTEEN"
     },
     {
       "id": "seventeen-hot",
@@ -120,7 +150,10 @@
       "anio": 2022,
       "genero": "K-Pop",
       "duracionSeg": 198,
-      "youtubeId": "gRnuFC4Ualw"
+      "youtubeId": "gRnuFC4Ualw",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/6I2tqFhk8tq69iursYxuxd",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=HOT+SEVENTEEN"
     },
     {
       "id": "exo-love-shot",
@@ -131,7 +164,10 @@
       "anio": 2018,
       "genero": "K-Pop",
       "duracionSeg": 200,
-      "youtubeId": "KmRqHwJrTKQ"
+      "youtubeId": "KmRqHwJrTKQ",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/0yB4jrSwN0bFtFRDR5vyMj",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Love+Shot+EXO"
     },
     {
       "id": "exo-the-eve",
@@ -142,7 +178,10 @@
       "anio": 2017,
       "genero": "K-Pop",
       "duracionSeg": 176,
-      "youtubeId": "gK8YC0nxNe0"
+      "youtubeId": "gK8YC0nxNe0",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/2ujA6F1cpk3m8lsPE5aKua",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=The+Eve+EXO"
     },
     {
       "id": "enhypen-bite-me",
@@ -153,7 +192,10 @@
       "anio": 2023,
       "genero": "K-Pop",
       "duracionSeg": 158,
-      "youtubeId": "5K3Va2OHeT0"
+      "youtubeId": "5K3Va2OHeT0",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/7mpdNiaQvygj2rHoxkzMfa",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Bite+Me+ENHYPEN"
     },
     {
       "id": "enhypen-drunk-dazed",
@@ -164,7 +206,10 @@
       "anio": 2021,
       "genero": "K-Pop",
       "duracionSeg": 193,
-      "youtubeId": "pMiPBvIop8U"
+      "youtubeId": "pMiPBvIop8U",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/1wcr8DjnN59Awev8nnKpQ4",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Drunk-Dazed+ENHYPEN"
     },
     {
       "id": "txt-sugar-rush-ride",
@@ -175,7 +220,10 @@
       "anio": 2023,
       "genero": "K-Pop",
       "duracionSeg": 187,
-      "youtubeId": "WZVFthHnrTc"
+      "youtubeId": "WZVFthHnrTc",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/0rhI6gvOeCKA502RdJAbfs",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Sugar+Rush+Ride+TXT"
     },
     {
       "id": "txt-0x1-lovesong",
@@ -186,7 +234,10 @@
       "anio": 2021,
       "genero": "K-Pop",
       "duracionSeg": 202,
-      "youtubeId": "xiuxs-hVajI"
+      "youtubeId": "xiuxs-hVajI",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/1Z8TPHiKeCUyClxV6WTTIf",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=0X1%3DLOVESONG+TXT"
     },
     {
       "id": "bigbang-bang-bang-bang",
@@ -197,7 +248,10 @@
       "anio": 2015,
       "genero": "K-Pop",
       "duracionSeg": 222,
-      "youtubeId": "2ips2mM7Zqw"
+      "youtubeId": "2ips2mM7Zqw",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/2ispu3yKamZhCGf2Aj4roe",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Bang+Bang+Bang+BIGBANG"
     },
     {
       "id": "shinee-ring-ding-dong",
@@ -208,7 +262,10 @@
       "anio": 2009,
       "genero": "K-Pop",
       "duracionSeg": 233,
-      "youtubeId": "gx2zGolh1tQ"
+      "youtubeId": "gx2zGolh1tQ",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/4vLqN0bIxIQjlet2mIMBnx",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Ring+Ding+Dong+SHINee"
     },
     {
       "id": "ateez-bouncy",
@@ -219,7 +276,10 @@
       "anio": 2023,
       "genero": "K-Pop",
       "duracionSeg": 187,
-      "youtubeId": "aMTKW1JKZlo"
+      "youtubeId": "aMTKW1JKZlo",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/5VGdz8LeTx2M8LHe9iUSQU",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=BOUNCY+ATEEZ"
     },
     {
       "id": "blackpink-how-you-like-that",
@@ -230,7 +290,10 @@
       "anio": 2020,
       "genero": "K-Pop",
       "duracionSeg": 181,
-      "youtubeId": "ioNng23DkIM"
+      "youtubeId": "ioNng23DkIM",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/4SFknyjLcyTLJFPKD2m96o",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=How+You+Like+That+BLACKPINK"
     },
     {
       "id": "blackpink-kill-this-love",
@@ -241,7 +304,10 @@
       "anio": 2019,
       "genero": "K-Pop",
       "duracionSeg": 192,
-      "youtubeId": "2S24-y0Ij3Y"
+      "youtubeId": "2S24-y0Ij3Y",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/6hvczQ05jc1yGlp9zhb95V",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Kill+This+Love+BLACKPINK"
     },
     {
       "id": "blackpink-ddu-du-ddu-du",
@@ -252,7 +318,10 @@
       "anio": 2018,
       "genero": "K-Pop",
       "duracionSeg": 209,
-      "youtubeId": "wgtBAOTJrVY"
+      "youtubeId": "wgtBAOTJrVY",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/4lQsB3ERTWSNaAN1IkuNRl",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=DDU-DU+DDU-DU+BLACKPINK"
     },
     {
       "id": "blackpink-pink-venom",
@@ -263,7 +332,10 @@
       "anio": 2022,
       "genero": "K-Pop",
       "duracionSeg": 187,
-      "youtubeId": "3or3dp3qNQU"
+      "youtubeId": "3or3dp3qNQU",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/5zwwW9Oq7ubSxoCGyW1nbY",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Pink+Venom+BLACKPINK"
     },
     {
       "id": "twice-the-feels",
@@ -274,7 +346,10 @@
       "anio": 2021,
       "genero": "K-Pop",
       "duracionSeg": 198,
-      "youtubeId": "pQaWgx8aUO4"
+      "youtubeId": "pQaWgx8aUO4",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/308Ir17KlNdlrbVLHWhlLe",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=The+Feels+TWICE"
     },
     {
       "id": "twice-what-is-love",
@@ -285,7 +360,10 @@
       "anio": 2018,
       "genero": "K-Pop",
       "duracionSeg": 208,
-      "youtubeId": "K4_iMP-Ce-4"
+      "youtubeId": "K4_iMP-Ce-4",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/3zhbXKFjUDw40pTYyCgt1Y",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=What+Is+Love%3F+TWICE"
     },
     {
       "id": "twice-fancy",
@@ -296,7 +374,10 @@
       "anio": 2019,
       "genero": "K-Pop",
       "duracionSeg": 214,
-      "youtubeId": "kOHB85vDuow"
+      "youtubeId": "kOHB85vDuow",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/2qQpFbqqkLOGySgNK8wBXt",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=FANCY+TWICE"
     },
     {
       "id": "newjeans-super-shy",
@@ -307,7 +388,10 @@
       "anio": 2023,
       "genero": "K-Pop",
       "duracionSeg": 155,
-      "youtubeId": "n7ePZLn9_lQ"
+      "youtubeId": "n7ePZLn9_lQ",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/5sdQOyqq2IDhvmx2lHOpwd",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Super+Shy+NewJeans"
     },
     {
       "id": "newjeans-omg",
@@ -318,7 +402,10 @@
       "anio": 2023,
       "genero": "K-Pop",
       "duracionSeg": 212,
-      "youtubeId": "Ifm73c7obFo"
+      "youtubeId": "Ifm73c7obFo",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/65FftemJ1DbbZ45DUfHJXE",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=OMG+NewJeans"
     },
     {
       "id": "newjeans-ditto",
@@ -329,7 +416,10 @@
       "anio": 2022,
       "genero": "K-Pop",
       "duracionSeg": 186,
-      "youtubeId": "6Q2UITMeKpM"
+      "youtubeId": "6Q2UITMeKpM",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/3r8RuvgbX9s7ammBn07D3W",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Ditto+NewJeans"
     },
     {
       "id": "aespa-next-level",
@@ -340,7 +430,10 @@
       "anio": 2021,
       "genero": "K-Pop",
       "duracionSeg": 222,
-      "youtubeId": "ZNZj64oIBqc"
+      "youtubeId": "ZNZj64oIBqc",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/2zrhoHlFKxFTRF5aMyxMoQ",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Next+Level+aespa"
     },
     {
       "id": "aespa-supernova",
@@ -351,7 +444,10 @@
       "anio": 2024,
       "genero": "K-Pop",
       "duracionSeg": 179,
-      "youtubeId": "ePFc3Hjb3V0"
+      "youtubeId": "ePFc3Hjb3V0",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/5lKnZbdGCBViitE1Ce5TZh",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Supernova+aespa"
     },
     {
       "id": "aespa-drama",
@@ -362,7 +458,10 @@
       "anio": 2023,
       "genero": "K-Pop",
       "duracionSeg": 215,
-      "youtubeId": "rmUxs2DM3zA"
+      "youtubeId": "rmUxs2DM3zA",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/5XWlyfo0kZ8LF7VSyfS4Ew",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Drama+aespa"
     },
     {
       "id": "ive-love-dive",
@@ -373,7 +472,10 @@
       "anio": 2022,
       "genero": "K-Pop",
       "duracionSeg": 177,
-      "youtubeId": "Y8JFxS1HlDo"
+      "youtubeId": "Y8JFxS1HlDo",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/0Q5VnK2DYzRyfqQRJuUtvi",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=LOVE+DIVE+IVE"
     },
     {
       "id": "ive-after-like",
@@ -384,7 +486,10 @@
       "anio": 2022,
       "genero": "K-Pop",
       "duracionSeg": 177,
-      "youtubeId": "CVxTT38_J4c"
+      "youtubeId": "CVxTT38_J4c",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/2gYj9lubBorOPIVWsTXugG",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=After+LIKE+IVE"
     },
     {
       "id": "le-sserafim-antifragile",
@@ -395,7 +500,10 @@
       "anio": 2022,
       "genero": "K-Pop",
       "duracionSeg": 184,
-      "youtubeId": "qLPMh6THZh4"
+      "youtubeId": "qLPMh6THZh4",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/0bMoNdAnxNR0OuQbGDovrr",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=ANTIFRAGILE+LE+SSERAFIM"
     },
     {
       "id": "le-sserafim-easy",
@@ -406,7 +514,10 @@
       "anio": 2024,
       "genero": "K-Pop",
       "duracionSeg": 165,
-      "youtubeId": "VCm_5U3-W9c"
+      "youtubeId": "VCm_5U3-W9c",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/2O4Bb2WCkjlTPO827OnBMI",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=EASY+LE+SSERAFIM"
     },
     {
       "id": "g-i-dle-queencard",
@@ -417,7 +528,10 @@
       "anio": 2023,
       "genero": "K-Pop",
       "duracionSeg": 161,
-      "youtubeId": "JuJBr9v6BGA"
+      "youtubeId": "JuJBr9v6BGA",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/4iJupxOvSvcn2Hd9PYYCcV",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Queencard+%28G%29I-DLE"
     },
     {
       "id": "itzy-wannabe",
@@ -428,7 +542,10 @@
       "anio": 2020,
       "genero": "K-Pop",
       "duracionSeg": 191,
-      "youtubeId": "WKhIJ9mQ_tM"
+      "youtubeId": "WKhIJ9mQ_tM",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/4pspYVQGFHLPEFgQPD1J7e",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=WANNABE+ITZY"
     },
     {
       "id": "girls-generation-gee",
@@ -439,7 +556,10 @@
       "anio": 2009,
       "genero": "K-Pop",
       "duracionSeg": 201,
-      "youtubeId": "12OHeq-qYwI"
+      "youtubeId": "12OHeq-qYwI",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/0t7kjpVLgOYITrSfFCoBEA",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Gee+Girls%27+Generation"
     },
     {
       "id": "jung-kook-seven",
@@ -450,7 +570,10 @@
       "anio": 2023,
       "genero": "K-Pop",
       "duracionSeg": 184,
-      "youtubeId": "Vs64cZbeY88"
+      "youtubeId": "Vs64cZbeY88",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/2HRgqmZQC0MC7GeNuDIXHN",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Seven+Jung+Kook"
     },
     {
       "id": "jung-kook-standing-next-to-you",
@@ -461,7 +584,10 @@
       "anio": 2023,
       "genero": "K-Pop",
       "duracionSeg": 206,
-      "youtubeId": "o5JA7O2_qDU"
+      "youtubeId": "o5JA7O2_qDU",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/2KslE17cAJNHTsI2MI0jb2",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Standing+Next+to+You+Jung+Kook"
     },
     {
       "id": "jimin-who",
@@ -472,7 +598,10 @@
       "anio": 2024,
       "genero": "K-Pop",
       "duracionSeg": 171,
-      "youtubeId": "yK7MoYrzAag"
+      "youtubeId": "yK7MoYrzAag",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/7tI8dRuH2Yc6RuoTjxo4dU",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Who+Jimin"
     },
     {
       "id": "lisa-money",
@@ -483,7 +612,10 @@
       "anio": 2021,
       "genero": "K-Pop",
       "duracionSeg": 168,
-      "youtubeId": "mWQAfCDUYDs"
+      "youtubeId": "mWQAfCDUYDs",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/7hU3IHwjX150XLoTVmjD0q",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=MONEY+LISA"
     },
     {
       "id": "lisa-rockstar",
@@ -494,7 +626,10 @@
       "anio": 2024,
       "genero": "K-Pop",
       "duracionSeg": 138,
-      "youtubeId": "xQUKJ6AjpcU"
+      "youtubeId": "xQUKJ6AjpcU",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/65ZihkVQO3KqPj7ZKxmcev",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=ROCKSTAR+LISA"
     },
     {
       "id": "rose-apt",
@@ -505,7 +640,10 @@
       "anio": 2024,
       "genero": "K-Pop",
       "duracionSeg": 170,
-      "youtubeId": "ekr2nIex040"
+      "youtubeId": "ekr2nIex040",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/4wJ5Qq0jBN4ajy7ouZIV1c",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=APT.+ROS%C3%89"
     },
     {
       "id": "jennie-like-jennie",
@@ -516,7 +654,10 @@
       "anio": 2025,
       "genero": "K-Pop",
       "duracionSeg": 124,
-      "youtubeId": "5GsfoETVdJY"
+      "youtubeId": "5GsfoETVdJY",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/6nWWuodRc3aJS7aLrflaqF",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=like+JENNIE+JENNIE"
     },
     {
       "id": "psy-gangnam-style",
@@ -527,7 +668,10 @@
       "anio": 2012,
       "genero": "K-Pop",
       "duracionSeg": 219,
-      "youtubeId": "CVxMTl6cUSE"
+      "youtubeId": "CVxMTl6cUSE",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/4htXSyLAH1wcHuLA5PKHSk",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Gangnam+Style+PSY"
     },
     {
       "id": "huntrx-golden",
@@ -538,7 +682,10 @@
       "anio": 2025,
       "genero": "K-Pop",
       "duracionSeg": 195,
-      "youtubeId": "43vgxD5JyQQ"
+      "youtubeId": "43vgxD5JyQQ",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/0pn9rqDnnJGsXCdvNYlqyo",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Golden+HUNTR%2FX"
     },
     {
       "id": "saja-boys-soda-pop",
@@ -549,7 +696,10 @@
       "anio": 2025,
       "genero": "K-Pop",
       "duracionSeg": 151,
-      "youtubeId": "_WH9l3KAWlU"
+      "youtubeId": "_WH9l3KAWlU",
+      "estilo": "kpop",
+      "spotifyUrl": "https://open.spotify.com/track/4K8wTS6UZD7lQE8H7BpoXc",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Soda+Pop+Saja+Boys"
     }
   ]
 }

@@ -9,7 +9,7 @@ Se puede volver a correr: solo descarga lo que falta.
 import argparse, json, os, sys, time, urllib.request, urllib.error
 
 URL = 'https://scannables.scdn.co/uri/plain/svg/{fondo}/{color}/{ancho}/{uri}'
-PAQUETES = ['rock-nacional', 'pop-latino', 'cumbia', 'urbano', 'kpop']
+PAQUETES = ['rock-nacional', 'pop-latino', 'cumbia', 'urbano', 'kpop', 'rock-ingles', 'clasicos']
 
 def bajar(uri, fondo, color, ancho, intentos=3):
     url = URL.format(fondo=fondo, color=color, ancho=ancho, uri=uri)
@@ -40,7 +40,7 @@ def main():
         canciones = json.load(open(ruta, encoding='utf-8'))['canciones']
         destino = os.path.join(a.dir, paq, 'codigos.json')
         codigos = json.load(open(destino, encoding='utf-8')) if os.path.exists(destino) else {}
-        faltan = [c for c in canciones if c['id'] not in codigos]
+        faltan = [c for c in canciones if c['id'] not in codigos and c.get('spotifyUri')]
         print(f'{paq}: {len(canciones)} canciones, faltan {len(faltan)}')
         for n, c in enumerate(faltan, 1):
             try:

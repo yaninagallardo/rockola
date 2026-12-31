@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import QRCode from 'qrcode'
 import type { Config, Paquete, Turno } from '../types'
-import { urlCodigoSpotify, urlSpotify, urlYoutube } from '../data/paquetes'
+import { urlCodigoSpotify, urlYoutube } from '../data/paquetes'
 import { formatoTiempo, hastaSeg } from '../game/sorteo'
 import { Cabecera } from '../components/Cabecera'
 import { Afuera } from '../components/Iconos'
@@ -18,14 +18,13 @@ interface Props {
 
 export function Escuchar({ config, puntos, turno, paquete, numeroTema, onSalir, onRespondio }: Props) {
   const c = turno.cancion
-  const hayYoutube = !!c.youtubeId
-  // Con YouTube elegido pero sin video cargado, se usa el código de Spotify
-  const [fuente, setFuente] = useState(config.fuente === 'youtube' && hayYoutube ? 'youtube' : 'spotify')
+  const hayVideo = !!c.youtubeId // sin video cargado, YouTube abre la búsqueda
+  const [fuente, setFuente] = useState(config.fuente)
   const [qr, setQr] = useState('')
   const nombre = config.jugadores[turno.jugador]
 
   const hasta = hastaSeg(c, turno.desdeSeg, config.fragmento)
-  const linkYoutube = c.youtubeId ? urlYoutube(c.youtubeId, turno.desdeSeg) : ''
+  const linkYoutube = c.youtubeId ? urlYoutube(c.youtubeId, turno.desdeSeg) : c.youtubeBusqueda
   const fuerte = (seg: number) => <strong className="num" style={{ color: 'var(--texto)' }}>{formatoTiempo(seg)}</strong>
   const recuadro = hasta !== null && (
     <div className="fragmento">
@@ -34,14 +33,16 @@ export function Escuchar({ config, puntos, turno, paquete, numeroTema, onSalir, 
   )
 
   useEffect(() => {
-    if (fuente !== 'youtube' || !linkYoutube) return
-    QRCode.toDataURL(linkYoutube, { margin: 0, width: 400, color: { dark: '#0f0a1c', light: '#ffffff' } })
+    // Sin datos de Spotify no hay código: el QR lleva a la búsqueda de la app elegida
+    if (fuente === 'spotify' && c.spotifyUri) return
+    setQr('')
+    QRCode.toDataURL(fuente === 'youtube' ? linkYoutube : c.spotifyUrl, { margin: 0, width: 400, color: { dark: '#0f0a1c', light: '#ffffff' } })
       .then(setQr)
       .catch(() => setQr(''))
-  }, [fuente, linkYoutube])
+  }, [fuente, linkYoutube, c.spotifyUri, c.spotifyUrl])
 
   const svg = paquete.codigos[c.id]
-  const codigo = svg ? `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}` : urlCodigoSpotify(c.spotifyUri)
+  const codigo = svg ? `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}` : c.spotifyUri && urlCodigoSpotify(c.spotifyUri)
 
   return (
     <main className="pantalla">
@@ -62,18 +63,35 @@ export function Escuchar({ config, puntos, turno, paquete, numeroTema, onSalir, 
           </div>
 
           <section className="card columna">
-            {hayYoutube && (
-              <div className="pestanas" role="group" aria-label="Reproducir con" style={{ alignSelf: 'flex-start' }}>
-                <button aria-pressed={fuente === 'spotify'} onClick={() => setFuente('spotify')}>Spotify</button>
-                <button aria-pressed={fuente === 'youtube'} onClick={() => setFuente('youtube')}>YouTube</button>
-              </div>
-            )}
+            {!c.spotifyUri ? (
+              <>
+                <div className="pestanas" role="group" aria-label="Búsqueda del QR" style={{ alignSelf: 'flex-start' }}>
+                  <button aria-pressed={fuente === 'spotify'} onClick={() => setFuente('spotify')}>Spotify</button>
+                  <button aria-pressed={fuente === 'youtube'} onClick={() => setFuente('youtube')}>YouTube</button>
+                </div>
+                <h2 className="titulo" style={{ fontWeight: 700, fontSize: 'clamp(22px, 2.5vw, 32px)' }}>Escaneá el QR con la cámara</h2>
+                <div className="qr">{qr && <img src={qr} alt={`Código QR de la búsqueda en ${fuente === 'youtube' ? 'YouTube' : 'Spotify'}`} />}</div>
+                <p className="suave ayuda">Si esta pantalla es tu celu, tocá un botón.</p>
+                <a className="abrir spotify" href={c.spotifyUrl} target="_blank" rel="noopener">Escuchar en Spotify <Afuera /></a>
+                <a className="abrir youtube" href={linkYoutube} target="_blank" rel="noopener">Escuchar en YouTube <Afuera /></a>
+                <ol className="pasos">
+                  <li><span>1</span><span>Abrí la búsqueda y elegí el tema en los resultados.</span></li>
+                  <li><span>2</span><span>{hayVideo ? <>En Spotify adelantá hasta {fuerte(turno.desdeSeg)}; YouTube ya arranca ahí.</> : <>Adelantá hasta {fuerte(turno.desdeSeg)} y dale play.</>}</span></li>
+                  <li><span>3</span><span>{hasta === null ? 'Pausá cuando ustedes decidan.' : <>Pausá en {fuerte(hasta)}: se corta a mano.</>}</span></li>
+                </ol>
+                {recuadro}
+              </>
+            ) : (<>
+            <div className="pestanas" role="group" aria-label="Reproducir con" style={{ alignSelf: 'flex-start' }}>
+              <button aria-pressed={fuente === 'spotify'} onClick={() => setFuente('spotify')}>Spotify</button>
+              <button aria-pressed={fuente === 'youtube'} onClick={() => setFuente('youtube')}>YouTube</button>
+            </div>
 
             {fuente === 'spotify' ? (
               <>
                 <h2 className="titulo" style={{ fontWeight: 700, fontSize: 'clamp(22px, 2.5vw, 32px)' }}>Escaneá el código con Spotify</h2>
-                <div className="codigo"><img src={codigo} alt="Código de Spotify de la canción" /></div>
-                <a className="abrir spotify" href={urlSpotify(c.spotifyUri)} target="_blank" rel="noopener">Escuchar en Spotify <Afuera /></a>
+                <div className="codigo"><img src={codigo ?? undefined} alt="Código de Spotify de la canción" /></div>
+                <a className="abrir spotify" href={c.spotifyUrl} target="_blank" rel="noopener">Escuchar en Spotify <Afuera /></a>
                 <p className="suave ayuda">Si esta pantalla es tu celu, tocá para abrir la app directo.</p>
                 <ol className="pasos">
                   <li><span>1</span><span>En tu celu: Spotify › Buscar › cámara › Escanear.</span></li>
@@ -86,10 +104,10 @@ export function Escuchar({ config, puntos, turno, paquete, numeroTema, onSalir, 
               <>
                 <h2 className="titulo" style={{ fontWeight: 700, fontSize: 'clamp(22px, 2.5vw, 32px)' }}>Escaneá el QR con la cámara</h2>
                 <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 'clamp(14px, 2vw, 24px)' }}>
-                  <div className="qr">{qr && <img src={qr} alt="Código QR del video de YouTube" />}</div>
+                  <div className="qr">{qr && <img src={qr} alt={hayVideo ? 'Código QR del video de YouTube' : 'Código QR de la búsqueda en YouTube'} />}</div>
                   <ol className="pasos" style={{ flex: '1 1 200px' }}>
                     <li><span>1</span><span>Apuntá la cámara del celu al QR y tocá el link.</span></li>
-                    <li><span>2</span><span>Se abre YouTube ya en {fuerte(turno.desdeSeg)}.</span></li>
+                    <li><span>2</span><span>{hayVideo ? <>Se abre YouTube ya en {fuerte(turno.desdeSeg)}.</> : <>Se abre la búsqueda: elegí el video y adelantá hasta {fuerte(turno.desdeSeg)}.</>}</span></li>
                     <li><span>3</span><span>{hasta === null ? 'Pausá cuando ustedes decidan.' : <>Pausá en {fuerte(hasta)}: en YouTube se corta a mano.</>}</span></li>
                   </ol>
                 </div>
@@ -99,6 +117,7 @@ export function Escuchar({ config, puntos, turno, paquete, numeroTema, onSalir, 
                 <p className="suave" style={{ margin: 0, fontSize: 13 }}>Sin YouTube Premium puede salir un anuncio antes del tema.</p>
               </>
             )}
+            </>)}
           </section>
         </div>
         <div className="pie">

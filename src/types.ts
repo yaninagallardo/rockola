@@ -1,18 +1,20 @@
-export type Estilo = 'rock' | 'heavy' | 'pop' | 'baladas' | 'cumbia' | 'urbano' | 'kpop'
+export type Estilo = 'rock' | 'ingles' | 'pop' | 'baladas' | 'clasicos' | 'cumbia' | 'urbano' | 'kpop'
 export type Epoca = '70-80' | '90' | '2000' | '2010'
 
 export interface Cancion {
-  estilo: Estilo // se calculan al cargar, no están en los JSON
-  epoca: Epoca
+  estilo: Estilo
+  epoca: Epoca // se calcula al cargar, no está en los JSON
   id: string
-  spotifyUri: string
+  spotifyUri: string | null // null: sin datos de Spotify; spotifyUrl es una búsqueda
   titulo: string
   artista: string
   artistaId: string
   anio: number
   genero: string
-  duracionSeg: number
+  duracionSeg: number | null
   youtubeId?: string | null
+  spotifyUrl: string
+  youtubeBusqueda: string // búsqueda en YouTube, para las que no tienen youtubeId
 }
 
 export interface Paquete {
@@ -33,6 +35,7 @@ export interface Pregunta {
 export interface Historia {
   porAnio: Record<string, Pregunta[]>
   porArtista: Record<string, Pregunta[]>
+  geografia: Pregunta[] // no dependen de la canción
 }
 
 export type Fuente = 'spotify' | 'youtube'
@@ -47,7 +50,7 @@ export interface Config {
   fuente: Fuente
 }
 
-export type Categoria = 'anio' | 'artista' | 'genero'
+export type Categoria = 'anio' | 'artista' | 'geografia' | 'genero'
 
 export interface PreguntaTurno {
   id: string

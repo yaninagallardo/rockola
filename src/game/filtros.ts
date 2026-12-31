@@ -1,27 +1,22 @@
 import type { Cancion, Epoca, Estilo, Paquete } from '../types'
 
 export const ESTILOS: { id: Estilo; label: string }[] = [
-  { id: 'rock', label: 'Rock nacional' },
-  { id: 'heavy', label: 'Heavy nacional' },
+  { id: 'rock', label: 'Rock en español' },
+  { id: 'ingles', label: 'En inglés' },
   { id: 'pop', label: 'Pop latino' },
   { id: 'baladas', label: 'Baladas' },
-  { id: 'cumbia', label: 'Cumbia' },
+  { id: 'clasicos', label: 'Clásicos' },
+  { id: 'cumbia', label: 'Cumbia y cuarteto' },
   { id: 'urbano', label: 'Urbano' },
   { id: 'kpop', label: 'K-Pop' },
 ]
 
 export const EPOCAS: { id: Epoca; label: string }[] = [
-  { id: '70-80', label: '70 y 80' },
+  { id: '70-80', label: 'Hasta los 80' },
   { id: '90', label: '90' },
   { id: '2000', label: '2000' },
   { id: '2010', label: '2010 en adelante' },
 ]
-
-export function estiloDe(paqueteId: string, genero: string): Estilo {
-  if (paqueteId === 'rock-nacional') return genero === 'Heavy metal' ? 'heavy' : 'rock'
-  if (paqueteId === 'pop-latino') return genero === 'Balada' ? 'baladas' : 'pop'
-  return paqueteId as Estilo // cumbia, urbano y kpop
-}
 
 export function epocaDe(anio: number): Epoca {
   if (anio < 1990) return '70-80'

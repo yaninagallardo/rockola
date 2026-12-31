@@ -1,6 +1,6 @@
 # Rockola
 
-Minijuego de Juntados: suena un pedacito de una canción, el jugador de turno dice canción, artista y año, y puede arriesgar todo en una pregunta difícil de historia argentina.
+Minijuego de Juntados: suena un pedacito de una canción, el jugador de turno dice canción, artista y año, y puede arriesgar todo en una pregunta difícil de historia argentina, sobre quien canta o de geografía.
 
 Web instalable (PWA), pensada primero para el celu y que se acomoda a notebook o tele. La música no suena en la app: se escanea un código de Spotify o un QR de YouTube desde el celular de quien controla.
 
@@ -27,7 +27,7 @@ Queda en `https://TU_USUARIO.github.io/rockola/`.
 public/paquetes/          datos del juego (se cachean para jugar sin internet)
   <paquete>/paquete.json  canciones
   <paquete>/codigos.json  códigos de Spotify (opcional, lo arma scripts/generar_codigos.py)
-  historia.json           preguntas de riesgo (400 por año, 156 por artista)
+  historia.json           preguntas de riesgo (por año, por artista y de geografía)
 scripts/                  scripts de Python para armar los datos
 src/
   types.ts                tipos

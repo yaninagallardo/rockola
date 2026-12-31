@@ -1,5 +1,5 @@
 {
-  "nombre": "Cumbia",
+  "nombre": "Cumbia y cuarteto",
   "canciones": [
     {
       "id": "18-kilates-con-la-misma-cancion",
@@ -11,7 +11,10 @@
       "anio": 2007,
       "genero": "Cumbia",
       "duracionSeg": 216,
-      "youtubeId": "huUitBkkWH8"
+      "youtubeId": "huUitBkkWH8",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/0ioO1qm6Bn37E2dLw4VNrj",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Con+la+Misma+Canci%C3%B3n+18+Kilates"
     },
     {
       "id": "18-kilates-me-olvide-de-ti",
@@ -23,7 +26,10 @@
       "anio": 2007,
       "genero": "Cumbia",
       "duracionSeg": 174,
-      "youtubeId": "Uj-LMcARtF4"
+      "youtubeId": "Uj-LMcARtF4",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/4RWOCTLEbZKncWoQVsZAUG",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Me+Olvid%C3%A9+de+Ti+18+Kilates"
     },
     {
       "id": "18-kilates-son-de-amores",
@@ -35,7 +41,38 @@
       "anio": 2014,
       "genero": "Cumbia",
       "duracionSeg": 171,
-      "youtubeId": "MVs74ze3sQw"
+      "youtubeId": "MVs74ze3sQw",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/7hY45Nsy6op1yjmnEDVIRu",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Son+de+Amores+18+Kilates"
+    },
+    {
+      "id": "agrupacion-marilyn-oh-marilyn",
+      "spotifyUri": "spotify:track:1lOuCR2TBcZgVv3ekezy1x",
+      "titulo": "Oh Marilyn",
+      "artista": "Agrupación Marilyn",
+      "artistaId": "agrupacion-marilyn",
+      "anio": 2006,
+      "genero": "Cumbia",
+      "estilo": "cumbia",
+      "duracionSeg": 217,
+      "youtubeId": "84TxKg_MVZo",
+      "spotifyUrl": "https://open.spotify.com/track/1lOuCR2TBcZgVv3ekezy1x",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Oh+Marilyn+Agrupaci%C3%B3n+Marilyn"
+    },
+    {
+      "id": "amar-azul-el-polvito-del-amor",
+      "spotifyUri": "spotify:track:2mzncewLAIAvfFeJ01Ukhg",
+      "titulo": "El Polvito Del Amor",
+      "artista": "Amar Azul",
+      "artistaId": "amar-azul",
+      "anio": 1995,
+      "genero": "Cumbia",
+      "estilo": "cumbia",
+      "duracionSeg": 189,
+      "youtubeId": "dGgyrPahAdE",
+      "spotifyUrl": "https://open.spotify.com/track/2mzncewLAIAvfFeJ01Ukhg",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=El+Polvito+Del+Amor+Amar+Azul"
     },
     {
       "id": "amar-azul-yo-me-enamore",
@@ -47,7 +84,10 @@
       "anio": 2014,
       "genero": "Cumbia",
       "duracionSeg": 188,
-      "youtubeId": "X48mxG8N6CM"
+      "youtubeId": "X48mxG8N6CM",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/6pHggeQk3ZnOm10uAnsqAG",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Yo+Me+Enamore+Amar+Azul"
     },
     {
       "id": "azul-azul-la-bomba",
@@ -59,7 +99,38 @@
       "anio": 2000,
       "genero": "Cumbia",
       "duracionSeg": 124,
-      "youtubeId": "iNHGEQxLwEQ"
+      "youtubeId": "iNHGEQxLwEQ",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/0Tl84qfow6Dv0PM60zoBhb",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+Bomba+Azul+Azul"
+    },
+    {
+      "id": "banda-xxi-cuando-me-enamoro",
+      "spotifyUri": "spotify:track:03wQrSM0nV1WyPIgWvapG4",
+      "titulo": "Cuando Me Enamoro",
+      "artista": "Banda XXI",
+      "artistaId": "banda-xxi",
+      "anio": 2017,
+      "genero": "Cuarteto",
+      "estilo": "cumbia",
+      "duracionSeg": 175,
+      "youtubeId": "USQnKbyzC_o",
+      "spotifyUrl": "https://open.spotify.com/track/03wQrSM0nV1WyPIgWvapG4",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Cuando+Me+Enamoro+Banda+XXI"
+    },
+    {
+      "id": "big-one-un-finde-crossover-2",
+      "spotifyUri": "spotify:track:3tiJUOfAEqIrLFRQgGgdoY",
+      "titulo": "Un Finde | CROSSOVER #2",
+      "artista": "Big One, FMK, Ke Personajes",
+      "artistaId": "big-one",
+      "anio": 2023,
+      "genero": "Cumbia",
+      "estilo": "cumbia",
+      "duracionSeg": 162,
+      "youtubeId": "d2HmiKVoTNA",
+      "spotifyUrl": "https://open.spotify.com/track/3tiJUOfAEqIrLFRQgGgdoY",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Un+Finde+%7C+CROSSOVER+%232+Big+One"
     },
     {
       "id": "chocolate-mayonesa",
@@ -71,7 +142,10 @@
       "anio": 2000,
       "genero": "Cumbia",
       "duracionSeg": 231,
-      "youtubeId": "f1tmtRXyZLA"
+      "youtubeId": "f1tmtRXyZLA",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/5Qjx4obghhfhsh6DiUwpNM",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Mayonesa+Chocolate"
     },
     {
       "id": "damas-gratis-el-humo-de-mi-fasito",
@@ -83,7 +157,24 @@
       "anio": 2004,
       "genero": "Cumbia villera",
       "duracionSeg": 212,
-      "youtubeId": "mdx_PiGn8wo"
+      "youtubeId": "mdx_PiGn8wo",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/0afBIRqOPTLPNHzRMPLEf0",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=El+humo+de+mi+fasito+Damas+Gratis"
+    },
+    {
+      "id": "damas-gratis-costumbres-vivo",
+      "spotifyUri": "spotify:track:6HT88WDVwEJiHEbPuQ5XcB",
+      "titulo": "Costumbres - Vivo",
+      "artista": "Damas Gratis, Ke Personajes",
+      "artistaId": "damas-gratis",
+      "anio": 2022,
+      "genero": "Cumbia villera",
+      "estilo": "cumbia",
+      "duracionSeg": 133,
+      "youtubeId": "E7OI98vNYVs",
+      "spotifyUrl": "https://open.spotify.com/track/6HT88WDVwEJiHEbPuQ5XcB",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Costumbres+-+Vivo+Damas+Gratis"
     },
     {
       "id": "eh-guacho-orgullosa",
@@ -95,7 +186,10 @@
       "anio": 2012,
       "genero": "Cumbia",
       "duracionSeg": 188,
-      "youtubeId": "HRR7pPDg_0s"
+      "youtubeId": "HRR7pPDg_0s",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/7bgzGkSLclStkyn3WAUGv0",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Orgullosa+Eh%21%21%21+Guacho"
     },
     {
       "id": "el-empuje-sabor-sabroson",
@@ -107,7 +201,10 @@
       "anio": 2009,
       "genero": "Cumbia",
       "duracionSeg": 182,
-      "youtubeId": "PBRjgc18n5o"
+      "youtubeId": "PBRjgc18n5o",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/2tGhr2k0pTEvqouiCnNyM7",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Sabor+Sabroson+El+Empuje"
     },
     {
       "id": "el-empuje-toma-la-mema",
@@ -119,7 +216,24 @@
       "anio": 2006,
       "genero": "Cumbia",
       "duracionSeg": 189,
-      "youtubeId": "PM-loqEON5g"
+      "youtubeId": "PM-loqEON5g",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/5xQfE5lBrcUpPc8z6R3B12",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Toma+la+Mema+El+Empuje"
+    },
+    {
+      "id": "el-negro-tecla-ahi-ahi",
+      "spotifyUri": "spotify:track:4FLRfybFrB19RBBowDbmwK",
+      "titulo": "Ahi Ahi",
+      "artista": "El negro tecla",
+      "artistaId": "el-negro-tecla",
+      "anio": 2021,
+      "genero": "Cumbia",
+      "estilo": "cumbia",
+      "duracionSeg": 177,
+      "youtubeId": "QYQZmxhVgG0",
+      "spotifyUrl": "https://open.spotify.com/track/4FLRfybFrB19RBBowDbmwK",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Ahi+Ahi+El+negro+tecla"
     },
     {
       "id": "el-polaco-deja-de-llorar",
@@ -131,7 +245,24 @@
       "anio": 2007,
       "genero": "Cumbia",
       "duracionSeg": 146,
-      "youtubeId": "9OJATROVC5I"
+      "youtubeId": "9OJATROVC5I",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/3tddzXTgneWrkV2cYNUBZe",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Deja+De+Llorar+El+Polaco"
+    },
+    {
+      "id": "el-polaco-en-este-mundo",
+      "spotifyUri": "spotify:track:7gamXMgGmNsr83XdKMPbc9",
+      "titulo": "En este mundo",
+      "artista": "El Polaco",
+      "artistaId": "el-polaco",
+      "anio": 2006,
+      "genero": "Cumbia",
+      "estilo": "cumbia",
+      "duracionSeg": 134,
+      "youtubeId": "fyUpL08Bwug",
+      "spotifyUrl": "https://open.spotify.com/track/7gamXMgGmNsr83XdKMPbc9",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=En+este+mundo+El+Polaco"
     },
     {
       "id": "el-polaco-porque-te-fuiste",
@@ -143,7 +274,24 @@
       "anio": 2010,
       "genero": "Cumbia",
       "duracionSeg": 203,
-      "youtubeId": "Yi9AmPFIDTY"
+      "youtubeId": "Yi9AmPFIDTY",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/2lWcmStzB7MbGipxM1l5l6",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Porque+te+fuiste+El+Polaco"
+    },
+    {
+      "id": "emanero-sinverguenza-con-angela-torres",
+      "spotifyUri": "spotify:track:2xbH0CuDbid800YW5nMPzR",
+      "titulo": "SINVERGÜENZA - con Angela Torres",
+      "artista": "Emanero, Karina, j mena, Angela Torres",
+      "artistaId": "emanero",
+      "anio": 2023,
+      "genero": "Cumbia",
+      "estilo": "cumbia",
+      "duracionSeg": 217,
+      "youtubeId": "AhZvCgk1Ay4",
+      "spotifyUrl": "https://open.spotify.com/track/2xbH0CuDbid800YW5nMPzR",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=SINVERG%C3%9CENZA+-+con+Angela+Torres+Emanero"
     },
     {
       "id": "escucha-quiero-una-chica",
@@ -155,7 +303,10 @@
       "anio": 2018,
       "genero": "Cumbia",
       "duracionSeg": 256,
-      "youtubeId": "CT-Se9I3kLo"
+      "youtubeId": "CT-Se9I3kLo",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/7s2EVsWTqzoLpnS3QmpYxB",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Quiero+una+chica+Escucha%21"
     },
     {
       "id": "escucha-sigue-bailando-mi-amor",
@@ -167,7 +318,94 @@
       "anio": 2018,
       "genero": "Cumbia",
       "duracionSeg": 230,
-      "youtubeId": "v4ige9gnGbw"
+      "youtubeId": "v4ige9gnGbw",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/5LILHJVMEzdq1RB0yXguwH",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Sigue+bailando+mi+amor+Escucha%21"
+    },
+    {
+      "id": "gilda-corazon-valiente",
+      "spotifyUri": "spotify:track:7t99HnL4eXcgLvsOM4yTV5",
+      "titulo": "Corazón Valiente",
+      "artista": "Gilda",
+      "artistaId": "gilda",
+      "anio": 1995,
+      "genero": "Cumbia",
+      "estilo": "cumbia",
+      "duracionSeg": 217,
+      "youtubeId": "BTtNgorwKW8",
+      "spotifyUrl": "https://open.spotify.com/track/7t99HnL4eXcgLvsOM4yTV5",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Coraz%C3%B3n+Valiente+Gilda"
+    },
+    {
+      "id": "gilda-fuiste",
+      "spotifyUri": "spotify:track:3jxP1S0xXvPBry3scDZj6h",
+      "titulo": "Fuiste",
+      "artista": "Gilda",
+      "artistaId": "gilda",
+      "anio": 1995,
+      "genero": "Cumbia",
+      "estilo": "cumbia",
+      "duracionSeg": 183,
+      "youtubeId": "VEwol1ly7Gk",
+      "spotifyUrl": "https://open.spotify.com/track/3jxP1S0xXvPBry3scDZj6h",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Fuiste+Gilda"
+    },
+    {
+      "id": "gilda-no-es-mi-despedida",
+      "spotifyUri": "spotify:track:0LxHE5QyoMy2fNQQbeY4i5",
+      "titulo": "No Es Mi Despedida",
+      "artista": "Gilda",
+      "artistaId": "gilda",
+      "anio": 1997,
+      "genero": "Cumbia",
+      "estilo": "cumbia",
+      "duracionSeg": 191,
+      "youtubeId": "Kxgd_SW6d-4",
+      "spotifyUrl": "https://open.spotify.com/track/0LxHE5QyoMy2fNQQbeY4i5",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=No+Es+Mi+Despedida+Gilda"
+    },
+    {
+      "id": "gilda-paisaje",
+      "spotifyUri": "spotify:track:6NipZljiEekGRNF6vddEP3",
+      "titulo": "Paisaje",
+      "artista": "Gilda",
+      "artistaId": "gilda",
+      "anio": 1995,
+      "genero": "Cumbia",
+      "estilo": "cumbia",
+      "duracionSeg": 264,
+      "youtubeId": "e-uNMZ1wfR4",
+      "spotifyUrl": "https://open.spotify.com/track/6NipZljiEekGRNF6vddEP3",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Paisaje+Gilda"
+    },
+    {
+      "id": "gilda-se-me-ha-perdido-un-corazon",
+      "spotifyUri": "spotify:track:1uHjrdkCGineIG5yNDF8b2",
+      "titulo": "Se Me Ha Perdido un Corazón",
+      "artista": "Gilda",
+      "artistaId": "gilda",
+      "anio": 1997,
+      "genero": "Cumbia",
+      "estilo": "cumbia",
+      "duracionSeg": 207,
+      "youtubeId": "H3GG5CyaAA8",
+      "spotifyUrl": "https://open.spotify.com/track/1uHjrdkCGineIG5yNDF8b2",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Se+Me+Ha+Perdido+un+Coraz%C3%B3n+Gilda"
+    },
+    {
+      "id": "gilda-amame-suavecito",
+      "spotifyUri": "spotify:track:3MDEsFKrtfmiqmtOpWv6rh",
+      "titulo": "Ámame Suavecito",
+      "artista": "Gilda",
+      "artistaId": "gilda",
+      "anio": 1995,
+      "genero": "Cumbia",
+      "estilo": "cumbia",
+      "duracionSeg": 212,
+      "youtubeId": "2-fOa0ZI6K0",
+      "spotifyUrl": "https://open.spotify.com/track/3MDEsFKrtfmiqmtOpWv6rh",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=%C3%81mame+Suavecito+Gilda"
     },
     {
       "id": "hernan-y-la-champion-s-liga-despojate",
@@ -179,7 +417,10 @@
       "anio": 2010,
       "genero": "Cumbia",
       "duracionSeg": 174,
-      "youtubeId": "L3rJq-azeL8"
+      "youtubeId": "L3rJq-azeL8",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/3AyiIsiLbxuhKNRaBomsba",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Desp%C3%B3jate+Hernan+y+La+Champion%27s+Liga"
     },
     {
       "id": "hernan-y-la-champion-s-liga-dime-si-eres-feliz",
@@ -191,7 +432,38 @@
       "anio": 2010,
       "genero": "Cumbia",
       "duracionSeg": 124,
-      "youtubeId": "ThOEUHxlQDs"
+      "youtubeId": "ThOEUHxlQDs",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/5QLymkcpnbobWowet9czv2",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Dime+Si+Eres+Feliz+Hernan+y+La+Champion%27s+Liga"
+    },
+    {
+      "id": "jambao-se-parece-mas-a-ti",
+      "spotifyUri": "spotify:track:2EsuDnVRUz7LwJI2TrSv6L",
+      "titulo": "Se Parece Más A Ti",
+      "artista": "Jambao",
+      "artistaId": "jambao",
+      "anio": 2007,
+      "genero": "Cumbia",
+      "estilo": "cumbia",
+      "duracionSeg": 249,
+      "youtubeId": "uL61r8Xwhak",
+      "spotifyUrl": "https://open.spotify.com/track/2EsuDnVRUz7LwJI2TrSv6L",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Se+Parece+M%C3%A1s+A+Ti+Jambao"
+    },
+    {
+      "id": "karina-mienteme",
+      "spotifyUri": "spotify:track:5ibQP5sh7ok3dkzKniUGAu",
+      "titulo": "Miénteme",
+      "artista": "Karina",
+      "artistaId": "karina",
+      "anio": 2004,
+      "genero": "Cumbia",
+      "estilo": "cumbia",
+      "duracionSeg": 173,
+      "youtubeId": "_pOg5wEtJOs",
+      "spotifyUrl": "https://open.spotify.com/track/5ibQP5sh7ok3dkzKniUGAu",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Mi%C3%A9nteme+Karina"
     },
     {
       "id": "la-base-sabroson",
@@ -203,7 +475,24 @@
       "anio": 2011,
       "genero": "Cumbia",
       "duracionSeg": 174,
-      "youtubeId": "pcjSC4kwjNo"
+      "youtubeId": "pcjSC4kwjNo",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/4LY1GUwkUJD8PotaMUrqtE",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Sabros%C3%B3n+La+Base"
+    },
+    {
+      "id": "la-champions-liga-dime-si-eres-feliz",
+      "spotifyUri": "spotify:track:2FsKAVOxpmnxhxmEsqrZOD",
+      "titulo": "Dime si eres feliz",
+      "artista": "La Champions Liga",
+      "artistaId": "la-champions-liga",
+      "anio": 2010,
+      "genero": "Cumbia",
+      "estilo": "cumbia",
+      "duracionSeg": 128,
+      "youtubeId": "e26dD1vwqnw",
+      "spotifyUrl": "https://open.spotify.com/track/2FsKAVOxpmnxhxmEsqrZOD",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Dime+si+eres+feliz+La+Champions+Liga"
     },
     {
       "id": "la-champions-liga-llora-me-llama",
@@ -215,7 +504,24 @@
       "anio": 2012,
       "genero": "Cumbia",
       "duracionSeg": 205,
-      "youtubeId": "a0B-PJmy7Bc"
+      "youtubeId": "a0B-PJmy7Bc",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/7uTvsM2ziinj6SpUlvmnYx",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Llora+me+llama+La+Champions+Liga"
+    },
+    {
+      "id": "las-primas-saca-la-mano-antonio",
+      "spotifyUri": "spotify:track:6Dpusd0EMmGqrret97e08p",
+      "titulo": "Saca La Mano Antonio",
+      "artista": "Las Primas",
+      "artistaId": "las-primas",
+      "anio": 2009,
+      "genero": "Cumbia",
+      "estilo": "cumbia",
+      "duracionSeg": 160,
+      "youtubeId": "TYTuhZVoAVg",
+      "spotifyUrl": "https://open.spotify.com/track/6Dpusd0EMmGqrret97e08p",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Saca+La+Mano+Antonio+Las+Primas"
     },
     {
       "id": "leo-mattioli-con-el-no-soportas",
@@ -227,7 +533,10 @@
       "anio": 2000,
       "genero": "Cumbia santafesina",
       "duracionSeg": 241,
-      "youtubeId": "scLgt3NWY_I"
+      "youtubeId": "scLgt3NWY_I",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/0qgR6e8ot4sJ9RTIyKg3d8",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Con+%C3%89l+No+Soportas+Leo+Mattioli"
     },
     {
       "id": "leo-mattioli-como-podre",
@@ -239,7 +548,10 @@
       "anio": 2001,
       "genero": "Cumbia santafesina",
       "duracionSeg": 244,
-      "youtubeId": "m8XkhzoRb0A"
+      "youtubeId": "m8XkhzoRb0A",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/6qDeIjaGfYJqL3oi3ryutD",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=C%C3%B3mo+Podr%C3%A9+Leo+Mattioli"
     },
     {
       "id": "leo-mattioli-despues-de-ti",
@@ -251,7 +563,10 @@
       "anio": 2000,
       "genero": "Cumbia santafesina",
       "duracionSeg": 202,
-      "youtubeId": "6JzGEqg-S40"
+      "youtubeId": "6JzGEqg-S40",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/2nhrH1UoaHJWLFMrt1NB5w",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Despu%C3%A9s+de+Ti+Leo+Mattioli"
     },
     {
       "id": "leo-mattioli-tramposa-y-mentirosa",
@@ -263,7 +578,10 @@
       "anio": 2000,
       "genero": "Cumbia santafesina",
       "duracionSeg": 213,
-      "youtubeId": "yfBhz1xgR80"
+      "youtubeId": "yfBhz1xgR80",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/6QmChI3qnlVSMHihZPzCTf",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Tramposa+y+Mentirosa+Leo+Mattioli"
     },
     {
       "id": "leo-mattioli-lloraras-mas-de-diez-veces",
@@ -275,7 +593,24 @@
       "anio": 2004,
       "genero": "Cumbia santafesina",
       "duracionSeg": 211,
-      "youtubeId": "VpxAV8S0ctI"
+      "youtubeId": "VpxAV8S0ctI",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/46kxzCwAMxrneUFJJT1njt",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Llorar%C3%A1s+M%C3%A1s+de+Diez+Veces+Leo+Mattioli"
+    },
+    {
+      "id": "los-charros-amores-como-el-nuestro",
+      "spotifyUri": "spotify:track:1xEeIdk42RknrOlecaIa17",
+      "titulo": "Amores como el nuestro",
+      "artista": "Los Charros",
+      "artistaId": "los-charros",
+      "anio": 1998,
+      "genero": "Cumbia",
+      "estilo": "cumbia",
+      "duracionSeg": 198,
+      "youtubeId": "aDNbehlq7Rg",
+      "spotifyUrl": "https://open.spotify.com/track/1xEeIdk42RknrOlecaIa17",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Amores+como+el+nuestro+Los+Charros"
     },
     {
       "id": "los-chicos-de-la-via-pasito-tun-tun",
@@ -287,43 +622,10 @@
       "anio": 2005,
       "genero": "Cumbia",
       "duracionSeg": 226,
-      "youtubeId": "qGuCdmKf6bE"
-    },
-    {
-      "id": "los-nota-lokos-mi-nena-facebook",
-      "spotifyUri": "spotify:track:1o8ShSYbZPEyT1Mx76xiDf",
-      "archivo": "los-nota-lokos-mi-nena-facebook.mp3",
-      "titulo": "Mi Nena Facebook",
-      "artista": "Los Nota Lokos",
-      "artistaId": "los-nota-lokos",
-      "anio": 2014,
-      "genero": "Cumbia",
-      "duracionSeg": 173,
-      "youtubeId": "IcjNKOlbgtc"
-    },
-    {
-      "id": "los-pibes-chorros-la-colorada",
-      "spotifyUri": "spotify:track:6h7rsBRyWze6oa1idGeRrY",
-      "archivo": "los-pibes-chorros-la-colorada.mp3",
-      "titulo": "La colorada",
-      "artista": "Los Pibes Chorros",
-      "artistaId": "los-pibes-chorros",
-      "anio": 2003,
-      "genero": "Cumbia villera",
-      "duracionSeg": 193,
-      "youtubeId": "6yx2iD3OQ7A"
-    },
-    {
-      "id": "los-pibes-chorros-llegamos-los-pibes-chorros",
-      "spotifyUri": "spotify:track:7sp3ANvVq6FH67nXb6q1yA",
-      "archivo": "los-pibes-chorros-llegamos-los-pibes-chorros.mp3",
-      "titulo": "Llegamos Los Pibes Chorros",
-      "artista": "Los Pibes Chorros",
-      "artistaId": "los-pibes-chorros",
-      "anio": 2002,
-      "genero": "Cumbia villera",
-      "duracionSeg": 229,
-      "youtubeId": "Qpr5pWLlQmc"
+      "youtubeId": "qGuCdmKf6bE",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/3WzLZqyREai08K2AOFrkqV",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Pasito+Tun+Tun+Los+Chicos+de+la+V%C3%ADa"
     },
     {
       "id": "los-del-fuego-jurabas-tu",
@@ -335,7 +637,69 @@
       "anio": 2009,
       "genero": "Cumbia",
       "duracionSeg": 189,
-      "youtubeId": "5zdfSP1VtUU"
+      "youtubeId": "5zdfSP1VtUU",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/5ISajXj2M1yvkrC0KsgbR5",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Jurabas+Tu+Los+del+Fuego"
+    },
+    {
+      "id": "los-nota-lokos-mi-nena-facebook",
+      "spotifyUri": "spotify:track:1o8ShSYbZPEyT1Mx76xiDf",
+      "archivo": "los-nota-lokos-mi-nena-facebook.mp3",
+      "titulo": "Mi Nena Facebook",
+      "artista": "Los Nota Lokos",
+      "artistaId": "los-nota-lokos",
+      "anio": 2014,
+      "genero": "Cumbia",
+      "duracionSeg": 173,
+      "youtubeId": "IcjNKOlbgtc",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/1o8ShSYbZPEyT1Mx76xiDf",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Mi+Nena+Facebook+Los+Nota+Lokos"
+    },
+    {
+      "id": "los-palmeras-olvidala",
+      "spotifyUri": "spotify:track:19oggfRyJpBt68pSKbFofW",
+      "titulo": "Olvídala",
+      "artista": "Los Palmeras, Onda Sabanera",
+      "artistaId": "los-palmeras",
+      "anio": 1999,
+      "genero": "Cumbia santafesina",
+      "estilo": "cumbia",
+      "duracionSeg": 290,
+      "youtubeId": "srGX1KEGPw4",
+      "spotifyUrl": "https://open.spotify.com/track/19oggfRyJpBt68pSKbFofW",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Olv%C3%ADdala+Los+Palmeras"
+    },
+    {
+      "id": "los-pibes-chorros-la-colorada",
+      "spotifyUri": "spotify:track:6h7rsBRyWze6oa1idGeRrY",
+      "archivo": "los-pibes-chorros-la-colorada.mp3",
+      "titulo": "La colorada",
+      "artista": "Los Pibes Chorros",
+      "artistaId": "los-pibes-chorros",
+      "anio": 2003,
+      "genero": "Cumbia villera",
+      "duracionSeg": 193,
+      "youtubeId": "6yx2iD3OQ7A",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/6h7rsBRyWze6oa1idGeRrY",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+colorada+Los+Pibes+Chorros"
+    },
+    {
+      "id": "los-pibes-chorros-llegamos-los-pibes-chorros",
+      "spotifyUri": "spotify:track:7sp3ANvVq6FH67nXb6q1yA",
+      "archivo": "los-pibes-chorros-llegamos-los-pibes-chorros.mp3",
+      "titulo": "Llegamos Los Pibes Chorros",
+      "artista": "Los Pibes Chorros",
+      "artistaId": "los-pibes-chorros",
+      "anio": 2002,
+      "genero": "Cumbia villera",
+      "duracionSeg": 229,
+      "youtubeId": "Qpr5pWLlQmc",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/7sp3ANvVq6FH67nXb6q1yA",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Llegamos+Los+Pibes+Chorros+Los+Pibes+Chorros"
     },
     {
       "id": "los-angeles-azules-como-te-voy-a-olvidar",
@@ -347,7 +711,38 @@
       "anio": 1996,
       "genero": "Cumbia",
       "duracionSeg": 268,
-      "youtubeId": "nxXvOEPsE0s"
+      "youtubeId": "nxXvOEPsE0s",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/51dNexiESqcJLsGLrmg1Nv",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=C%C3%B3mo+Te+Voy+A+Olvidar+Los+%C3%81ngeles+Azules"
+    },
+    {
+      "id": "luck-ra-la-morocha",
+      "spotifyUri": "spotify:track:7aPsseax6rNFyipHn9A5CR",
+      "titulo": "La Morocha",
+      "artista": "Luck Ra, BM",
+      "artistaId": "luck-ra",
+      "anio": 2023,
+      "genero": "Cuarteto",
+      "estilo": "cumbia",
+      "duracionSeg": 134,
+      "youtubeId": "E-sSJwncEng",
+      "spotifyUrl": "https://open.spotify.com/track/7aPsseax6rNFyipHn9A5CR",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+Morocha+Luck+Ra"
+    },
+    {
+      "id": "luck-ra-hola-perdida",
+      "spotifyUri": "spotify:track:7JKptWv4YXmievid0HajID",
+      "titulo": "HOLA PERDIDA",
+      "artista": "Luck Ra, KHEA",
+      "artistaId": "luck-ra",
+      "anio": 2024,
+      "genero": "Cuarteto",
+      "estilo": "cumbia",
+      "duracionSeg": 167,
+      "youtubeId": "CnuFA6PkOT8",
+      "spotifyUrl": "https://open.spotify.com/track/7JKptWv4YXmievid0HajID",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=HOLA+PERDIDA+Luck+Ra"
     },
     {
       "id": "mala-fama-la-motito-de-carlitos",
@@ -359,7 +754,24 @@
       "anio": 2013,
       "genero": "Cumbia villera",
       "duracionSeg": 236,
-      "youtubeId": "lLd0htZvfEY"
+      "youtubeId": "lLd0htZvfEY",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/1Uc7vW9XoI4k5TDykNNNPZ",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+Motito+de+Carlitos+Mala+Fama"
+    },
+    {
+      "id": "mario-luis-te-sorprenderas",
+      "spotifyUri": "spotify:track:6rIz98pBZLXOsnvuEOSJhK",
+      "titulo": "Te Sorprenderás",
+      "artista": "Mario Luis",
+      "artistaId": "mario-luis",
+      "anio": 2010,
+      "genero": "Cumbia",
+      "estilo": "cumbia",
+      "duracionSeg": 189,
+      "youtubeId": "jAkpRSP24zI",
+      "spotifyUrl": "https://open.spotify.com/track/6rIz98pBZLXOsnvuEOSJhK",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Te+Sorprender%C3%A1s+Mario+Luis"
     },
     {
       "id": "mc-caco-la-cajita-feliz",
@@ -371,7 +783,10 @@
       "anio": 2018,
       "genero": "Cumbia",
       "duracionSeg": 164,
-      "youtubeId": "a3UzgqjqyL4"
+      "youtubeId": "a3UzgqjqyL4",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/2tPCsdHzmhWBcalko1EtO8",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+cajita+feliz+Mc+Caco"
     },
     {
       "id": "mc-caco-mujer-yo-te-amo",
@@ -383,7 +798,10 @@
       "anio": 2018,
       "genero": "Cumbia",
       "duracionSeg": 152,
-      "youtubeId": "GqKwp6zXQG8"
+      "youtubeId": "GqKwp6zXQG8",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/286McqIBnnR9NDN9KakbbX",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Mujer+Yo+Te+Amo+Mc+Caco"
     },
     {
       "id": "nene-malo-el-garrote",
@@ -395,7 +813,10 @@
       "anio": 2012,
       "genero": "Cumbia villera",
       "duracionSeg": 194,
-      "youtubeId": "HiUNZZDk14Q"
+      "youtubeId": "HiUNZZDk14Q",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/0oErUOZbn25oEr5Enm1Tii",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=El+Garrote+Nene+Malo"
     },
     {
       "id": "nestor-en-bloque-una-calle-nos-separa",
@@ -407,7 +828,38 @@
       "anio": 2004,
       "genero": "Cumbia",
       "duracionSeg": 212,
-      "youtubeId": "Fs3lKX1Fq6k"
+      "youtubeId": "Fs3lKX1Fq6k",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/48yRazqbGXUfSpGiTPNw0r",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Una+Calle+Nos+Separa+Nestor+En+Bloque"
+    },
+    {
+      "id": "rafaga-una-rafaga-de-amor",
+      "spotifyUri": "spotify:track:4i5NFoPWqTqlsR4WyoVFtB",
+      "titulo": "Una Ráfaga de Amor",
+      "artista": "Rafaga",
+      "artistaId": "rafaga",
+      "anio": 1997,
+      "genero": "Cumbia",
+      "estilo": "cumbia",
+      "duracionSeg": 183,
+      "youtubeId": "LL9VcxD2Ulw",
+      "spotifyUrl": "https://open.spotify.com/track/4i5NFoPWqTqlsR4WyoVFtB",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Una+R%C3%A1faga+de+Amor+Rafaga"
+    },
+    {
+      "id": "repiola-no-me-vuelvo-a-enamorar",
+      "spotifyUri": "spotify:track:0iii6zu0TV7pjvak7L5Ugg",
+      "titulo": "No Me Vuelvo A Enamorar",
+      "artista": "Repiola",
+      "artistaId": "repiola",
+      "anio": 2009,
+      "genero": "Cumbia",
+      "estilo": "cumbia",
+      "duracionSeg": 171,
+      "youtubeId": "0rCP5VMbyuQ",
+      "spotifyUrl": "https://open.spotify.com/track/0iii6zu0TV7pjvak7L5Ugg",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=No+Me+Vuelvo+A+Enamorar+Repiola"
     },
     {
       "id": "ritmos-latinos-yo-soy-tu-gatita",
@@ -419,7 +871,52 @@
       "anio": 2012,
       "genero": "Cumbia",
       "duracionSeg": 168,
-      "youtubeId": "YqF_GmWjoYs"
+      "youtubeId": "YqF_GmWjoYs",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/6pbvHpoZ7GFHzU8XWWOMMP",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Yo+Soy+Tu+Gatita+Ritmos+Latinos"
+    },
+    {
+      "id": "rodrigo-lo-mejor-del-amor",
+      "spotifyUri": "spotify:track:2POTQjCiCtUyUZFNQYlM7z",
+      "titulo": "Lo mejor del amor",
+      "artista": "Rodrigo",
+      "artistaId": "rodrigo",
+      "anio": 1996,
+      "genero": "Cuarteto",
+      "estilo": "cumbia",
+      "duracionSeg": 228,
+      "youtubeId": "gfPmhcIIi90",
+      "spotifyUrl": "https://open.spotify.com/track/2POTQjCiCtUyUZFNQYlM7z",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Lo+mejor+del+amor+Rodrigo"
+    },
+    {
+      "id": "rodrigo-que-ironia",
+      "spotifyUri": "spotify:track:0E9YlthbJZ6WOPKi3LTBJc",
+      "titulo": "Que Ironia",
+      "artista": "Rodrigo",
+      "artistaId": "rodrigo",
+      "anio": 2000,
+      "genero": "Cuarteto",
+      "estilo": "cumbia",
+      "duracionSeg": 251,
+      "youtubeId": "CQnVfljVnlk",
+      "spotifyUrl": "https://open.spotify.com/track/0E9YlthbJZ6WOPKi3LTBJc",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Que+Ironia+Rodrigo"
+    },
+    {
+      "id": "rodrigo-soy-cordobes",
+      "spotifyUri": "spotify:track:5wG4J1UECH0c42YhMhSkcS",
+      "titulo": "Soy Cordobes",
+      "artista": "Rodrigo",
+      "artistaId": "rodrigo",
+      "anio": 2000,
+      "genero": "Cuarteto",
+      "estilo": "cumbia",
+      "duracionSeg": 303,
+      "youtubeId": "EZaO0mgpy6I",
+      "spotifyUrl": "https://open.spotify.com/track/5wG4J1UECH0c42YhMhSkcS",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Soy+Cordobes+Rodrigo"
     },
     {
       "id": "roman-el-original-amor-de-chat",
@@ -431,7 +928,10 @@
       "anio": 2007,
       "genero": "Cumbia",
       "duracionSeg": 238,
-      "youtubeId": "jDQh3HCmlEQ"
+      "youtubeId": "jDQh3HCmlEQ",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/79tWVQEdSuLLdROCDLTHBz",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Amor+de+Chat+Roman+El+Original"
     },
     {
       "id": "roman-el-original-amor-de-colegio",
@@ -443,7 +943,10 @@
       "anio": 2005,
       "genero": "Cumbia",
       "duracionSeg": 274,
-      "youtubeId": "YNkcfT2b6Hw"
+      "youtubeId": "YNkcfT2b6Hw",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/2hyWA4GXdZwQqnRF2ZTgyJ",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Amor+de+Colegio+Roman+El+Original"
     },
     {
       "id": "roman-el-original-yo-soy-tu-maestro",
@@ -455,7 +958,10 @@
       "anio": 2004,
       "genero": "Cumbia",
       "duracionSeg": 270,
-      "youtubeId": "jG2945xmuhc"
+      "youtubeId": "jG2945xmuhc",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/1wx86LuGFnu2TF2M9bTuFV",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Yo+Soy+Tu+Maestro+Roman+El+Original"
     },
     {
       "id": "roman-el-original-el-amor-se-fue",
@@ -467,7 +973,24 @@
       "anio": 2009,
       "genero": "Cumbia",
       "duracionSeg": 230,
-      "youtubeId": "tDjJ6PKQZnQ"
+      "youtubeId": "tDjJ6PKQZnQ",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/4foclxTsJ6LvApqtcP1Tc3",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=El+Amor+Se+Fue+Roman+El+Original"
+    },
+    {
+      "id": "tambo-tambo-la-cumbita",
+      "spotifyUri": "spotify:track:23ADuBlydh01tBQhJgMgIV",
+      "titulo": "La Cumbita",
+      "artista": "Tambó Tambó",
+      "artistaId": "tambo-tambo",
+      "anio": 2000,
+      "genero": "Cumbia",
+      "estilo": "cumbia",
+      "duracionSeg": 195,
+      "youtubeId": "kIfLAc6JhTE",
+      "spotifyUrl": "https://open.spotify.com/track/23ADuBlydh01tBQhJgMgIV",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+Cumbita+Tamb%C3%B3+Tamb%C3%B3"
     },
     {
       "id": "vadi-shorty",
@@ -479,7 +1002,10 @@
       "anio": 2024,
       "genero": "Cumbia",
       "duracionSeg": 151,
-      "youtubeId": "fed07I18W9Q"
+      "youtubeId": "fed07I18W9Q",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/0k0JajGZA5JAXpD2ZSeF8I",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Shorty+Vadi"
     },
     {
       "id": "yerba-brava-la-cumbia-de-los-trapos",
@@ -491,7 +1017,10 @@
       "anio": 2000,
       "genero": "Cumbia villera",
       "duracionSeg": 251,
-      "youtubeId": "mzpIMywe648"
+      "youtubeId": "mzpIMywe648",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/79yOF3p0RbIAnrxxF8wiPS",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+Cumbia+De+Los+Trapos+Yerba+Brava"
     },
     {
       "id": "yerba-brava-naty-boom-boom",
@@ -503,7 +1032,10 @@
       "anio": 2003,
       "genero": "Cumbia villera",
       "duracionSeg": 131,
-      "youtubeId": "cEMR1AxRpZA"
+      "youtubeId": "cEMR1AxRpZA",
+      "estilo": "cumbia",
+      "spotifyUrl": "https://open.spotify.com/track/25fMrkiXPFrNgwYPZqDzqR",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Naty+Boom+Boom+Yerba+Brava"
     }
   ]
 }

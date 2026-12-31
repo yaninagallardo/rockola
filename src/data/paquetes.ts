@@ -1,7 +1,7 @@
-import { epocaDe, estiloDe } from '../game/filtros'
+import { epocaDe } from '../game/filtros'
 import type { Cancion, Historia, Paquete } from '../types'
 
-export const PAQUETES = ['rock-nacional', 'pop-latino', 'cumbia', 'urbano', 'kpop']
+export const PAQUETES = ['rock-nacional', 'rock-ingles', 'pop-latino', 'clasicos', 'cumbia', 'urbano', 'kpop']
 
 const base = import.meta.env.BASE_URL
 
@@ -21,23 +21,18 @@ export async function cargarPaquetes(): Promise<Paquete[]> {
       const datos = await json<{ nombre: string; canciones: Cancion[] }>(`paquetes/${id}/paquete.json`)
       // codigos.json es opcional: lo arma scripts/generar_codigos.py
       const codigos = (await json<Record<string, string>>(`paquetes/${id}/codigos.json`)) ?? {}
-      return { id, nombre: datos?.nombre ?? id, canciones: (datos?.canciones ?? []).map((c) => ({ ...c, estilo: estiloDe(id, c.genero), epoca: epocaDe(c.anio) })), codigos }
+      return { id, nombre: datos?.nombre ?? id, canciones: (datos?.canciones ?? []).map((c) => ({ ...c, epoca: epocaDe(c.anio) })), codigos }
     }),
   )
 }
 
 export async function cargarHistoria(): Promise<Historia> {
-  return (await json<Historia>('paquetes/historia.json')) ?? { porAnio: {}, porArtista: {} }
+  return (await json<Historia>('paquetes/historia.json')) ?? { porAnio: {}, porArtista: {}, geografia: [] }
 }
 
 /** Imagen del código de Spotify desde internet, si no está en codigos.json. */
 export function urlCodigoSpotify(uri: string) {
   return `https://scannables.scdn.co/uri/plain/svg/1d1430/white/640/${uri}`
-}
-
-/** Link para abrir la canción en la app o la web de Spotify. */
-export function urlSpotify(uri: string) {
-  return `https://open.spotify.com/track/${uri.split(':').pop()}`
 }
 
 export function urlYoutube(videoId: string, desdeSeg: number) {

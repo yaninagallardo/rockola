@@ -2,6 +2,20 @@
   "nombre": "Urbano y reggaetón",
   "canciones": [
     {
+      "id": "alex-gargolas-donde-estan-las-gatas",
+      "spotifyUri": "spotify:track:0tIpUUbOYIWqvI50Ksf7D5",
+      "titulo": "Donde Estan las Gatas",
+      "artista": "Alex Gargolas, Daddy Yankee, Nicky Jam",
+      "artistaId": "alex-gargolas",
+      "anio": 2001,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 170,
+      "youtubeId": "fcL3r59pvVQ",
+      "spotifyUrl": "https://open.spotify.com/track/0tIpUUbOYIWqvI50Ksf7D5",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Donde+Estan+las+Gatas+Alex+Gargolas"
+    },
+    {
       "id": "alexis-y-fido-5-letras",
       "spotifyUri": "spotify:track:0tDSgSmZsbxCkdkfUPjg59",
       "archivo": "alexis-y-fido-5-letras.mp3",
@@ -11,7 +25,10 @@
       "anio": 2007,
       "genero": "Reggaetón",
       "duracionSeg": 196,
-      "youtubeId": "OK-yFyj-og8"
+      "youtubeId": "OK-yFyj-og8",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/0tDSgSmZsbxCkdkfUPjg59",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=5+Letras+Alexis+y+Fido"
     },
     {
       "id": "alexis-y-fido-donde-estes-llegare",
@@ -23,7 +40,10 @@
       "anio": 2011,
       "genero": "Reggaetón",
       "duracionSeg": 229,
-      "youtubeId": "zxwARDxNP54"
+      "youtubeId": "zxwARDxNP54",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/2PyuytS9WHUXcqzR1lJYV0",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Donde+Est%C3%A9s+Llegar%C3%A9+Alexis+y+Fido"
     },
     {
       "id": "alexis-y-fido-mala-conducta",
@@ -35,7 +55,24 @@
       "anio": 2011,
       "genero": "Reggaetón",
       "duracionSeg": 258,
-      "youtubeId": "b0uFZpKQHro"
+      "youtubeId": "b0uFZpKQHro",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/3tI4duDhHmmz1Sp7RX0Jbq",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Mala+Conducta+Alexis+y+Fido"
+    },
+    {
+      "id": "angel-y-khriz-na-de-na",
+      "spotifyUri": "spotify:track:2Jz1X6ZB0gkkCVgmeVGVGp",
+      "titulo": "Na De Na",
+      "artista": "Angel Y Khriz, Gocho \"El Lápiz De Platino\", John Eric",
+      "artistaId": "angel-y-khriz",
+      "anio": 2008,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 203,
+      "youtubeId": "I_DN34bHxJM",
+      "spotifyUrl": "https://open.spotify.com/track/2Jz1X6ZB0gkkCVgmeVGVGp",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Na+De+Na+Angel+Y+Khriz"
     },
     {
       "id": "aventura-ella-y-yo",
@@ -47,7 +84,24 @@
       "anio": 2005,
       "genero": "Bachata",
       "duracionSeg": 268,
-      "youtubeId": "ohp8cXhIHXc"
+      "youtubeId": "ohp8cXhIHXc",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/6G4U9avyBNEfP0fAIduev3",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Ella+Y+Yo+Aventura"
+    },
+    {
+      "id": "bad-bunny-eoo",
+      "spotifyUri": "spotify:track:6J5kc12BW5HuP3d7C3vvx8",
+      "titulo": "EoO",
+      "artista": "Bad Bunny",
+      "artistaId": "bad-bunny",
+      "anio": 2025,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 205,
+      "youtubeId": "JYekRpqL4O8",
+      "spotifyUrl": "https://open.spotify.com/track/6J5kc12BW5HuP3d7C3vvx8",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=EoO+Bad+Bunny"
     },
     {
       "id": "bad-bunny-la-dificil",
@@ -59,7 +113,24 @@
       "anio": 2020,
       "genero": "Reggaetón",
       "duracionSeg": 163,
-      "youtubeId": "_znjMgwiZmY"
+      "youtubeId": "_znjMgwiZmY",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/6NfrH0ANGmgBXyxgV2PeXt",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+Dif%C3%ADcil+Bad+Bunny"
+    },
+    {
+      "id": "bad-bunny-voy-a-llevarte-pa-pr",
+      "spotifyUri": "spotify:track:59D4DOkspUbWyMmbAPQkxZ",
+      "titulo": "VOY A LLeVARTE PA PR",
+      "artista": "Bad Bunny",
+      "artistaId": "bad-bunny",
+      "anio": 2025,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 156,
+      "youtubeId": "uE_pyM3X-e0",
+      "spotifyUrl": "https://open.spotify.com/track/59D4DOkspUbWyMmbAPQkxZ",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=VOY+A+LLeVARTE+PA+PR+Bad+Bunny"
     },
     {
       "id": "bad-bunny-safaera",
@@ -71,7 +142,38 @@
       "anio": 2020,
       "genero": "Reggaetón",
       "duracionSeg": 295,
-      "youtubeId": "jCQ_6XbATPc"
+      "youtubeId": "jCQ_6XbATPc",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/2DEZmgHKAvm41k4J3R2E9Y",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Safaera+Bad+Bunny"
+    },
+    {
+      "id": "big-yamo-tocarte-toa",
+      "spotifyUri": "spotify:track:6LsUo3PX3QeJmWBRcmaf5b",
+      "titulo": "Tocarte Toa",
+      "artista": "Big Yamo, Natya",
+      "artistaId": "big-yamo",
+      "anio": 2013,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 207,
+      "youtubeId": "R5ltH1SvaOY",
+      "spotifyUrl": "https://open.spotify.com/track/6LsUo3PX3QeJmWBRcmaf5b",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Tocarte+Toa+Big+Yamo"
+    },
+    {
+      "id": "chapa-c-lloraras-por-mi",
+      "spotifyUri": "spotify:track:1HikhESFRRAMpkWGhNq8Yy",
+      "titulo": "Llorarás Por Mi",
+      "artista": "Chapa C",
+      "artistaId": "chapa-c",
+      "anio": 2008,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 217,
+      "youtubeId": "2jQVtWTeD8M",
+      "spotifyUrl": "https://open.spotify.com/track/1HikhESFRRAMpkWGhNq8Yy",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Llorar%C3%A1s+Por+Mi+Chapa+C"
     },
     {
       "id": "cnco-reggaeton-lento-bailemos",
@@ -83,7 +185,24 @@
       "anio": 2016,
       "genero": "Reggaetón",
       "duracionSeg": 222,
-      "youtubeId": "7jpqqBX-Myw"
+      "youtubeId": "7jpqqBX-Myw",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/3AEZUABDXNtecAOSC1qTfo",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Reggaet%C3%B3n+Lento+%28Bailemos%29+CNCO"
+    },
+    {
+      "id": "daddy-yankee-ella-me-levanto",
+      "spotifyUri": "spotify:track:3AZXqe3LGCFD4r6YFJgaK3",
+      "titulo": "Ella Me Levanto",
+      "artista": "Daddy Yankee",
+      "artistaId": "daddy-yankee",
+      "anio": 2007,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 209,
+      "youtubeId": "CGIAziEuZVs",
+      "spotifyUrl": "https://open.spotify.com/track/3AZXqe3LGCFD4r6YFJgaK3",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Ella+Me+Levanto+Daddy+Yankee"
     },
     {
       "id": "daddy-yankee-limbo",
@@ -95,7 +214,38 @@
       "anio": 2012,
       "genero": "Reggaetón",
       "duracionSeg": 225,
-      "youtubeId": "jlFeOzXvI7g"
+      "youtubeId": "jlFeOzXvI7g",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/3pDhN3qB33AOPhQEkUCaWt",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Limbo+Daddy+Yankee"
+    },
+    {
+      "id": "daddy-yankee-llamado-de-emergencia",
+      "spotifyUri": "spotify:track:2jnZUvhw2LTvDI6YidRVcO",
+      "titulo": "Llamado de Emergencia",
+      "artista": "Daddy Yankee",
+      "artistaId": "daddy-yankee",
+      "anio": 2008,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 240,
+      "youtubeId": "Fr5LuUYMRes",
+      "spotifyUrl": "https://open.spotify.com/track/2jnZUvhw2LTvDI6YidRVcO",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Llamado+de+Emergencia+Daddy+Yankee"
+    },
+    {
+      "id": "daddy-yankee-pose",
+      "spotifyUri": "spotify:track:7MmVXDISr1AEsJTjNiAlMG",
+      "titulo": "Pose",
+      "artista": "Daddy Yankee",
+      "artistaId": "daddy-yankee",
+      "anio": 2008,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 217,
+      "youtubeId": "Lmd8Av5Nn9o",
+      "spotifyUrl": "https://open.spotify.com/track/7MmVXDISr1AEsJTjNiAlMG",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Pose+Daddy+Yankee"
     },
     {
       "id": "daddy-yankee-tu-principe",
@@ -107,7 +257,10 @@
       "anio": 2004,
       "genero": "Reggaetón",
       "duracionSeg": 206,
-      "youtubeId": "AhvthczPNfY"
+      "youtubeId": "AhvthczPNfY",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/2FNqnsX74ZlwduUAcnmzee",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Tu+Pr%C3%ADncipe+Daddy+Yankee"
     },
     {
       "id": "de-la-ghetto-ahi-ahi-ahi",
@@ -119,7 +272,10 @@
       "anio": 2013,
       "genero": "Reggaetón",
       "duracionSeg": 233,
-      "youtubeId": "tCrnYSVv0VE"
+      "youtubeId": "tCrnYSVv0VE",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/3pXm6bUCR2US1QN0XGYNvp",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Ahi+Ahi+Ahi+De+La+Ghetto"
     },
     {
       "id": "don-omar-cuentale",
@@ -131,7 +287,10 @@
       "anio": 2006,
       "genero": "Reggaetón",
       "duracionSeg": 261,
-      "youtubeId": "wwf4eak2Ke4"
+      "youtubeId": "wwf4eak2Ke4",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/7rvILFySMopzPchZq9Bnmf",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Cu%C3%A9ntale+Don+Omar"
     },
     {
       "id": "don-omar-dale-don-dale",
@@ -143,7 +302,10 @@
       "anio": 2003,
       "genero": "Reggaetón",
       "duracionSeg": 212,
-      "youtubeId": "0azur7j0-Ho"
+      "youtubeId": "0azur7j0-Ho",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/1PZrHbJjt5t7dP9OGRxcD0",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Dale+Don+Dale+Don+Omar"
     },
     {
       "id": "don-omar-dile",
@@ -155,7 +317,52 @@
       "anio": 2005,
       "genero": "Reggaetón",
       "duracionSeg": 205,
-      "youtubeId": "ja240-bp8eQ"
+      "youtubeId": "ja240-bp8eQ",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/72YHgP5Zueyh9ilIjkaEaB",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Dile+Don+Omar"
+    },
+    {
+      "id": "don-omar-pobre-diabla",
+      "spotifyUri": "spotify:track:0H0iOExW3XWT5xVdfClsFr",
+      "titulo": "Pobre Diabla",
+      "artista": "Don Omar",
+      "artistaId": "don-omar",
+      "anio": 2003,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 256,
+      "youtubeId": "VBtOtMDcHj8",
+      "spotifyUrl": "https://open.spotify.com/track/0H0iOExW3XWT5xVdfClsFr",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Pobre+Diabla+Don+Omar"
+    },
+    {
+      "id": "don-omar-salio-el-sol",
+      "spotifyUri": "spotify:track:48NXpYRuvv9izul4oXhqS9",
+      "titulo": "Salió El Sol",
+      "artista": "Don Omar",
+      "artistaId": "don-omar",
+      "anio": 2006,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 315,
+      "youtubeId": "PfeY71rsaMg",
+      "spotifyUrl": "https://open.spotify.com/track/48NXpYRuvv9izul4oXhqS9",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Sali%C3%B3+El+Sol+Don+Omar"
+    },
+    {
+      "id": "don-omar-senor-de-la-noche",
+      "spotifyUri": "spotify:track:5HgFoiM1X9P5e5wKlcag5D",
+      "titulo": "Señor De La Noche",
+      "artista": "Don Omar",
+      "artistaId": "don-omar",
+      "anio": 2024,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 204,
+      "youtubeId": "F7Amcd88ssQ",
+      "spotifyUrl": "https://open.spotify.com/track/5HgFoiM1X9P5e5wKlcag5D",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Se%C3%B1or+De+La+Noche+Don+Omar"
     },
     {
       "id": "don-omar-taboo",
@@ -167,7 +374,10 @@
       "anio": 2010,
       "genero": "Reggaetón",
       "duracionSeg": 292,
-      "youtubeId": "lRWqYR3e7xE"
+      "youtubeId": "lRWqYR3e7xE",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/69pRuwdTK0GTfGPKZLTt0O",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Taboo+Don+Omar"
     },
     {
       "id": "don-omar-virtual-diva",
@@ -179,7 +389,10 @@
       "anio": 2009,
       "genero": "Reggaetón",
       "duracionSeg": 243,
-      "youtubeId": "5vy1e4tOXZ0"
+      "youtubeId": "5vy1e4tOXZ0",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/0vnzk4L0JyMODSqLp3pHwo",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Virtual+Diva+Don+Omar"
     },
     {
       "id": "don-omar-conteo",
@@ -191,7 +404,10 @@
       "anio": 2006,
       "genero": "Reggaetón",
       "duracionSeg": 240,
-      "youtubeId": "977czuEFGdg"
+      "youtubeId": "977czuEFGdg",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/3fgcNEuhaTEF5HfOWzh3pV",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Conteo+Don+Omar"
     },
     {
       "id": "don-omar-bandoleros",
@@ -203,7 +419,38 @@
       "anio": 2006,
       "genero": "Reggaetón",
       "duracionSeg": 305,
-      "youtubeId": "Cd06IxUBIM0"
+      "youtubeId": "Cd06IxUBIM0",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/4BxzNZpcm1j3JczZzGNe2k",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Bandoleros+Don+Omar"
+    },
+    {
+      "id": "don-omar-la-vecinita",
+      "spotifyUri": "spotify:track:1hLWrvjxf0Q0lHZ3CmSzfl",
+      "titulo": "La Vecinita",
+      "artista": "Don Omar, Vico C",
+      "artistaId": "don-omar",
+      "anio": 2005,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 266,
+      "youtubeId": "ZJmyrSzyKPY",
+      "spotifyUrl": "https://open.spotify.com/track/1hLWrvjxf0Q0lHZ3CmSzfl",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+Vecinita+Don+Omar"
+    },
+    {
+      "id": "hector-el-father-noche-de-travesuras",
+      "spotifyUri": "spotify:track:1x2l87hu1rrlS7xCBEy6Nk",
+      "titulo": "Noche de Travesuras",
+      "artista": "Héctor \"El Father\", Divino",
+      "artistaId": "hector-el-father",
+      "anio": 2006,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 209,
+      "youtubeId": "E02NBXm9r9k",
+      "spotifyUrl": "https://open.spotify.com/track/1x2l87hu1rrlS7xCBEy6Nk",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Noche+de+Travesuras+H%C3%A9ctor+%22El+Father%22"
     },
     {
       "id": "hector-el-father-hola-bebe",
@@ -215,7 +462,10 @@
       "anio": 2007,
       "genero": "Reggaetón",
       "duracionSeg": 228,
-      "youtubeId": "eB3wlW96CQs"
+      "youtubeId": "eB3wlW96CQs",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/33y08bwbpU8Fn8KzBm5lAy",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Hola+Beb%C3%A9+H%C3%A9ctor+%22El+Father%22"
     },
     {
       "id": "hector-el-father-el-telefono",
@@ -227,7 +477,24 @@
       "anio": 2006,
       "genero": "Reggaetón",
       "duracionSeg": 236,
-      "youtubeId": "c4RQzcPxTpw"
+      "youtubeId": "c4RQzcPxTpw",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/614NVFo5csQqRnryl4jXs2",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=El+Tel%C3%A9fono+H%C3%A9ctor+%22El+Father%22"
+    },
+    {
+      "id": "j-alvarez-la-pregunta",
+      "spotifyUri": "spotify:track:2Ob4mHihtOGbx6jnCredFX",
+      "titulo": "La Pregunta",
+      "artista": "J Alvarez",
+      "artistaId": "j-alvarez",
+      "anio": 2011,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 270,
+      "youtubeId": "Sr2D5YwJKCk",
+      "spotifyUrl": "https://open.spotify.com/track/2Ob4mHihtOGbx6jnCredFX",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=La+Pregunta+J+Alvarez"
     },
     {
       "id": "j-balvin-que-pretendes",
@@ -239,7 +506,10 @@
       "anio": 2019,
       "genero": "Reggaetón",
       "duracionSeg": 222,
-      "youtubeId": "kPc3Pe42bGI"
+      "youtubeId": "kPc3Pe42bGI",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/25ZAibhr3bdlMCLmubZDVt",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=QUE+PRETENDES+J+Balvin"
     },
     {
       "id": "joey-montana-picky",
@@ -251,7 +521,66 @@
       "anio": 2016,
       "genero": "Reggaetón",
       "duracionSeg": 183,
-      "youtubeId": "p9DEx2WCqBo"
+      "youtubeId": "p9DEx2WCqBo",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/4tPL9PeVZY4c0jUPtSD5nx",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Picky+Joey+Montana"
+    },
+    {
+      "id": "la-factoria-amiga",
+      "spotifyUri": "spotify:track:1SJqCIo1QbP9USKwpfvylA",
+      "titulo": "Amiga",
+      "artista": "La Factoria",
+      "artistaId": "la-factoria",
+      "anio": 2008,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 210,
+      "youtubeId": "QiGDlrZcK28",
+      "spotifyUrl": "https://open.spotify.com/track/1SJqCIo1QbP9USKwpfvylA",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Amiga+La+Factoria"
+    },
+    {
+      "id": "la-factoria-morire",
+      "spotifyUri": "spotify:track:0BesqvlvkbU9FZMiQHrIzA",
+      "titulo": "Moriré",
+      "artista": "La Factoria",
+      "artistaId": "la-factoria",
+      "anio": 2006,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 208,
+      "youtubeId": "nZBBF26PtFU",
+      "spotifyUrl": "https://open.spotify.com/track/0BesqvlvkbU9FZMiQHrIzA",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Morir%C3%A9+La+Factoria"
+    },
+    {
+      "id": "la-factoria-perdoname",
+      "spotifyUri": "spotify:track:6yLqoieklk9gwabLaUDJ4s",
+      "titulo": "Perdóname",
+      "artista": "La Factoria, Eddy Lover",
+      "artistaId": "la-factoria",
+      "anio": 2006,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 242,
+      "youtubeId": "WndRt4Y_kOM",
+      "spotifyUrl": "https://open.spotify.com/track/6yLqoieklk9gwabLaUDJ4s",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Perd%C3%B3name+La+Factoria"
+    },
+    {
+      "id": "makano-dejame-entrar",
+      "spotifyUri": "spotify:track:5NHlaktoUHGDXx0JyOS5Qy",
+      "titulo": "Dejame Entrar",
+      "artista": "Makano",
+      "artistaId": "makano",
+      "anio": 2008,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 224,
+      "youtubeId": "u-rnW85Yzj0",
+      "spotifyUrl": "https://open.spotify.com/track/5NHlaktoUHGDXx0JyOS5Qy",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Dejame+Entrar+Makano"
     },
     {
       "id": "maluma-borro-cassette",
@@ -263,7 +592,10 @@
       "anio": 2015,
       "genero": "Reggaetón",
       "duracionSeg": 207,
-      "youtubeId": "o66xQUqKzsc"
+      "youtubeId": "o66xQUqKzsc",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/6DUdDIRgLqCGq1DwkNWQTN",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Borro+Cassette+Maluma"
     },
     {
       "id": "maluma-felices-los-4",
@@ -275,19 +607,10 @@
       "anio": 2018,
       "genero": "Reggaetón",
       "duracionSeg": 230,
-      "youtubeId": "YG6_e_FkFNs"
-    },
-    {
-      "id": "natti-natasha-criminal",
-      "spotifyUri": "spotify:track:6Za3190Sbw39BBC77WSS1C",
-      "archivo": "natti-natasha-criminal.mp3",
-      "titulo": "Criminal",
-      "artista": "NATTI NATASHA, Ozuna",
-      "artistaId": "natti-natasha",
-      "anio": 2017,
-      "genero": "Reggaetón",
-      "duracionSeg": 233,
-      "youtubeId": "-taKotN_DXo"
+      "youtubeId": "YG6_e_FkFNs",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/1RouRzlg8OKFeqc6LvdxmB",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Felices+los+4+Maluma"
     },
     {
       "id": "nacho-bailame",
@@ -299,7 +622,25 @@
       "anio": 2018,
       "genero": "Reggaetón",
       "duracionSeg": 207,
-      "youtubeId": "J4V2lBGM490"
+      "youtubeId": "J4V2lBGM490",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/3umCRVVIPZ72WnperWxLgL",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=B%C3%A1ilame+Nacho"
+    },
+    {
+      "id": "natti-natasha-criminal",
+      "spotifyUri": "spotify:track:6Za3190Sbw39BBC77WSS1C",
+      "archivo": "natti-natasha-criminal.mp3",
+      "titulo": "Criminal",
+      "artista": "NATTI NATASHA, Ozuna",
+      "artistaId": "natti-natasha",
+      "anio": 2017,
+      "genero": "Reggaetón",
+      "duracionSeg": 233,
+      "youtubeId": "-taKotN_DXo",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/6Za3190Sbw39BBC77WSS1C",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Criminal+NATTI+NATASHA"
     },
     {
       "id": "nicky-jam-hasta-el-amanecer",
@@ -311,7 +652,10 @@
       "anio": 2017,
       "genero": "Reggaetón",
       "duracionSeg": 199,
-      "youtubeId": "BFQNxZUryLc"
+      "youtubeId": "BFQNxZUryLc",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/5Fim1gaXBgsiFfsQAfQSDS",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Hasta+el+Amanecer+Nicky+Jam"
     },
     {
       "id": "nicky-jam-el-perdon",
@@ -323,7 +667,38 @@
       "anio": 2017,
       "genero": "Reggaetón",
       "duracionSeg": 206,
-      "youtubeId": "uU_FFtbCcLc"
+      "youtubeId": "uU_FFtbCcLc",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/7qCAVkHWZkF44OzOUKf8Cr",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=El+Perd%C3%B3n+Nicky+Jam"
+    },
+    {
+      "id": "nigga-dime-si-te-vas-con-el",
+      "spotifyUri": "spotify:track:2SgI67b7Kei5FE4hT9SxDv",
+      "titulo": "Dime Si Te Vas con Él",
+      "artista": "Nigga, Mr. Saik",
+      "artistaId": "nigga",
+      "anio": 2009,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 234,
+      "youtubeId": "K0O9OqcWbDA",
+      "spotifyUrl": "https://open.spotify.com/track/2SgI67b7Kei5FE4hT9SxDv",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Dime+Si+Te+Vas+con+%C3%89l+Nigga"
+    },
+    {
+      "id": "ozuna-el-farsante",
+      "spotifyUri": "spotify:track:5EId1m4DNwTf3at31w8bPJ",
+      "titulo": "El Farsante",
+      "artista": "Ozuna",
+      "artistaId": "ozuna",
+      "anio": 2017,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 234,
+      "youtubeId": "uYEOig2lAXw",
+      "spotifyUrl": "https://open.spotify.com/track/5EId1m4DNwTf3at31w8bPJ",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=El+Farsante+Ozuna"
     },
     {
       "id": "ozuna-se-preparo",
@@ -335,7 +710,10 @@
       "anio": 2017,
       "genero": "Reggaetón",
       "duracionSeg": 188,
-      "youtubeId": "BSmbhAd2JGk"
+      "youtubeId": "BSmbhAd2JGk",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/1m69ELEgE6k5ZWsap40ozt",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Se+Prepar%C3%B3+Ozuna"
     },
     {
       "id": "pitbull-el-taxi",
@@ -347,7 +725,52 @@
       "anio": 2015,
       "genero": "Reggaetón",
       "duracionSeg": 250,
-      "youtubeId": "Ke9FD21vFrQ"
+      "youtubeId": "Ke9FD21vFrQ",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/1LbGorB0xOfpiXQJFKB2Nd",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=El+Taxi+Pitbull"
+    },
+    {
+      "id": "plan-b-candy",
+      "spotifyUri": "spotify:track:2cRtuTadVm0JzoW4NNTIqI",
+      "titulo": "Candy",
+      "artista": "Plan B",
+      "artistaId": "plan-b",
+      "anio": 2014,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 208,
+      "youtubeId": "9FWgcBfs5A0",
+      "spotifyUrl": "https://open.spotify.com/track/2cRtuTadVm0JzoW4NNTIqI",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Candy+Plan+B"
+    },
+    {
+      "id": "plan-b-choca",
+      "spotifyUri": "spotify:track:5E0gsHgrsCwG4FxTit0ltJ",
+      "titulo": "Choca",
+      "artista": "Plan B",
+      "artistaId": "plan-b",
+      "anio": 2014,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 221,
+      "youtubeId": "zt05FqPyvHA",
+      "spotifyUrl": "https://open.spotify.com/track/5E0gsHgrsCwG4FxTit0ltJ",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Choca+Plan+B"
+    },
+    {
+      "id": "plan-b-es-un-secreto",
+      "spotifyUri": "spotify:track:3KZCP2StVGdWkOKyRZNWA4",
+      "titulo": "Es un Secreto",
+      "artista": "Plan B",
+      "artistaId": "plan-b",
+      "anio": 2010,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 192,
+      "youtubeId": "Bzq9ZEYn8hA",
+      "spotifyUrl": "https://open.spotify.com/track/3KZCP2StVGdWkOKyRZNWA4",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Es+un+Secreto+Plan+B"
     },
     {
       "id": "r-k-m-ken-y-down",
@@ -359,7 +782,10 @@
       "anio": 2016,
       "genero": "Reggaetón",
       "duracionSeg": 226,
-      "youtubeId": "Kt9YTRied0g"
+      "youtubeId": "Kt9YTRied0g",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/0t0WIrjRcvgBAwLlby2gsZ",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Down+R.K.M+%26+Ken-Y"
     },
     {
       "id": "r-k-m-ken-y-te-regalo-amores",
@@ -371,7 +797,10 @@
       "anio": 2008,
       "genero": "Reggaetón",
       "duracionSeg": 239,
-      "youtubeId": "GCpRn6pVQ50"
+      "youtubeId": "GCpRn6pVQ50",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/4AiFptVAo3ZJU474Vckk7I",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Te+Regalo+Amores+R.K.M+%26+Ken-Y"
     },
     {
       "id": "tego-calderon-guasa-guasa",
@@ -383,7 +812,24 @@
       "anio": 2003,
       "genero": "Reggaetón",
       "duracionSeg": 240,
-      "youtubeId": "bjbWVR9DWuM"
+      "youtubeId": "bjbWVR9DWuM",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/6sfBQReZH9v9tYSs82Xt1O",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Guasa%2C+Guasa+Tego+Calder%C3%B3n"
+    },
+    {
+      "id": "tiago-pzk-alegria",
+      "spotifyUri": "spotify:track:0c82YIGpQ5dCaXpTNCk4sb",
+      "titulo": "Alegría",
+      "artista": "Tiago PZK, Anitta, Emilia",
+      "artistaId": "tiago-pzk",
+      "anio": 2024,
+      "genero": "Urbano",
+      "estilo": "urbano",
+      "duracionSeg": 165,
+      "youtubeId": "6-YPVUgAO3I",
+      "spotifyUrl": "https://open.spotify.com/track/0c82YIGpQ5dCaXpTNCk4sb",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Alegr%C3%ADa+Tiago+PZK"
     },
     {
       "id": "tito-el-bambino-siente-el-boom",
@@ -395,7 +841,24 @@
       "anio": 2011,
       "genero": "Reggaetón",
       "duracionSeg": 189,
-      "youtubeId": "agNXcis6Bro"
+      "youtubeId": "agNXcis6Bro",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/5v0jVSPTspMrhweCCEfh5b",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Siente+El+Boom+Tito+%22El+Bambino%22"
+    },
+    {
+      "id": "tony-dize-permitame",
+      "spotifyUri": "spotify:track:6OaGIYcVzx5c7aEKkuYS1M",
+      "titulo": "Permítame",
+      "artista": "Tony Dize, Yandel",
+      "artistaId": "tony-dize",
+      "anio": 2009,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 184,
+      "youtubeId": "gmvYZwd8ulM",
+      "spotifyUrl": "https://open.spotify.com/track/6OaGIYcVzx5c7aEKkuYS1M",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Perm%C3%ADtame+Tony+Dize"
     },
     {
       "id": "trumpmoney-ibiza",
@@ -407,7 +870,10 @@
       "anio": 2019,
       "genero": "Reggaetón",
       "duracionSeg": 232,
-      "youtubeId": "S4Z_ZgXuJ4w"
+      "youtubeId": "S4Z_ZgXuJ4w",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/6nmmfFPmIfsYUy3wc4zZxv",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Ibiza+Trumpmoney"
     },
     {
       "id": "wisin-yandel-abusadora",
@@ -419,7 +885,24 @@
       "anio": 2009,
       "genero": "Reggaetón",
       "duracionSeg": 180,
-      "youtubeId": "9Lx48jtWnoA"
+      "youtubeId": "9Lx48jtWnoA",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/6Zdjh0uRQPt22BPckJgvEj",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Abusadora+Wisin+%26+Yandel"
+    },
+    {
+      "id": "wisin-yandel-ahora-es",
+      "spotifyUri": "spotify:track:15wPtgg6jsyMLhIkjcSpl4",
+      "titulo": "Ahora Es",
+      "artista": "Wisin & Yandel",
+      "artistaId": "wisin-yandel",
+      "anio": 2007,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 207,
+      "youtubeId": "HKwyWjq7Kzk",
+      "spotifyUrl": "https://open.spotify.com/track/15wPtgg6jsyMLhIkjcSpl4",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Ahora+Es+Wisin+%26+Yandel"
     },
     {
       "id": "wisin-yandel-me-estas-tentando",
@@ -431,7 +914,38 @@
       "anio": 2009,
       "genero": "Reggaetón",
       "duracionSeg": 230,
-      "youtubeId": "r7GBGZ004vQ"
+      "youtubeId": "r7GBGZ004vQ",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/7JVIiaJPFiZypYSOMREhhA",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Me+Estas+Tentando+Wisin+%26+Yandel"
+    },
+    {
+      "id": "wisin-yandel-mirala-bien",
+      "spotifyUri": "spotify:track:04uA3BJ1Rj8DBKkpKCABJx",
+      "titulo": "Mírala Bien",
+      "artista": "Wisin & Yandel",
+      "artistaId": "wisin-yandel",
+      "anio": 2005,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 157,
+      "youtubeId": "tZ8yQXiMcLo",
+      "spotifyUrl": "https://open.spotify.com/track/04uA3BJ1Rj8DBKkpKCABJx",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=M%C3%ADrala+Bien+Wisin+%26+Yandel"
+    },
+    {
+      "id": "wisin-yandel-rakata",
+      "spotifyUri": "spotify:track:1kQqiC1rS1FiuVpeBKN0QN",
+      "titulo": "Rakata",
+      "artista": "Wisin & Yandel",
+      "artistaId": "wisin-yandel",
+      "anio": 2005,
+      "genero": "Reggaetón",
+      "estilo": "urbano",
+      "duracionSeg": 173,
+      "youtubeId": "uvIuAHsfNdc",
+      "spotifyUrl": "https://open.spotify.com/track/1kQqiC1rS1FiuVpeBKN0QN",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Rakata+Wisin+%26+Yandel"
     },
     {
       "id": "wisin-yandel-sexy-movimiento",
@@ -443,7 +957,10 @@
       "anio": 2007,
       "genero": "Reggaetón",
       "duracionSeg": 210,
-      "youtubeId": "tMG9bxj_Z0M"
+      "youtubeId": "tMG9bxj_Z0M",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/1Kgyx7NLtzsa3gWV1efGHu",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Sexy+Movimiento+Wisin+%26+Yandel"
     },
     {
       "id": "wisin-yandel-noche-de-sexo",
@@ -455,7 +972,10 @@
       "anio": 2005,
       "genero": "Reggaetón",
       "duracionSeg": 206,
-      "youtubeId": "jIICp4ERa5o"
+      "youtubeId": "jIICp4ERa5o",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/4kAtRwNRLMKuoCbxMSxUGI",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Noche+De+Sexo+Wisin+%26+Yandel"
     },
     {
       "id": "wisin-adrenalina",
@@ -467,7 +987,10 @@
       "anio": 2014,
       "genero": "Reggaetón",
       "duracionSeg": 236,
-      "youtubeId": "-HF5SMsXnPQ"
+      "youtubeId": "-HF5SMsXnPQ",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/2eqDUxbd0JPEhNrJdPlHLs",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Adrenalina+Wisin"
     },
     {
       "id": "zion-lennox-yo-voy",
@@ -479,7 +1002,10 @@
       "anio": 2004,
       "genero": "Reggaetón",
       "duracionSeg": 232,
-      "youtubeId": "jR_j-LPLBvU"
+      "youtubeId": "jR_j-LPLBvU",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/5gflgO9EPbIBf16n5TKnQS",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Yo+Voy+Zion+%26+Lennox"
     },
     {
       "id": "nejo-dalmata-pasarela",
@@ -491,7 +1017,10 @@
       "anio": 2007,
       "genero": "Reggaetón",
       "duracionSeg": 227,
-      "youtubeId": "lJo_tzqtNv4"
+      "youtubeId": "lJo_tzqtNv4",
+      "estilo": "urbano",
+      "spotifyUrl": "https://open.spotify.com/track/1MfqPCs3Y722VK6zkWZ98Z",
+      "youtubeBusqueda": "https://www.youtube.com/results?search_query=Pasarela+%C3%91ejo+%26+Dalmata"
     }
   ]
 }

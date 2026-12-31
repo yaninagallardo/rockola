@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { MAX_NOMBRE } from '../game/config'
 import { EPOCAS, ESTILOS, filtrar, idsDe } from '../game/filtros'
 import type { Config, Epoca, Estilo, Fuente, Paquete, Fragmento } from '../types'
 import { Atras, Play } from '../components/Iconos'
@@ -90,7 +91,7 @@ export function Configurar({ inicial, paquetes, onEmpezar }: Props) {
                       className="nombre"
                       value={j}
                       aria-label={`Nombre del jugador ${i + 1}`}
-                      maxLength={20}
+                      maxLength={MAX_NOMBRE}
                       style={{ width: `${Math.max(j.length, 3) + 1}ch` }}
                       onChange={(e) => renombrar(i, e.target.value)}
                       onFocus={(e) => e.target.select()}
@@ -105,7 +106,7 @@ export function Configurar({ inicial, paquetes, onEmpezar }: Props) {
               {c.jugadores.length < MAX_JUGADORES && (
                 <form className="agregar" onSubmit={(e) => { e.preventDefault(); agregar() }}>
                   <label className="sr" htmlFor="nuevo">Nombre del jugador</label>
-                  <input id="nuevo" value={nuevo} onChange={(e) => setNuevo(e.target.value)} placeholder="Nombre" maxLength={20} />
+                  <input id="nuevo" value={nuevo} onChange={(e) => setNuevo(e.target.value)} placeholder="Nombre" maxLength={MAX_NOMBRE} />
                   <button type="submit">+ Agregar</button>
                 </form>
               )}

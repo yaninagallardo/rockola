@@ -1,5 +1,8 @@
 import type { Estilo } from '../types'
 
+/** Largo máximo de un nombre, para que no se corte en pantalla. */
+export const MAX_NOMBRE = 12
+
 // Estilos que cubría cada paquete, cuando la configuración elegía paquetes
 const ESTILOS_DE_PAQUETE: Record<string, Estilo[]> = {
   'rock-nacional': ['rock'],
@@ -25,6 +28,8 @@ export function migrarConfig<T extends object>(guardada: object, porDefecto: T):
   if (estilos.includes('heavy')) {
     c.estilos = estilos.length === 7 ? [] : [...new Set(estilos.map((e) => (e === 'heavy' ? 'rock' : e)))]
   }
+  // Nombres guardados de cuando el máximo era más largo
+  if (Array.isArray(c.jugadores)) c.jugadores = c.jugadores.map((j: string) => j.slice(0, MAX_NOMBRE).trim())
   delete c.tiempo
   delete c.paquetes
   return c as T

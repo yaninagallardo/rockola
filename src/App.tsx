@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { cargarHistoria, cargarPaquetes, PAQUETES } from './data/paquetes'
 import { guardado } from './game/guardado'
+import { deshacerTurno } from './game/puntos'
 import { desdeAlAzar, elegirPregunta, siguienteCancion } from './game/sorteo'
 import type { Config, Historia, Marcas, Paquete, Pantalla, Stats, Turno } from './types'
 import { Configurar } from './screens/Configurar'
@@ -81,7 +82,7 @@ export default function App() {
   }
 
   function sumar(jugador: number, delta: number) {
-    setPuntos((p) => p.map((v, i) => (i === jugador ? Math.max(0, v + delta) : v)))
+    setPuntos((p) => p.map((v, i) => (i === jugador ? v + delta : v)))
   }
 
   // Misma canción y mismo segundo, sin perder lo que ya estaba marcado
@@ -116,6 +117,14 @@ export default function App() {
     sumar(turno!.jugador, pts)
     setStats((s) => s.map((v, i) => (i === turno!.jugador ? { arriesgo: v.arriesgo + 1, gano: v.gano + (acerto ? 1 : 0) } : v)))
     setPantalla('resultado')
+  }
+
+  function volverAMarcar() {
+    const antes = deshacerTurno(puntos, stats, turno!)
+    setPuntos(antes.puntos)
+    setStats(antes.stats)
+    setTurno(antes.turno)
+    setPantalla('marcar')
   }
 
   /** Quién juega después, o null si se termina. Calcula el desempate (muerte súbita) cuando hace falta. */
@@ -162,7 +171,7 @@ export default function App() {
       return <Pregunta key={turno!.pregunta!.id} config={config} turno={turno!} onSalir={salir} onCancelar={cancelarRiesgo} onResultado={responder} />
     case 'resultado':
       return <Resultado config={config} puntos={puntos} turno={turno!} paquete={paqueteDe(turno!.paqueteId)}
-        quedan={quedanTemas} total={temasActivos} siguiente={textoSiguiente} onCorregir={sumar} onSalir={salir} onSiguiente={siguiente} />
+        quedan={quedanTemas} total={temasActivos} siguiente={textoSiguiente} onVolver={volverAMarcar} onSalir={salir} onSiguiente={siguiente} />
     case 'final':
       return <Final config={config} puntos={puntos} stats={stats} onRevancha={() => empezar(config)} onCambiar={() => setPantalla('config')} />
   }

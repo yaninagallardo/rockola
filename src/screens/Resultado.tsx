@@ -1,6 +1,7 @@
 import type { Config, Paquete, Turno } from '../types'
+import { ranking } from '../game/puntos'
 import { Cabecera } from '../components/Cabecera'
-import { Cruz, Disco, Flecha, Tilde } from '../components/Iconos'
+import { Atras, Cruz, Disco, Flecha, Tilde } from '../components/Iconos'
 
 interface Props {
   config: Config
@@ -10,12 +11,12 @@ interface Props {
   quedan: number
   total: number
   siguiente: string
-  onCorregir: (jugador: number, delta: number) => void
+  onVolver: () => void
   onSalir: () => void
   onSiguiente: () => void
 }
 
-export function Resultado({ config, puntos, turno, paquete, quedan, total, siguiente, onCorregir, onSalir, onSiguiente }: Props) {
+export function Resultado({ config, puntos, turno, paquete, quedan, total, siguiente, onVolver, onSalir, onSiguiente }: Props) {
   const c = turno.cancion
   const nombre = config.jugadores[turno.jugador]
   const bien = !turno.arriesgo || turno.acerto
@@ -68,20 +69,22 @@ export function Resultado({ config, puntos, turno, paquete, quedan, total, sigui
               </div>
             </section>
           </div>
-          <section className="columna">
-            <h2 className="etiqueta">Puntos · tocá para corregir</h2>
-            {config.jugadores.map((j, i) => (
-              <div key={i} className="marcar" style={{ padding: '8px 8px 8px 16px' }}>
-                <span style={{ flex: 1, minWidth: 0, fontWeight: 700, fontSize: 'clamp(16px, 1.6vw, 20px)' }}>{j}</span>
-                <button className="paso" aria-label={`Restar 1 punto a ${j}`} onClick={() => onCorregir(i, -1)}>−</button>
-                <span className="titulo num" style={{ width: 48, textAlign: 'center', fontSize: 'clamp(20px, 2vw, 26px)' }}>{puntos[i]}</span>
-                <button className="paso" aria-label={`Sumar 1 punto a ${j}`} onClick={() => onCorregir(i, 1)}>+</button>
+          <section className="columna" style={{ gap: 8 }}>
+            <h2 className="etiqueta">Puntajes hasta ahora</h2>
+            {ranking(puntos).map((r) => (
+              <div key={r.jugador} className={'fila-puntaje' + (r.jugador === turno.jugador ? ' actual' : '')}>
+                <span className="pos num">{r.posicion}</span>
+                <span className="quien">{config.jugadores[r.jugador]}</span>
+                {r.jugador === turno.jugador && <span className="sumo num">+{turno.puntos}</span>}
+                <span className="titulo num" style={{ fontSize: 'clamp(20px, 2vw, 26px)' }}>{r.puntos}</span>
               </div>
             ))}
+            <p className="suave ayuda">Si algo se marcó mal, volvé a la pantalla anterior y corregilo antes de seguir.</p>
           </section>
         </div>
-        <div className="pie">
-          <button className="cta" onClick={onSiguiente}>{siguiente} <Flecha /></button>
+        <div className="pie-doble resultado">
+          <button className="borde" aria-label="Volver a marcar" onClick={onVolver}><Atras /> Volver</button>
+          <button className="cta" onClick={onSiguiente}><span className="corta">{siguiente}</span> <Flecha /></button>
         </div>
       </div>
     </main>

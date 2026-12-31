@@ -48,8 +48,16 @@ button:disabled { cursor: not-allowed; opacity: .5; }
 
 .pie-doble { margin-top: auto; display: grid; gap: 10px; width: 100%; max-width: 560px; align-self: flex-end; }
 .pie-doble.pregunta { grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); }
+.pie-doble.resultado { grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr); }
 .pie-doble .cta, .pie-doble .borde { max-width: none; min-width: 0; padding: 0 12px; }
 .borde { min-height: clamp(56px, 5vw, 64px); border-radius: 16px; border: 1.5px solid var(--borde); background: transparent; display: flex; align-items: center; justify-content: center; gap: 6px; font-weight: 700; font-size: 16px; }
+.corta { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.cta svg { flex: none; }
+.fila-puntaje { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 6px 16px 6px 8px; border-radius: 14px; border: 2px solid transparent; background: var(--card); }
+.fila-puntaje.actual { border-color: var(--coral); }
+.fila-puntaje .pos { width: 32px; height: 32px; flex: none; border-radius: 9px; background: var(--fondo); display: flex; align-items: center; justify-content: center; font-family: var(--titulo); font-weight: 800; }
+.fila-puntaje .quien { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-weight: 700; font-size: clamp(16px, 1.6vw, 20px); }
+.fila-puntaje .sumo { color: var(--verde); font-weight: 800; }
 .volver { align-self: flex-start; min-height: 44px; padding: 0 14px 0 8px; border-radius: 12px; border: 0; background: var(--card); display: flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 700; }
 
 .cta { flex: 1 1 280px; max-width: 420px; min-height: clamp(56px, 5vw, 64px); border-radius: 16px; border: 0; background: var(--coral); color: var(--coral-osc); display: flex; align-items: center; justify-content: center; gap: 10px; font-family: var(--titulo); font-weight: 800; font-size: clamp(18px, 1.8vw, 22px); }

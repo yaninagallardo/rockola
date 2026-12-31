@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
-import { cargarHistoria, cargarPaquetes, PAQUETES } from './data/paquetes'
+import { cargarHistoria, cargarPaquetes } from './data/paquetes'
+import { filtrar, idsDe } from './game/filtros'
 import { guardado } from './game/guardado'
 import { deshacerTurno } from './game/puntos'
 import { desdeAlAzar, elegirPregunta, siguienteCancion } from './game/sorteo'
@@ -14,7 +15,8 @@ import { Final } from './screens/Final'
 const CONFIG_INICIAL: Config = {
   jugadores: ['Jugador 1', 'Jugador 2'],
   porJugador: 10,
-  paquetes: PAQUETES.map((p) => p.id),
+  estilos: [],
+  epocas: [],
   fragmento: 30,
   fuente: 'spotify',
 }
@@ -44,12 +46,13 @@ export default function App() {
     return <main className="pantalla" style={{ alignItems: 'center', justifyContent: 'center' }}><p className="suave">Cargando canciones…</p></main>
   }
 
-  const activos = paquetes.filter((p) => config.paquetes.includes(p.id))
+  const activos = filtrar(paquetes, config.estilos, config.epocas)
   const todas = paquetes.flatMap((p) => p.canciones)
   const total = config.porJugador * config.jugadores.length
   const paqueteDe = (id: string) => paquetes.find((p) => p.id === id)!
-  const quedanTemas = activos.reduce((s, p) => s + p.canciones.filter((c) => !reproducidas.current.has(c.id)).length, 0)
-  const temasActivos = activos.reduce((s, p) => s + p.canciones.length, 0)
+  const idsActivos = [...idsDe(activos)]
+  const quedanTemas = idsActivos.filter((id) => !reproducidas.current.has(id)).length
+  const temasActivos = idsActivos.length
 
   function nuevoTurno(jugador: number) {
     const s = siguienteCancion(activos, reproducidas.current)
@@ -70,7 +73,7 @@ export default function App() {
     setTurnoN(0)
     setDesempate(null)
     // config todavía no se actualizó en este render: se sortea con los paquetes nuevos
-    const act = paquetes!.filter((p) => c.paquetes.includes(p.id))
+    const act = filtrar(paquetes!, c.estilos, c.epocas)
     const s = siguienteCancion(act, reproducidas.current)
     if (!s) return
     guardado.guardarReproducidas(reproducidas.current)

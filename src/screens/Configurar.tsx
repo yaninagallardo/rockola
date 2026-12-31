@@ -1,6 +1,6 @@
 import { useState } from 'react'
-import { PAQUETES } from '../data/paquetes'
-import type { Config, Fuente, Paquete, Fragmento } from '../types'
+import { EPOCAS, ESTILOS, filtrar, idsDe } from '../game/filtros'
+import type { Config, Epoca, Estilo, Fuente, Paquete, Fragmento } from '../types'
 import { Atras, Play } from '../components/Iconos'
 
 const COLORES = ['#ff7a59', '#7cc6ff', '#4fd69c', '#ffd36b', '#c79bff', '#ff9ec7']
@@ -34,13 +34,26 @@ export function Configurar({ inicial, paquetes, onEmpezar }: Props) {
   }
   const renombrar = (i: number, nombre: string) =>
     setC((v) => ({ ...v, jugadores: v.jugadores.map((j, k) => (k === i ? nombre : j)) }))
-  const togglePaquete = (id: string) =>
-    set({ paquetes: c.paquetes.includes(id) ? c.paquetes.filter((p) => p !== id) : [...c.paquetes, id] })
+  const alternar = <T,>(lista: T[], v: T) => (lista.includes(v) ? lista.filter((x) => x !== v) : [...lista, v])
+  const cuantas = (estilos: Estilo[], epocas: Epoca[]) => idsDe(filtrar(paquetes, estilos, epocas)).size
 
-  const temas = paquetes.filter((p) => c.paquetes.includes(p.id)).reduce((s, p) => s + p.canciones.length, 0)
+  const temas = cuantas(c.estilos, c.epocas)
   const turnos = c.porJugador * c.jugadores.length
   const sugerencia = c.jugadores.length > 8 && c.porJugador > 3
-  const puede = c.jugadores.length >= 2 && c.paquetes.length > 0
+  const puede = c.jugadores.length >= 2 && temas > 0
+  const hayFiltro = c.estilos.length > 0 || c.epocas.length > 0
+
+  const elegidos = ESTILOS.filter((e) => c.estilos.includes(e.id)).map((e) => e.label).join(', ')
+  const anios = EPOCAS.filter((e) => c.epocas.includes(e.id)).map((e) => e.label).join(', ')
+  const resumen = `${elegidos || 'Todos los estilos'} · ${anios ? `Años ${anios}` : 'Todas las épocas'}`
+  const aviso = temas === 0 ? 'No hay canciones con esa combinación'
+    : temas < turnos ? 'Son pocas para la partida: algunas se van a repetir' : ''
+
+  const chip = (label: string, elegido: boolean, n: number, onClick: () => void) => (
+    <button key={label} className="filtro" aria-pressed={elegido} onClick={onClick}>
+      {label} <span className={'num' + (n === 0 ? ' cero' : '')}>{n}</span>
+    </button>
+  )
 
   return (
     <main className="pantalla">
@@ -95,17 +108,29 @@ export function Configurar({ inicial, paquetes, onEmpezar }: Props) {
               )}
             </section>
 
-            <section className="columna" style={{ gap: 10 }}>
-              <div className="cabecera">
-                <h2 className="etiqueta">Paquetes</h2>
-                <span className="suave" style={{ fontSize: 13 }}>{c.paquetes.length} de {PAQUETES.length} · {temas} temas</span>
+            <section className="columna" style={{ gap: 10 }} aria-labelledby="que-suena">
+              <div className="cabecera" style={{ minHeight: 44 }}>
+                <h2 className="etiqueta" id="que-suena">Qué suena</h2>
+                {hayFiltro && <button className="filtro" onClick={() => set({ estilos: [], epocas: [] })}>Todo</button>}
               </div>
-              <div className="fila-opciones" style={{ gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: 8 }}>
-                {PAQUETES.map(({ id, corto }) => (
-                  <button key={id} className="paquete" aria-pressed={c.paquetes.includes(id)} onClick={() => togglePaquete(id)}>
-                    <b>{corto}</b><span>{paquetes.find((p) => p.id === id)?.canciones.length ?? 0} temas</span>
-                  </button>
-                ))}
+              <div className="columna" style={{ gap: 6 }} role="group" aria-label="Estilo">
+                <span style={{ fontWeight: 600 }}>Estilo</span>
+                <div className="chips" style={{ gap: 8 }}>
+                  {ESTILOS.map((e) => chip(e.label, c.estilos.includes(e.id), cuantas([e.id], c.epocas),
+                    () => set({ estilos: alternar(c.estilos, e.id) })))}
+                </div>
+              </div>
+              <div className="columna" style={{ gap: 6 }} role="group" aria-label="Época">
+                <span style={{ fontWeight: 600 }}>Época</span>
+                <div className="chips" style={{ gap: 8 }}>
+                  {EPOCAS.map((e) => chip(e.label, c.epocas.includes(e.id), cuantas(c.estilos, [e.id]),
+                    () => set({ epocas: alternar(c.epocas, e.id) })))}
+                </div>
+              </div>
+              <div className={'resumen' + (temas === 0 ? ' vacio' : aviso ? ' pocas' : '')} role="status">
+                <span>{resumen}</span>
+                <b className="num">{temas} {temas === 1 ? 'canción' : 'canciones'}</b>
+                {aviso && <span>{aviso}</span>}
               </div>
             </section>
 
@@ -128,30 +153,32 @@ export function Configurar({ inicial, paquetes, onEmpezar }: Props) {
               </button>
             )}
 
-            <div className="columna" style={{ gap: 8 }}>
-              <span style={{ fontWeight: 600 }}>Reproducir con</span>
-              <div className="fila-opciones" style={{ gridTemplateColumns: 'repeat(2, minmax(0, 1fr))' }}>
-                {(['spotify', 'youtube'] as Fuente[]).map((f) => (
-                  <button key={f} className="opcion" aria-pressed={c.fuente === f} onClick={() => set({ fuente: f })}>
-                    {f === 'spotify' ? 'Spotify' : 'YouTube'}
-                  </button>
-                ))}
+            <div className="opciones-juego">
+              <div className="columna" style={{ gap: 8 }}>
+                <span style={{ fontWeight: 600 }}>Reproducir con</span>
+                <div className="fila-opciones" style={{ gridTemplateColumns: 'repeat(2, minmax(0, 1fr))' }}>
+                  {(['spotify', 'youtube'] as Fuente[]).map((f) => (
+                    <button key={f} className="opcion" aria-pressed={c.fuente === f} onClick={() => set({ fuente: f })}>
+                      {f === 'spotify' ? 'Spotify' : 'YouTube'}
+                    </button>
+                  ))}
+                </div>
               </div>
-            </div>
 
-            <div className="columna" style={{ gap: 8 }}>
-              <span style={{ fontWeight: 600 }}>Duración del fragmento</span>
-              <div className="fila-opciones" style={{ gridTemplateColumns: 'repeat(4, minmax(0, 1fr))' }}>
-                {FRAGMENTOS.map((f) => (
-                  <button key={f.label} className="opcion" aria-pressed={c.fragmento === f.v} onClick={() => set({ fragmento: f.v })}>{f.label}</button>
-                ))}
+              <div className="columna" style={{ gap: 8 }}>
+                <span style={{ fontWeight: 600 }}>Duración del fragmento</span>
+                <div className="fila-opciones" style={{ gridTemplateColumns: 'repeat(4, minmax(0, 1fr))' }}>
+                  {FRAGMENTOS.map((f) => (
+                    <button key={f.label} className="opcion" aria-pressed={c.fragmento === f.v} onClick={() => set({ fragmento: f.v })}>{f.label}</button>
+                  ))}
+                </div>
               </div>
             </div>
           </div>
         </div>
 
         <div className="pie">
-          {!puede && <p className="suave" style={{ margin: 0, alignSelf: 'center' }}>Hacen falta 2 jugadores y un paquete.</p>}
+          {!puede && <p className="suave" style={{ margin: 0, alignSelf: 'center' }}>{c.jugadores.length < 2 ? 'Hacen falta 2 jugadores.' : 'Cambiá los filtros para empezar.'}</p>}
           <button className="cta" disabled={!puede} onClick={() => onEmpezar(c)}><Play /> Empezar</button>
         </div>
       </div>

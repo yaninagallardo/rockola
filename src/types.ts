@@ -1,4 +1,9 @@
+export type Estilo = 'rock' | 'heavy' | 'pop' | 'baladas' | 'cumbia' | 'urbano' | 'kpop'
+export type Epoca = '70-80' | '90' | '2000' | '2010'
+
 export interface Cancion {
+  estilo: Estilo // se calculan al cargar, no están en los JSON
+  epoca: Epoca
   id: string
   spotifyUri: string
   titulo: string
@@ -36,7 +41,8 @@ export type Fragmento = 15 | 30 | 45 | null // segundos; null = sin límite
 export interface Config {
   jugadores: string[]
   porJugador: number
-  paquetes: string[]
+  estilos: Estilo[] // vacío = todos
+  epocas: Epoca[] // vacío = todas
   fragmento: Fragmento
   fuente: Fuente
 }

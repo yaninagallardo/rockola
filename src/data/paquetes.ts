@@ -1,12 +1,7 @@
+import { epocaDe, estiloDe } from '../game/filtros'
 import type { Cancion, Historia, Paquete } from '../types'
 
-export const PAQUETES = [
-  { id: 'rock-nacional', corto: 'Rock nacional' },
-  { id: 'pop-latino', corto: 'Pop latino' },
-  { id: 'cumbia', corto: 'Cumbia' },
-  { id: 'urbano', corto: 'Urbano' },
-  { id: 'kpop', corto: 'KPOP' },
-] as const
+export const PAQUETES = ['rock-nacional', 'pop-latino', 'cumbia', 'urbano', 'kpop']
 
 const base = import.meta.env.BASE_URL
 
@@ -22,11 +17,11 @@ async function json<T>(ruta: string): Promise<T | null> {
 
 export async function cargarPaquetes(): Promise<Paquete[]> {
   return Promise.all(
-    PAQUETES.map(async ({ id }) => {
+    PAQUETES.map(async (id) => {
       const datos = await json<{ nombre: string; canciones: Cancion[] }>(`paquetes/${id}/paquete.json`)
       // codigos.json es opcional: lo arma scripts/generar_codigos.py
       const codigos = (await json<Record<string, string>>(`paquetes/${id}/codigos.json`)) ?? {}
-      return { id, nombre: datos?.nombre ?? id, canciones: datos?.canciones ?? [], codigos }
+      return { id, nombre: datos?.nombre ?? id, canciones: (datos?.canciones ?? []).map((c) => ({ ...c, estilo: estiloDe(id, c.genero), epoca: epocaDe(c.anio) })), codigos }
     }),
   )
 }

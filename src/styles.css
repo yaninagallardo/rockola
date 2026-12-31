@@ -85,6 +85,8 @@ button:disabled { cursor: not-allowed; opacity: .5; }
 .abrir.spotify { background: #1db954; color: var(--hondo); }
 .abrir.youtube { background: #ff3b3b; color: #fff; }
 .ayuda { margin: 0; font-size: 13px; text-align: center; }
+.fragmento { background: var(--fondo); border-radius: 12px; padding: 10px 14px; text-align: center; font-size: 14px; color: var(--medio); }
+.fragmento b { font-family: var(--titulo); font-weight: 800; font-size: 18px; color: var(--texto); }
 .codigo { background: var(--fondo); border-radius: 16px; padding: 12px; display: flex; align-items: center; justify-content: center; }
 .codigo img { width: 100%; max-width: 520px; height: auto; display: block; }
 .qr { flex: none; width: clamp(150px, 16vw, 200px); aspect-ratio: 1; padding: 10px; border-radius: 14px; background: #fff; }

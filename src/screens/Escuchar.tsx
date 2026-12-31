@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react'
 import QRCode from 'qrcode'
 import type { Config, Paquete, Turno } from '../types'
-import { urlCodigoSpotify, urlSpotify, urlYoutube } from '../data/paquetes'
-import { formatoTiempo } from '../game/sorteo'
+import { urlCodigoSpotify, urlFragmento, urlSpotify } from '../data/paquetes'
+import { formatoTiempo, hastaSeg } from '../game/sorteo'
 import { Cabecera } from '../components/Cabecera'
 import { Afuera } from '../components/Iconos'
 
@@ -24,12 +24,21 @@ export function Escuchar({ config, puntos, turno, paquete, numeroTema, onSalir, 
   const [qr, setQr] = useState('')
   const nombre = config.jugadores[turno.jugador]
 
+  const hasta = hastaSeg(c, turno.desdeSeg, config.fragmento)
+  const linkYoutube = c.youtubeId ? urlFragmento(c.youtubeId, turno.desdeSeg, hasta) : ''
+  const fuerte = (seg: number) => <strong className="num" style={{ color: 'var(--texto)' }}>{formatoTiempo(seg)}</strong>
+  const recuadro = hasta !== null && (
+    <div className="fragmento">
+      Fragmento de {hasta - turno.desdeSeg} s · <b className="num">{formatoTiempo(turno.desdeSeg)} → {formatoTiempo(hasta)}</b>
+    </div>
+  )
+
   useEffect(() => {
-    if (fuente !== 'youtube' || !c.youtubeId) return
-    QRCode.toDataURL(urlYoutube(c.youtubeId, turno.desdeSeg), { margin: 0, width: 400, color: { dark: '#0f0a1c', light: '#ffffff' } })
+    if (fuente !== 'youtube' || !linkYoutube) return
+    QRCode.toDataURL(linkYoutube, { margin: 0, width: 400, color: { dark: '#0f0a1c', light: '#ffffff' } })
       .then(setQr)
       .catch(() => setQr(''))
-  }, [fuente, c.youtubeId, turno.desdeSeg])
+  }, [fuente, linkYoutube])
 
   const svg = paquete.codigos[c.id]
   const codigo = svg ? `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}` : urlCodigoSpotify(c.spotifyUri)
@@ -68,9 +77,10 @@ export function Escuchar({ config, puntos, turno, paquete, numeroTema, onSalir, 
                 <p className="suave ayuda">Si esta pantalla es tu celu, tocá para abrir la app directo.</p>
                 <ol className="pasos">
                   <li><span>1</span><span>En tu celu: Spotify › Buscar › cámara › Escanear.</span></li>
-                  <li><span>2</span><span>Adelantá hasta <strong className="num" style={{ color: 'var(--texto)' }}>{formatoTiempo(turno.desdeSeg)}</strong> y dale play.</span></li>
-                  <li><span>3</span><span>Pausá cuando ustedes decidan.</span></li>
+                  <li><span>2</span><span>Adelantá hasta {fuerte(turno.desdeSeg)} y dale play.</span></li>
+                  <li><span>3</span><span>{hasta === null ? 'Pausá cuando ustedes decidan.' : <>Pausá en {fuerte(hasta)}: en Spotify se corta a mano.</>}</span></li>
                 </ol>
+                {recuadro}
               </>
             ) : (
               <>
@@ -79,12 +89,13 @@ export function Escuchar({ config, puntos, turno, paquete, numeroTema, onSalir, 
                   <div className="qr">{qr && <img src={qr} alt="Código QR del video de YouTube" />}</div>
                   <ol className="pasos" style={{ flex: '1 1 200px' }}>
                     <li><span>1</span><span>Apuntá la cámara del celu al QR y tocá el link.</span></li>
-                    <li><span>2</span><span>Se abre YouTube ya en <strong className="num" style={{ color: 'var(--texto)' }}>{formatoTiempo(turno.desdeSeg)}</strong>.</span></li>
-                    <li><span>3</span><span>Pausá cuando ustedes decidan.</span></li>
+                    <li><span>2</span><span>Arranca en {fuerte(turno.desdeSeg)}. Si no arranca, tocá play.</span></li>
+                    <li><span>3</span><span>{hasta === null ? 'Pausá cuando ustedes decidan.' : <>Se frena solo en {fuerte(hasta)}.</>}</span></li>
                   </ol>
                 </div>
-                <a className="abrir youtube" href={urlYoutube(c.youtubeId!, turno.desdeSeg)} target="_blank" rel="noopener">Escuchar en YouTube <Afuera /></a>
-                <p className="suave ayuda">Si esta pantalla es tu celu, tocá para abrir la app directo.</p>
+                {recuadro}
+                <a className="abrir youtube" href={linkYoutube} target="_blank" rel="noopener">Escuchar en YouTube <Afuera /></a>
+                <p className="suave ayuda">Si esta pantalla es tu celu, tocá para abrirlo. Se abre en el navegador para que pueda frenarse solo.</p>
                 <p className="suave" style={{ margin: 0, fontSize: 13 }}>Sin YouTube Premium puede salir un anuncio antes del tema.</p>
               </>
             )}

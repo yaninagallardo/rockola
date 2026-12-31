@@ -46,6 +46,8 @@ button:disabled { cursor: not-allowed; opacity: .5; }
 .chip.activo b { color: var(--coral); }
 .aviso { align-self: flex-start; height: 32px; padding: 0 12px; border-radius: 999px; background: #123049; color: #9fd6ff; display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; }
 
+.volver { align-self: flex-start; min-height: 44px; padding: 0 14px 0 8px; border-radius: 12px; border: 0; background: var(--card); display: flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 700; }
+
 .cta { flex: 1 1 280px; max-width: 420px; min-height: clamp(56px, 5vw, 64px); border-radius: 16px; border: 0; background: var(--coral); color: var(--coral-osc); display: flex; align-items: center; justify-content: center; gap: 10px; font-family: var(--titulo); font-weight: 800; font-size: clamp(18px, 1.8vw, 22px); }
 .secundario { flex: 1 1 280px; max-width: 420px; min-height: 52px; border-radius: 16px; border: 0; background: var(--card); font-weight: 700; font-size: 16px; }
 .opcion { min-height: 44px; padding: 4px 6px; border-radius: 10px; border: 0; background: var(--borde); font-size: 14px; font-weight: 600; line-height: 1.1; }

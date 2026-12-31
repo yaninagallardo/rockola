@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import type { Config, Marcas, Turno } from '../types'
 import { Cabecera } from '../components/Cabecera'
-import { Cruz, Disco, Ojo, Tilde } from '../components/Iconos'
+import { Atras, Cruz, Disco, Ojo, Tilde } from '../components/Iconos'
 
 const FILAS: { k: keyof Marcas; label: string; ayuda: string }[] = [
   { k: 'cancion', label: 'Canción', ayuda: '¿Dijo el nombre del tema?' },
@@ -14,14 +14,15 @@ interface Props {
   puntos: number[]
   turno: Turno
   onSalir: () => void
+  onVolver: (m: Marcas) => void
   onPlantarse: (m: Marcas) => void
   onArriesgar: (m: Marcas) => void
 }
 
-export function Marcar({ config, puntos, turno, onSalir, onPlantarse, onArriesgar }: Props) {
+export function Marcar({ config, puntos, turno, onSalir, onVolver, onPlantarse, onArriesgar }: Props) {
   // Arranca oculta: si la pantalla está en la tele, nadie ve la respuesta
   const [visible, setVisible] = useState(false)
-  const [m, setM] = useState<Marcas>({ cancion: false, artista: false, anio: false })
+  const [m, setM] = useState<Marcas>(turno.marcas)
   const pts = Object.values(m).filter(Boolean).length
   const c = turno.cancion
   const nombre = config.jugadores[turno.jugador]
@@ -32,7 +33,7 @@ export function Marcar({ config, puntos, turno, onSalir, onPlantarse, onArriesga
         <Cabecera jugadores={config.jugadores} puntos={puntos} actual={turno.jugador} onSalir={onSalir} />
         <div className="grilla">
           <div className="columna">
-            <span className="aviso">Solo quien controla</span>
+            <button className="volver" onClick={() => onVolver(m)}><Atras /> Volver a escuchar</button>
             <div>
               <h1 className="titulo" style={{ fontSize: 'clamp(30px, 4vw, 52px)', lineHeight: 1.05 }}>¿Qué acertó {nombre}?</h1>
               <p className="suave" style={{ margin: '4px 0 0', fontSize: 'clamp(14px, 1.4vw, 18px)' }}>Compará lo que dijo con la respuesta correcta. Ustedes deciden qué vale.</p>

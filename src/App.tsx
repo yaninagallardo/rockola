@@ -84,6 +84,12 @@ export default function App() {
     setPuntos((p) => p.map((v, i) => (i === jugador ? Math.max(0, v + delta) : v)))
   }
 
+  // Misma canción y mismo segundo, sin perder lo que ya estaba marcado
+  function volverAEscuchar(m: Marcas) {
+    setTurno({ ...turno!, marcas: m })
+    setPantalla('escuchar')
+  }
+
   function plantarse(m: Marcas) {
     const pts = aciertos(m)
     setTurno({ ...turno!, marcas: m, puntos: pts })
@@ -145,7 +151,7 @@ export default function App() {
       return <Escuchar config={config} puntos={puntos} turno={turno!} paquete={paqueteDe(turno!.paqueteId)}
         numeroTema={temasActivos - quedanTemas} onSalir={salir} onRespondio={() => setPantalla('marcar')} />
     case 'marcar':
-      return <Marcar key={turno!.cancion.id} config={config} puntos={puntos} turno={turno!} onSalir={salir} onPlantarse={plantarse} onArriesgar={arriesgar} />
+      return <Marcar key={turno!.cancion.id} config={config} puntos={puntos} turno={turno!} onSalir={salir} onVolver={volverAEscuchar} onPlantarse={plantarse} onArriesgar={arriesgar} />
     case 'pregunta':
       return <Pregunta key={turno!.pregunta!.id} config={config} turno={turno!} onSalir={salir} onResultado={responder} />
     case 'resultado':

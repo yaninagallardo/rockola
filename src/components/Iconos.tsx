@@ -5,6 +5,7 @@ export const Play = () => <svg {...p} width={22} height={22}><path d="M7 4v16l13
 export const Flecha = () => <svg {...p}><path d="M5 12h14M13 6l6 6-6 6" /></svg>
 export const Tilde = () => <svg {...p} strokeWidth={2.6}><path d="M5 12l5 5 9-10" /></svg>
 export const Cruz = () => <svg {...p} strokeWidth={2.4}><path d="M6 6l12 12M18 6L6 18" /></svg>
+export const Afuera = () => <svg {...p}><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
 export const Revancha = () => <svg {...p} width={22} height={22}><path d="M4 12a8 8 0 1 0 3-6.2" /><path d="M4 4v5h5" /></svg>
 export const Ojo = ({ abierto }: { abierto: boolean }) =>
   abierto ? (

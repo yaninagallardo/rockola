@@ -67,7 +67,10 @@ button:disabled { cursor: not-allowed; opacity: .5; }
 .agregar input { min-width: 0; flex: 1; height: 40px; border-radius: 999px; border: 1.5px dashed #5a4c7a; background: none; color: var(--texto); padding: 0 14px; font: inherit; font-size: 15px; }
 .agregar button { height: 40px; padding: 0 14px; border-radius: 999px; border: 0; background: var(--borde); font-weight: 600; }
 
-.abrir { min-height: 48px; border-radius: 14px; background: var(--borde); color: var(--texto); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 16px; text-decoration: none; }
+.abrir { min-height: 48px; border-radius: 14px; display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 700; font-size: 16px; text-decoration: none; }
+.abrir.spotify { background: #1db954; color: var(--hondo); }
+.abrir.youtube { background: #ff3b3b; color: #fff; }
+.ayuda { margin: 0; font-size: 13px; text-align: center; }
 .codigo { background: var(--fondo); border-radius: 16px; padding: 12px; display: flex; align-items: center; justify-content: center; }
 .codigo img { width: 100%; max-width: 520px; height: auto; display: block; }
 .qr { flex: none; width: clamp(150px, 16vw, 200px); aspect-ratio: 1; padding: 10px; border-radius: 14px; background: #fff; }

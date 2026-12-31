@@ -4,6 +4,7 @@ import type { Config, Paquete, Turno } from '../types'
 import { urlCodigoSpotify, urlSpotify, urlYoutube } from '../data/paquetes'
 import { formatoTiempo } from '../game/sorteo'
 import { Cabecera } from '../components/Cabecera'
+import { Afuera } from '../components/Iconos'
 
 interface Props {
   config: Config
@@ -52,27 +53,24 @@ export function Escuchar({ config, puntos, turno, paquete, numeroTema, onSalir, 
           </div>
 
           <section className="card columna">
-            <div className="cabecera">
-              <span className="aviso">Solo quien controla</span>
-              {hayYoutube && (
-                <div className="pestanas" role="group" aria-label="Reproducir con">
-                  <button aria-pressed={fuente === 'spotify'} onClick={() => setFuente('spotify')}>Spotify</button>
-                  <button aria-pressed={fuente === 'youtube'} onClick={() => setFuente('youtube')}>YouTube</button>
-                </div>
-              )}
-            </div>
+            {hayYoutube && (
+              <div className="pestanas" role="group" aria-label="Reproducir con" style={{ alignSelf: 'flex-start' }}>
+                <button aria-pressed={fuente === 'spotify'} onClick={() => setFuente('spotify')}>Spotify</button>
+                <button aria-pressed={fuente === 'youtube'} onClick={() => setFuente('youtube')}>YouTube</button>
+              </div>
+            )}
 
             {fuente === 'spotify' ? (
               <>
                 <h2 className="titulo" style={{ fontWeight: 700, fontSize: 'clamp(22px, 2.5vw, 32px)' }}>Escaneá el código con Spotify</h2>
                 <div className="codigo"><img src={codigo} alt="Código de Spotify de la canción" /></div>
+                <a className="abrir spotify" href={urlSpotify(c.spotifyUri)} target="_blank" rel="noopener">Escuchar en Spotify <Afuera /></a>
+                <p className="suave ayuda">Si esta pantalla es tu celu, tocá para abrir la app directo.</p>
                 <ol className="pasos">
                   <li><span>1</span><span>En tu celu: Spotify › Buscar › cámara › Escanear.</span></li>
                   <li><span>2</span><span>Adelantá hasta <strong className="num" style={{ color: 'var(--texto)' }}>{formatoTiempo(turno.desdeSeg)}</strong> y dale play.</span></li>
                   <li><span>3</span><span>Pausá cuando ustedes decidan.</span></li>
                 </ol>
-                <a className="abrir" href={urlSpotify(c.spotifyUri)} target="_blank" rel="noreferrer">Abrir en Spotify</a>
-                <p className="suave" style={{ margin: 0, fontSize: 13 }}>Si abrís el link en esta pantalla, se ve el nombre del tema.</p>
               </>
             ) : (
               <>
@@ -85,8 +83,8 @@ export function Escuchar({ config, puntos, turno, paquete, numeroTema, onSalir, 
                     <li><span>3</span><span>Pausá cuando ustedes decidan.</span></li>
                   </ol>
                 </div>
-                <a className="abrir" href={urlYoutube(c.youtubeId!, turno.desdeSeg)} target="_blank" rel="noreferrer">Abrir en YouTube</a>
-                <p className="suave" style={{ margin: 0, fontSize: 13 }}>Si abrís el link en esta pantalla, se ve el nombre del tema.</p>
+                <a className="abrir youtube" href={urlYoutube(c.youtubeId!, turno.desdeSeg)} target="_blank" rel="noopener">Escuchar en YouTube <Afuera /></a>
+                <p className="suave ayuda">Si esta pantalla es tu celu, tocá para abrir la app directo.</p>
                 <p className="suave" style={{ margin: 0, fontSize: 13 }}>Sin YouTube Premium puede salir un anuncio antes del tema.</p>
               </>
             )}

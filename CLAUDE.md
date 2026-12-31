@@ -46,7 +46,7 @@ Campos de cada canción: `id, spotifyUri, titulo, artista, artistaId, anio, gene
    - El botón «Todo» marca todos los filtros, para ir quitando; con todo marcado pasa a «Ninguno», que los limpia.
    - Con menos canciones que turnos se avisa que se van a repetir; con 0 no se puede empezar.
 2. **Sorteo:** solo entre las canciones que pasan los dos filtros. Primero el paquete, con peso según las canciones que le quedan, y después la canción. Las reproducidas se guardan entre partidas y no se repiten hasta que se terminan.
-3. **Escuchar:** la app NO reproduce música. Muestra el código de Spotify o un QR de YouTube, y quien controla lo escanea con su celu, o, si la pantalla es su propio celu, toca «Escuchar en Spotify» / «Escuchar en YouTube». El segundo de inicio se sortea salteando los primeros 10 s y dejando al final 30 s, o el fragmento si es más largo. El fin es inicio + fragmento, sin pasarse de la canción. YouTube abre `fragmento.html`, una página propia con el video embebido y visible, que se frena sola (un link embed abierto directo da Error 153). En Spotify la pausa es a mano.
+3. **Escuchar:** la app NO reproduce música. Muestra el código de Spotify o un QR de YouTube, y quien controla lo escanea con su celu, o, si la pantalla es su propio celu, toca «Escuchar en Spotify» / «Escuchar en YouTube». El segundo de inicio se sortea salteando los primeros 10 s y dejando al final 30 s, o el fragmento si es más largo. El fin es inicio + fragmento, sin pasarse de la canción. El link de YouTube es `watch?v=…&t=<segundo>`. En los dos casos la pantalla indica en qué segundo cortar y la pausa es a mano.
 4. **Marcar:** quien controla ve la respuesta, oculta por defecto con un ojo porque la pantalla puede estar en la tele, y marca ✓ o ✗ en canción, artista y año. El grupo decide qué vale, incluido el margen del año. Cada acierto vale 1 punto. Con «Volver a escuchar» se regresa a Escuchar con la misma canción y el mismo segundo, sin perder las marcas.
 5. **Arriesgar (opcional):** pregunta de opción múltiple. Si acierta, se lleva los puntos del turno + 3. Si falla, 0 ese turno; lo acumulado no se toca. Tocar una opción solo la selecciona: se puede cambiar hasta tocar «Corroborar», y recién ahí se muestra la correcta. Con «Cancelar» se vuelve a Marcar sin arriesgar y sin sumar estadísticas; la pregunta queda como usada. La pregunta no tiene límite de tiempo.
 6. **Pregunta de riesgo:** se sortea entre «por año» y «por artista», entre las que tengan preguntas sin usar para esa canción. Las usadas se descartan como las canciones, y la que se acaba de ver en el turno no vuelve a salir. Si no hay ninguna, se arma una de género. La pregunta nunca dice el año ni la banda: la app le pone adelante «El año en que salió este tema…» o «La banda o quien canta este tema…».
@@ -68,7 +68,7 @@ Hay un diseño de referencia en Claude Design, «Juntados – Rockola», con las
 ## Límites
 
 - No agregar descarga ni conversión de audio de Spotify o YouTube.
-- No reproducir YouTube dentro de la app con el video oculto, porque lo prohíben las reglas de YouTube. El video solo se ve y se escucha en el celu de quien controla, desde `fragmento.html` o la app de Spotify.
+- No reproducir YouTube dentro de la app con el video oculto, porque lo prohíben las reglas de YouTube. Solo se usa el QR o el link que abre el video en el celu de quien controla.
 - El repo es público: cualquiera puede ver las respuestas en los JSON. Está aceptado.
 - Si una canción no tiene `youtubeId`, la pantalla 2 muestra el código de Spotify.
 

@@ -12,8 +12,6 @@ export default defineConfig({
       workbox: {
         globPatterns: ['**/*.{js,css,html,json,svg,png,woff2}'],
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
-        // Sin esto, el service worker respondería con el juego al abrir fragmento.html?v=...
-        navigateFallbackDenylist: [/fragmento\.html/],
       },
       manifest: {
         name: 'Rockola',

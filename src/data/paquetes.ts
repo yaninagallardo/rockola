@@ -40,8 +40,6 @@ export function urlSpotify(uri: string) {
   return `https://open.spotify.com/track/${uri.split(':').pop()}`
 }
 
-/** Página propia con el video embebido: arranca en desdeSeg y, si hay hastaSeg, se frena solo. */
-export function urlFragmento(videoId: string, desdeSeg: number, hastaSeg: number | null) {
-  const fin = hastaSeg === null ? '' : `&end=${Math.floor(hastaSeg)}`
-  return new URL(`${base}fragmento.html?v=${videoId}&start=${Math.floor(desdeSeg)}${fin}`, location.origin).href
+export function urlYoutube(videoId: string, desdeSeg: number) {
+  return `https://www.youtube.com/watch?v=${videoId}&t=${Math.floor(desdeSeg)}s`
 }

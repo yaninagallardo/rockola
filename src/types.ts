@@ -65,6 +65,7 @@ export interface Turno {
   desdeSeg: number
   marcas: Marcas
   pregunta: PreguntaTurno | null
+  preguntaVista: string | null // la última que se vio y se descartó en este turno
   arriesgo: boolean
   acerto: boolean | null
   puntos: number

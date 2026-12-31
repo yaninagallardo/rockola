@@ -9,14 +9,17 @@ interface Props {
   config: Config
   turno: Turno
   onSalir: () => void
+  onCancelar: () => void
   onResultado: (acerto: boolean) => void
 }
 
-export function Pregunta({ config, turno, onSalir, onResultado }: Props) {
+export function Pregunta({ config, turno, onSalir, onCancelar, onResultado }: Props) {
   const p = turno.pregunta!
   const [elegida, setElegida] = useState<string | null>(null)
+  const [corroborada, setCorroborada] = useState(false)
   const [quedan, setQuedan] = useState(config.tiempo ?? 0)
-  const terminada = elegida !== null || (config.tiempo !== null && quedan <= 0)
+  const sinTiempo = !corroborada && config.tiempo !== null && quedan <= 0
+  const terminada = corroborada || sinTiempo
   const base = Object.values(turno.marcas).filter(Boolean).length
 
   useEffect(() => {
@@ -57,27 +60,38 @@ export function Pregunta({ config, turno, onSalir, onResultado }: Props) {
           <div className="columna" style={{ gap: 10 }}>
             {p.opciones.map((o, i) => {
               const esCorrecta = o === p.correcta
-              const clase = !terminada ? '' : esCorrecta ? ' bien' : o === elegida ? ' mal' : ' apagada'
+              const clase = !terminada ? (o === elegida ? ' elegida' : '')
+                : esCorrecta ? ' bien' : corroborada && o === elegida ? ' mal' : ' apagada'
               return (
-                <button key={o} className={'alternativa' + clase} disabled={terminada} onClick={() => setElegida(o)}>
+                <button key={o} className={'alternativa' + clase} disabled={terminada} aria-pressed={o === elegida} onClick={() => setElegida(o)}>
                   <span className="letra">{'ABCD'[i]}</span>
                   <span style={{ flex: 1 }}>{o}</span>
                   {terminada && esCorrecta && <Tilde />}
-                  {terminada && o === elegida && !esCorrecta && <Cruz />}
+                  {corroborada && o === elegida && !esCorrecta && <Cruz />}
                 </button>
               )
             })}
+            {!terminada && (
+              <p className="suave ayuda" aria-live="polite">
+                {elegida === null ? 'Elegí una respuesta. Se puede cambiar hasta corroborar.' : 'Revisá la respuesta y tocá Corroborar.'}
+              </p>
+            )}
           </div>
         </div>
-        <div className="pie">
-          {terminada ? (
-            <button className="cta" onClick={() => onResultado(elegida === p.correcta)}>
-              {elegida === null ? 'Se acabó el tiempo · Ver resultado' : 'Ver resultado'}
+        {terminada ? (
+          <div className="pie">
+            <button className="cta" onClick={() => onResultado(corroborada && elegida === p.correcta)}>
+              {sinTiempo ? 'Se acabó el tiempo · Ver resultado' : 'Ver resultado'}
             </button>
-          ) : (
-            <p className="suave" style={{ margin: 0, minHeight: 58, display: 'flex', alignItems: 'center' }}>Tocá una respuesta</p>
-          )}
-        </div>
+          </div>
+        ) : (
+          <div className="pie-doble pregunta">
+            <button className="borde" onClick={onCancelar}><Cruz /> Cancelar</button>
+            <button className="cta" disabled={elegida === null} onClick={() => setCorroborada(true)}>
+              {elegida === null ? 'Corroborar' : `Corroborar ${'ABCD'[p.opciones.indexOf(elegida)]}`}
+            </button>
+          </div>
+        )}
       </div>
     </main>
   )

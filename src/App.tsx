@@ -56,7 +56,7 @@ export default function App() {
     guardado.guardarReproducidas(reproducidas.current)
     setTurno({
       jugador, paqueteId: s.paquete.id, cancion: s.cancion, desdeSeg: desdeAlAzar(s.cancion),
-      marcas: { cancion: false, artista: false, anio: false }, pregunta: null, arriesgo: false, acerto: null, puntos: 0,
+      marcas: { cancion: false, artista: false, anio: false }, pregunta: null, preguntaVista: null, arriesgo: false, acerto: null, puntos: 0,
     })
     setPantalla('escuchar')
   }
@@ -75,7 +75,7 @@ export default function App() {
     guardado.guardarReproducidas(reproducidas.current)
     setTurno({
       jugador: 0, paqueteId: s.paquete.id, cancion: s.cancion, desdeSeg: desdeAlAzar(s.cancion),
-      marcas: { cancion: false, artista: false, anio: false }, pregunta: null, arriesgo: false, acerto: null, puntos: 0,
+      marcas: { cancion: false, artista: false, anio: false }, pregunta: null, preguntaVista: null, arriesgo: false, acerto: null, puntos: 0,
     })
     setPantalla('escuchar')
   }
@@ -98,10 +98,16 @@ export default function App() {
   }
 
   function arriesgar(m: Marcas) {
-    const pregunta = elegirPregunta(turno!.cancion, historia!, usadas.current, todas)
+    const pregunta = elegirPregunta(turno!.cancion, historia!, usadas.current, todas, turno!.preguntaVista)
     guardado.guardarPreguntasUsadas(usadas.current)
     setTurno({ ...turno!, marcas: m, pregunta, arriesgo: true })
     setPantalla('pregunta')
+  }
+
+  // Vuelve a Marcar sin arriesgar. La pregunta queda como usada
+  function cancelarRiesgo() {
+    setTurno({ ...turno!, pregunta: null, preguntaVista: turno!.pregunta!.id, arriesgo: false })
+    setPantalla('marcar')
   }
 
   function responder(acerto: boolean) {
@@ -153,7 +159,7 @@ export default function App() {
     case 'marcar':
       return <Marcar key={turno!.cancion.id} config={config} puntos={puntos} turno={turno!} onSalir={salir} onVolver={volverAEscuchar} onPlantarse={plantarse} onArriesgar={arriesgar} />
     case 'pregunta':
-      return <Pregunta key={turno!.pregunta!.id} config={config} turno={turno!} onSalir={salir} onResultado={responder} />
+      return <Pregunta key={turno!.pregunta!.id} config={config} turno={turno!} onSalir={salir} onCancelar={cancelarRiesgo} onResultado={responder} />
     case 'resultado':
       return <Resultado config={config} puntos={puntos} turno={turno!} paquete={paqueteDe(turno!.paqueteId)}
         quedan={quedanTemas} total={temasActivos} siguiente={textoSiguiente} onCorregir={sumar} onSalir={salir} onSiguiente={siguiente} />

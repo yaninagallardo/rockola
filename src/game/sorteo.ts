@@ -67,10 +67,11 @@ export function elegirPregunta(
   historia: Historia,
   usadas: Set<string>,
   todasLasCanciones: Cancion[],
+  evitar: string | null = null, // la que se acaba de ver: no puede volver a salir
 ): PreguntaTurno {
   const fuentes: [Categoria, Pregunta[]][] = [
-    ['anio', historia.porAnio[String(cancion.anio)] ?? []],
-    ['artista', historia.porArtista[cancion.artistaId] ?? []],
+    ['anio', (historia.porAnio[String(cancion.anio)] ?? []).filter((p) => p.id !== evitar)],
+    ['artista', (historia.porArtista[cancion.artistaId] ?? []).filter((p) => p.id !== evitar)],
   ]
   let conLibres = fuentes.filter(([, l]) => l.some((p) => !usadas.has(p.id)))
   if (conLibres.length === 0 && fuentes.some(([, l]) => l.length > 0)) {
